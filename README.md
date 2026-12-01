@@ -1343,6 +1343,13 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - [BoltPatternHQ](https://boltpatternhq.com/) — searchable automotive wheel-fitment and fastener database.
 - [BoltPatternHQ MCP Server](https://github.com/double2dev/boltpatternhq-mcp) — MCP integration for retrieving BoltPatternHQ automotive fitment data from AI development environments.
 
+### Vehicle Reliability & Inspection Data
+
+- [DVSA Anonymised MOT Tests and Results](https://www.data.gov.uk/dataset/e3939ef8-30c7-4ca8-9c7c-ad9475cc9b2f/anonymised-mot-tests-and-results) — every MOT roadworthiness test in Great Britain since 2005, with make, model, mileage, result and failure items, under the Open Government Licence.
+- [UK MOT Reliability Index](https://getfreecarcheck.co.uk/data) — first-time MOT fail rates for 553 car and van models from 105 million DVSA tests (2022 to 2024), compared with vehicles of the same age and mileage, as CSV under the Open Government Licence.
+- [UK MOT Failures by Car Model](https://getfreecarcheck.co.uk/research/mot-failures-by-model) — the component areas (brakes, suspension, lights, tyres and more) and top fail reasons for each model against the national rate, as CSV with a Zenodo DOI.
+- [UK First MOT Fail Rates by Car Model](https://getfreecarcheck.co.uk/research/first-mot-fail-rates) — how often each model fails its first MOT at three years old, from 7.4 million tests, with the full CSV and a Zenodo DOI.
+
 ### Other Useful Open Automotive Resources
 
 - [Awesome Automotive](https://github.com/ajay-bhojani/Awesome-Automotive) — this repository: a curated collection of automotive engineering resources, tools, datasets, standards, courses, books, and open-source projects.
