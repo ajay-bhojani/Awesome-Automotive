@@ -1343,6 +1343,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - [ANKUSI Wheel Fitment Dataset](https://github.com/david025445) — open CC BY 4.0 dataset containing factory wheel specifications for thousands of vehicle variants.
 - [BoltPatternHQ](https://boltpatternhq.com/) — searchable automotive wheel-fitment and fastener database.
 - [BoltPatternHQ MCP Server](https://github.com/double2dev/boltpatternhq-mcp) — MCP integration for retrieving BoltPatternHQ automotive fitment data from AI development environments.
+- [OEM Wheel and Tire Specs from Owner's Manuals](https://rimsandtires.net/wheel-specs/dataset/) — open CC BY 4.0 dataset (DOI [10.5281/zenodo.23717588](https://doi.org/10.5281/zenodo.23717588)) of factory tire size, cold tire pressure, wheel size, lug nut torque and TPMS type, each value quoted with its owner's-manual page.
 
 ### Vehicle Reliability & Inspection Data
 
