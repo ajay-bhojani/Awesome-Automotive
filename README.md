@@ -1,21 +1,47 @@
+
+<!-- ================================================== -->
+<!-- AWESOME AUTOMOTIVE — REPOSITORY HEADER             -->
+<!-- ================================================== -->
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ajay-bhojani/Awesome-Automotive/main/Awesome-Automotive.png"
+     alt="Awesome Automotive — Engineering Resources"
+     width="100%" />
+
 # 🚗 Awesome Automotive Engineering Resources
 
-> Automotive (or automobile) engineering is the branch of engineering concerned with the design, development, manufacturing, testing, and maintenance of self-propelled vehicles that carry goods, cargo, and passengers by road. See the [Introduction](#-introduction) for more.
+### ENGINEERING · INNOVATION · MOBILITY
 
-`"Share the love, give a star to show your appreciation, and spread the knowledge by sharing with others."`
+**The open-source knowledge hub for the world of automotive engineering.**
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/AjayBhojaniAB?style=social)](https://twitter.com/AjayBhojaniAB)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn--lightgrey?logo=linkedin&style=social)](https://www.linkedin.com/in/AjayBhojaniAB/)
-[![Telegram](https://img.shields.io/badge/Telegram--lightgrey?logo=telegram&style=social)](https://t.me/Ajay_Bhojani)
-[![Reddit](https://img.shields.io/reddit/user-karma/combined/AjayBhojaniAB?style=social)](https://www.reddit.com/u/AjayBhojaniAB)
-[![Reddit](https://img.shields.io/reddit/user-karma/combined/ajay_bhojani?style=social)](https://www.reddit.com/u/ajay_bhojani)
-[![Website](https://img.shields.io/badge/Visit-My_Website-red)](https://ajay-bhojani.github.io/)
+A carefully curated collection of resources covering automotive fundamentals, vehicle engineering, electrification, embedded systems, automotive software, ADAS, autonomous driving, and emerging mobility technologies.
 
-A curated, community-driven collection of resources for students, engineers, researchers, and enthusiasts working across the full breadth of modern automotive engineering — from classical mechanical fundamentals to electrification, embedded software, ADAS/autonomy, functional safety, and cybersecurity. The list favors useful, relevant, authoritative, actively maintained, or historically significant resources over quantity. Contributions are always welcome — see [Contributing](#-contributing).
+<br/>
+
+[![GitHub Stars](https://img.shields.io/github/stars/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=181717)](https://github.com/ajay-bhojani/Awesome-Automotive/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=181717)](https://github.com/ajay-bhojani/Awesome-Automotive/forks)
+[![GitHub Issues](https://img.shields.io/github/issues/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=blue)](https://github.com/ajay-bhojani/Awesome-Automotive/issues)
+[![GitHub License](https://img.shields.io/github/license/ajay-bhojani/Awesome-Automotive?style=for-the-badge)](LICENSE)
+
+[![Twitter](https://img.shields.io/badge/Twitter-Connect-1DA1F2?style=flat&logo=x&logoColor=white)](https://twitter.com/AjayBhojaniAB)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/AjayBhojaniAB/)
+[![Telegram](https://img.shields.io/badge/Telegram-Connect-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/Ajay_Bhojani)
+[![Website](https://img.shields.io/badge/Website-Visit-111827?style=flat&logo=googlechrome&logoColor=white)](https://ajaybhojaniab.cv/)
+
+<br/>
+
+**Explore. Learn. Build. Contribute.**
+
+*Making automotive engineering knowledge more accessible, one resource at a time.*
+
+</div>
+
+---
 
 ## 📑 Table of Contents
 
-- [Why This List Exists](#why-this-list-exists)
+- [Why This List Exists](#-why-this-list-exists) 
 - [📝 Introduction](#-introduction)
 - [🗺️ Automotive Engineering Roadmap](#️-automotive-engineering-roadmap)
 - [🎓 Fundamentals](#-fundamentals)
@@ -52,24 +78,37 @@ A curated, community-driven collection of resources for students, engineers, res
 - [🧹 Maintenance](#-maintenance)
 - [Conclusion](#conclusion)
 
-## Why This List Exists
+## 🎯 Why This List Exists
 
-**[Ajay Bhojani's](https://www.github.com/Ajay-Bhojani)** vision behind this list:
+**[Ajay Bhojani](https://github.com/Ajay-Bhojani)** created this repository with a simple vision: to make automotive engineering knowledge easier to discover, access, and share.
 
-* As an automotive engineer or student, I need resources on a daily basis and it can be overwhelming to keep track of everything.
-* Seeing comprehensive resource lists for other branches has made me curious and inspired to create my own list for the automotive field.
-* With a motto of "Happy To Help Always," I am dedicated to helping fellow engineers and creating well-managed resources for the entire community.
-* This list keeps growing — feel free to contribute to make it better!
+- **One place for valuable resources:** Automotive engineers and students regularly need reliable learning materials, technical references, tools, and industry insights. Finding and organizing them shouldn't be a challenge.
+- **Inspired by the community:** Comprehensive resource collections across other engineering disciplines inspired the idea of building one dedicated to the automotive world.
+- **Built on a helping mindset:** Guided by the motto **"Happy To Help Always,"** this project aims to support fellow engineers, students, researchers, and automotive enthusiasts.
+- **Growing through collaboration:** This is an evolving collection. Every useful resource and meaningful contribution helps make it better for everyone.
+
+The goal isn't just to collect links. It's to build a useful, well-organized knowledge hub for the automotive engineering community.
 
 ## 📝 Introduction
 
-> Automotive engineering, also known as automotive technology, is the field of engineering that deals with the design, development, manufacturing, testing, and maintenance of automobiles. It is a subset of mechanical engineering and includes a variety of subjects such as electrical, electronic, software, and safety engineering.
+Automotive engineering is a multidisciplinary branch of engineering focused on the design, development, manufacturing, testing, and maintenance of vehicles. Rooted in mechanical engineering, it brings together disciplines such as electrical and electronics engineering, computer science, materials science, software engineering, and vehicle safety.
 
-The history of automotive engineering dates back to the late 19th century, with the invention of the internal combustion engine. Since then, the industry has grown rapidly, and today it is a multi-billion-dollar industry that employs millions of people worldwide.
+Since the emergence of the automobile in the late 19th century, the industry has evolved from conventional mechanical systems into one of the world's most technologically advanced engineering sectors.
 
-Modern automotive engineering has expanded well beyond mechanical systems. Today's engineers work across electrification (EVs, batteries, motors), embedded software and semiconductors, ADAS and autonomous driving, connected/software-defined vehicles, functional safety, and cybersecurity — alongside the traditional disciplines of powertrain, chassis, and manufacturing. Key challenges facing the industry include developing more fuel-efficient and electric vehicles, integrating autonomous and connected technologies, reducing emissions, and improving safety.
+Today, automotive engineering extends far beyond engines and mechanical components. It encompasses a wide range of rapidly evolving fields, including:
 
-To learn more, visit the [Wikipedia page on automotive engineering](https://en.wikipedia.org/wiki/Automotive_engineering).
+- **Vehicle Engineering:** Powertrain, chassis, suspension, braking, vehicle dynamics, and structural design.
+- **Electric Mobility:** Electric vehicles (EVs), battery technology, electric motors, power electronics, and charging infrastructure.
+- **Software & Electronics:** Embedded systems, automotive software, sensors, ECUs, and semiconductor technologies.
+- **Intelligent Mobility:** Advanced Driver Assistance Systems (ADAS), autonomous driving, and connected vehicles.
+- **Safety & Security:** Functional safety, vehicle cybersecurity, crashworthiness, and automotive standards.
+- **Manufacturing & Sustainability:** Production engineering, automation, lightweight materials, emissions reduction, and sustainable mobility.
+
+As the industry transitions towards electrification, automation, connectivity, and software-defined vehicles, continuous learning and access to reliable technical resources have become increasingly important.
+
+This repository brings together useful resources from across these domains to help students, engineers, researchers, and enthusiasts explore the automotive ecosystem and stay connected with its ongoing evolution.
+
+**Want to explore the fundamentals?** Read more on [Wikipedia – Automotive Engineering](https://en.wikipedia.org/wiki/Automotive_engineering).
 
 ## 🗺️ Automotive Engineering Roadmap
 
