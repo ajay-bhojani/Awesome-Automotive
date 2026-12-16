@@ -2956,75 +2956,86 @@ Website: [IEC](https://www.iec.ch/)
 
 ## 🤝 Contributing
 
-Contributions are welcome! If you know of a resource, tool, research project, organization, course, book, dataset, or other useful material related to automobile engineering that should be included in this list, please submit a pull request.
+Contributions are welcome! Awesome Automotive is a community-driven collection of resources, tools, technologies, and projects related to the automotive industry. Your contributions help keep this repository useful, accurate, and up to date.
 
-When submitting a pull request, please follow these guidelines:
+If you know a valuable resource that belongs here, feel free to contribute.
 
-- Make sure the resource is genuinely useful and relevant to automotive engineering.
-- Avoid duplicates — check whether the resource or something substantially similar is already listed.
-- Verify links before submitting.
-- Prefer official, primary, publisher, academic, or otherwise authoritative sources.
-- Provide a brief and accurate description of the resource.
-- Keep new entries in the most appropriate existing category, or propose a new category if none fits.
-- Follow the existing Markdown formatting conventions.
-- Respect licenses and copyright — do not add pirated, unauthorized, or illegally distributed content.
-- Avoid promotional or affiliate links.
-- Submit focused pull requests where possible; one topic or category per PR is easier to review.
-- If adding a rapidly changing resource, prefer a stable official landing page over a temporary article, search result, or individual listing.
+### How to Contribute
 
-`Send a pull request if you spot:`
+1. **Fork** this repository.
+2. **Create a new branch** for your contribution.
+3. **Add your resource** under the most relevant category.
+4. **Follow the existing Markdown format** and maintain consistent formatting.
+5. **Verify your links** to ensure they are accessible and point to the correct resources.
+6. **Submit a Pull Request** with a clear description of what you are adding and why it is useful.
 
-- Typo(s)
-- Expired or broken link(s)
-- Outdated information
-- Duplicate resources
-- Incorrect descriptions
-- Something that does not belong in the list
-- A better official or authoritative destination for an existing resource
+### Contribution Guidelines
 
-Please feel free to reach out with questions or suggestions:
+Before submitting a contribution, please make sure:
 
-- Twitter/X: [@AjayBhojaniAB](https://twitter.com/AjayBhojaniAB)
-- Telegram: [@Ajay_Bhojani](https://t.me/Ajay_Bhojani)
-- Email: [bhojaniajay2001@gmail.com](mailto:bhojaniajay2001@gmail.com)
+- The resource is relevant to the automotive industry.
+- The link is active, publicly accessible, and points to the intended destination.
+- The resource is not already listed in the repository.
+- The description is concise, informative, and easy to understand.
+- The resource is placed in the appropriate category.
+- The submission follows the existing repository structure and formatting.
 
-I greatly appreciate your contributions and thank you for your interest in Awesome Automotive!
+Please contribute high-quality resources that provide genuine value to developers, engineers, researchers, students, and automotive enthusiasts.
+
+---
 
 ## 🧹 Maintenance
 
-This repository uses automated link checking, but some websites intentionally reject automated requests with `403`, `429`, or anti-bot responses. Those responses should not automatically be treated as dead links. Maintainers should verify suspicious failures manually before removing a resource.
+Maintaining the quality and reliability of this repository is a continuous process.
 
-- Fix confirmed `404` and permanently unavailable URLs.
-- Prefer canonical URLs and update unnecessary redirects when practical.
-- Keep historically valuable resources when the underlying material remains useful.
-- Treat temporary `403`, `429`, TLS, and network failures as verification cases rather than automatic removals.
-- Run the repository link checker after significant README changes.
+To keep Awesome Automotive useful for everyone, the repository follows these maintenance practices:
 
+- **Link Verification:** Resources are periodically reviewed to identify broken, outdated, or inaccessible links.
+- **Content Quality:** Entries are checked for relevance, accuracy, and usefulness.
+- **Duplicate Prevention:** Duplicate resources are removed to keep the collection organized.
+- **Category Management:** Resources are grouped into relevant categories for easier navigation.
+- **Community Contributions:** Suggestions, corrections, and improvements from contributors are encouraged.
+- **Continuous Updates:** New technologies, tools, research, and industry developments are added as they become relevant.
 
-This list contains a large number of external resources, and links may become unavailable, move, or change over time. The list is therefore maintained through periodic link and content reviews.
+If you discover a broken link, outdated information, or an incorrectly categorized resource, please open an issue or submit a pull request.
 
-If you notice:
+---
 
-- Broken or redirected links
-- Duplicate resources
-- Outdated courses, salaries, statistics, or other time-sensitive information
-- Incorrect descriptions
-- Formatting issues
-- Resources that have been discontinued or replaced
-- Better official destinations for existing links
+## Reporting Issues & Suggesting Resources
 
-...please open an issue or pull request.
+Found something missing? Have a suggestion to improve the repository?
 
-Contributors are encouraged to verify the resources they add and periodically spot-check links in the section they are most familiar with.
+You can help by:
 
-## Conclusion
+- Reporting broken or outdated links.
+- Suggesting useful automotive tools, platforms, and technologies.
+- Recommending research papers, technical documentation, and learning resources.
+- Identifying duplicate entries or incorrect categorization.
+- Sharing feedback on how the repository can be improved.
 
-I hope you find this collection of resources useful for learning, researching, building, and working in automobile engineering.
+When opening an issue, provide the resource name, its URL, the relevant category, and a short explanation.
 
-Automotive engineering spans a wide range of disciplines, including mechanical engineering, vehicle dynamics, powertrain, electrification, batteries, electronics, embedded software, autonomous driving, cybersecurity, manufacturing, materials, transportation, and motorsport.
+---
 
-Explore the resources, experiment with the tools and projects, read the research, and continue learning as automotive technology evolves.
+## Conclusion 
 
-If you have feedback, suggestions, or a resource that would make this list more comprehensive and useful for the community, contributions are welcome.
+**Awesome Automotive** aims to become a useful, community-maintained directory of resources covering the evolving automotive ecosystem.
 
-Thank you for your interest in **Awesome Automotive**!
+From automotive engineering and vehicle technologies to electric mobility, autonomous driving, software-defined vehicles, connected cars, and industry research, this repository brings valuable resources together in one place.
+
+Whether you are a developer, engineer, researcher, student, or automotive enthusiast, your contributions can help make this collection better.
+
+If you find this repository useful, consider giving it a **star**, sharing it with others, and contributing resources that can benefit the community.
+
+### Connect with the Maintainer
+
+Have questions, suggestions, or ideas? Feel free to connect.
+
+- **GitHub:** [@ajay-bhojani](https://github.com/ajay-bhojani)
+- **Twitter / X:** [@AjayBhojaniAB](https://twitter.com/AjayBhojaniAB)
+- **Telegram:** [@Ajay_Bhojani](https://t.me/Ajay_Bhojani)
+- **Email:** [bhojaniajay2001@gmail.com](mailto:bhojaniajay2001@gmail.com)
+
+---
+
+*Maintained with care by [Ajay Bhojani AB](https://ajaybhojaniab.cv). Contributions from the community are always appreciated.*
