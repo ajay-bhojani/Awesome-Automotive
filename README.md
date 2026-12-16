@@ -1736,6 +1736,7 @@ Sources to find more online courses in automobile engineering:
 60. [OpenFOAM](https://www.openfoam.com/) — Open-source computational fluid dynamics software useful for automotive aerodynamics and thermal-flow simulation
 61. [0–60 Performance Tools](https://0to60tools.com/) — Free browser calculators for power-to-weight ratios, 0–60 mph and quarter-mile estimates, with published equations and optional measured-baseline comparisons
 62. [EVLease.net](https://evlease.net/) — Electric car lease, UK salary sacrifice and EV loan comparison across 14 countries by effective monthly cost, with each country's EV company-car tax rule and an open CC BY 4.0 dataset
+63. [TireHow](https://www.tirehow.com/) — Free tire-size and wheel-offset calculators for comparing nominal dimensions and estimating wheel-position and backspacing changes.
 
 ## 📢 Blogs
 
