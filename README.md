@@ -501,7 +501,7 @@ Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers
 
 - [Elektrobit](https://www.elektrobit.com/) — automotive embedded software technologies covering AUTOSAR, ECU software, operating systems, cybersecurity, and software-defined vehicle development.
 
-- [NXP Automotive](https://www.nxp.com/applications/automotive%3ASECURE-CONNECTED-VEHICLE) — semiconductor and embedded-system resources covering automotive microcontrollers, processors, networking, radar, electrification, and vehicle architectures.
+- [NXP Automotive](https://www.nxp.com/applications/automotive/connected-vehicle%3AAUTOMOTIVE-CONNECTIVITY) — semiconductor and embedded-system resources covering automotive microcontrollers, processors, networking, radar, electrification, and vehicle architectures.
 
 - [STMicroelectronics Automotive](https://www.st.com/content/st_com/en/solutions/automotive.html) — automotive microcontrollers, sensors, connectivity, power management, embedded processing, and vehicle electronics resources.
 
@@ -2111,7 +2111,7 @@ Sources for more automotive and engineering YouTube channels:
 
 12. [Everyday Driver — The Car Debate](https://www.everydaydriver.com/) — By Paul Schmucker and Todd Deeken. Discussions about vehicle selection, driving dynamics, ownership, and enthusiast cars.
 
-13. [MotorTrend](https://www.youtube.com/@MotorTrend) — official channel featuring automotive reviews, motorsports, vehicle technology, and interviews.
+13. [MotorTrend](https://www.youtube.com/@MotorTrendWatch) — official channel featuring automotive reviews, motorsports, vehicle technology, and interviews.
 
 14. [Spike's Car Radio](https://podcasts.apple.com/us/podcast/spikes-car-radio/id1247694648) — By Spike Feresten. Automotive conversations featuring industry professionals, enthusiasts, celebrities, and automotive personalities.
 
