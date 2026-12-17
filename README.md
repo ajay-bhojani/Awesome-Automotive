@@ -17,8 +17,6 @@ Explore vehicle systems, electrification, embedded software, intelligent mobilit
 [![GitHub Forks](https://img.shields.io/github/forks/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=181717)](https://github.com/ajay-bhojani/Awesome-Automotive/forks)
 [![GitHub Issues](https://img.shields.io/github/issues/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=blue)](https://github.com/ajay-bhojani/Awesome-Automotive/issues)
 ![License](https://img.shields.io/badge/license-not%20specified-lightgrey?style=for-the-badge)
-[![Awesome List](https://img.shields.io/badge/Awesome-List-ff69b4?style=for-the-badge)](https://awesome.re/)
-
 [![Twitter](https://img.shields.io/badge/Twitter-Connect-1DA1F2?style=flat&logo=x&logoColor=white)](https://twitter.com/AjayBhojaniAB)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/AjayBhojaniAB/)
 [![Telegram](https://img.shields.io/badge/Telegram-Connect-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/Ajay_Bhojani)
@@ -83,29 +81,33 @@ This repository brings together useful resources from across these domains to he
 
 ## <img src="https://api.iconify.design/lucide/map.svg?color=%232563eb" width="28" height="28" alt="" /> Automotive Engineering Roadmap
 
-A rough learning path through the field — not strictly linear, but a useful mental model for where to start and where each specialization builds from:
+A practical learning path from engineering fundamentals to real-world automotive projects. Follow the stages in sequence, then choose a specialization that matches your interests.
 
 <a id="roadmap"></a>
-```mermaid
-flowchart TD
-    A[Foundations<br/>Math · Physics · Materials] --> B[Mechanical & Vehicle Systems]
-    B --> C[Vehicle Dynamics & Thermodynamics]
-    C --> D[Electrical & Electronic Systems]
-    D --> E[Embedded Systems & Vehicle Networks]
-    E --> F[Control Systems & Automotive Software]
-    F --> G[CAD · CAE · Simulation · Testing]
-    G --> H{Choose a specialization}
-    H --> I[EV & Battery Engineering]
-    H --> J[ADAS & Autonomous Driving]
-    H --> K[Functional Safety & Cybersecurity]
-    H --> L[Connected Vehicles & SDV]
-    I --> M[Specialization · Research · Industry Projects]
-    J --> M
-    K --> M
-    L --> M
-```
 
-This roadmap complements — not replaces — the resource lists below.
+| Stage | Focus areas | What to learn or build |
+|:--|:--|:--|
+| **01 · Build the foundations** | Mathematics, physics, mechanics, materials science, thermodynamics, and electrical fundamentals | Strengthen core engineering concepts and learn how forces, energy, heat, and materials affect vehicle design. |
+| **02 · Understand the vehicle** | Engines and powertrains, transmission, chassis, suspension, steering, braking, aerodynamics, and vehicle dynamics | Identify major vehicle systems, understand how they work together, and study the complete vehicle architecture. |
+| **03 · Learn electronics and software** | Sensors, actuators, ECUs, embedded systems, control systems, CAN, automotive networks, and programming | Work with microcontrollers, read sensor data, understand ECU communication, and develop basic control applications. |
+| **04 · Master engineering tools** | CAD, CAE, FEA, CFD, MATLAB/Simulink, modelling, simulation, and data analysis | Create and evaluate component designs, simulate system behaviour, and interpret engineering results. |
+| **05 · Choose a specialization** | Electrification, ADAS, autonomous driving, automotive software, functional safety, motorsport, or manufacturing | Build deeper technical knowledge through focused coursework, technical reading, and hands-on projects. |
+| **06 · Apply and validate** | Prototyping, testing, calibration, validation, research, internships, and industry projects | Develop a portfolio, test your designs, document results, contribute to projects, and gain practical experience. |
+
+### Explore specialization paths
+
+| Specialization | Key areas to explore |
+|:--|:--|
+| **Electric & Hybrid Vehicles** | Battery technology, BMS, electric motors, power electronics, charging, and thermal management |
+| **ADAS & Autonomous Driving** | Sensors, computer vision, perception, sensor fusion, path planning, and vehicle control |
+| **Automotive Electronics & Embedded Systems** | ECUs, microcontrollers, AUTOSAR, RTOS, CAN, LIN, and Automotive Ethernet |
+| **Automotive Software & SDV** | Embedded software, vehicle platforms, middleware, cybersecurity, OTA updates, and software testing |
+| **Vehicle Design & Performance** | Vehicle dynamics, aerodynamics, chassis development, powertrain performance, and simulation |
+| **Manufacturing & Sustainability** | Production systems, robotics, quality engineering, lightweight materials, and sustainable mobility |
+
+**How to use this roadmap:** Build a strong foundation before specializing. Combine theory with practical exercises, simulation, projects, and testing. You do not need to master every specialization—develop depth in one area while maintaining a working understanding of the wider automotive ecosystem.
+
+This roadmap is a learning guide, not a rigid sequence. The resource directories below provide materials for exploring each stage in greater depth.
 
 ## <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%232563eb" width="28" height="28" alt="" /> Fundamentals
 
@@ -125,69 +127,6 @@ Automobile engineering requires a strong foundation in engineering, physics, and
 - Vehicle Dynamics and Control
 
 In addition to classroom instruction, students may gain practical experience through internships, co-op programs, or research projects. Pursuing a master's degree or PhD can provide advanced knowledge in specific sub-fields.
-
-### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> Resources to find schools and programs in automotive engineering:
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Global & International
-
-- [EUR-ACE / ENAEE – Accredited Engineering Programmes](https://eurace.enaee.eu/node/163) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [Studyportals – Bachelor's Degrees](https://www.bachelorsportal.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [Studyportals – Master's Degrees](https://www.mastersportal.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [FindAMasters – Engineering Master's Programs](https://www.findamasters.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [FindAPhD – Engineering PhD Programs](https://www.findaphd.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> United States
-
-- [ABET – Accredited Program Search](https://www.abet.org/accreditation/find-programs/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [College Navigator – National Center for Education Statistics](https://nces.ed.gov/collegenavigator/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> United Kingdom
-
-- [UCAS – Undergraduate Course Search](https://www.ucas.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [Engineering Council – Accredited Course Search](https://www.engc.org.uk/education-and-skills/find-your-course) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Germany
-
-- [DAAD – International Degree Programmes](https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [DAAD – International Automotive Engineering Programs](https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Europe
-
-- [EUR-ACE – Accredited Engineering Programmes](https://eurace.enaee.eu/node/163) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [European Engineering Education Database](https://www.enaee.eu/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> India
-
-- [AICTE – Approved Institutions & Programs](https://www.aicte-india.org/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [JoSAA – Engineering Admissions](https://josaa.nic.in/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [NIRF – India Rankings](https://www.nirfindia.org/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Australia & New Zealand
-
-- [Study Australia – Course Search](https://www.studyaustralia.gov.au/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [Engineers Australia – Accredited Programs](https://www.engineersaustralia.org.au/publications/engineers-australia-accredited-programs) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Canada
-
-- [Engineers Canada – Accredited Engineering Programs](https://engineerscanada.ca/accreditation/accredited-programs) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [EduCanada – Study Program Search](https://www.educanada.ca/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Japan
-
-- [JASSO – Study in Japan](https://www.studyinjapan.go.jp/en/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [Japan Accreditation Board for Engineering Education (JABEE)](https://www.jabee.org/en/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> South Korea
-
-- [Study in Korea – University & Program Search](https://www.studyinkorea.go.kr/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [ABEEK – Accredited Engineering Programs](https://www.abeek.or.kr/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Worldwide University Discovery
-
-- [Wikiversity – Automotive Engineering](https://en.wikiversity.org/wiki/Automotive_engineering) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [Wikipedia – Automotive Engineering](https://en.wikipedia.org/wiki/Automotive_engineering) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-Internships, co-ops, and student organizations such as [SAE International](https://www.sae.org/) (including [Formula SAE](#motorsport--competitions)) are valuable for networking and hands-on experience.
 
 <details>
 <summary><strong>50 Core Subjects</strong> — expand the complete curriculum reference</summary>
@@ -300,7 +239,11 @@ Subjects studied in automobile engineering, along with why each matters:
 
 <a id="core-domains"></a>
 
+<details>
+<summary><strong><img src="https://api.iconify.design/lucide/wrench.svg?color=%232563eb" width="18" height="18" alt="" /> Mechanical & Vehicle Engineering</strong> — expand</summary>
+
 ## <img src="https://api.iconify.design/lucide/wrench.svg?color=%232563eb" width="28" height="28" alt="" /> Mechanical & Vehicle Engineering
+
 
 
 
@@ -328,7 +271,13 @@ Classical mechanical engineering disciplines that remain the backbone of vehicle
 
 > **NVH (Noise, Vibration & Harshness), aerodynamics, thermal management, durability & reliability, simulation, testing, and materials engineering** are treated as integral sub-disciplines of vehicle engineering. See the [Books](#books), [Research Papers](#research-papers), and related technical sections for deeper, citable material on each.
 
+</details>
+
+<details>
+<summary><strong><img src="https://api.iconify.design/lucide/battery-charging.svg?color=%232563eb" width="18" height="18" alt="" /> Electrification (EV, Batteries & BMS)</strong> — expand</summary>
+
 ## <img src="https://api.iconify.design/lucide/battery-charging.svg?color=%232563eb" width="28" height="28" alt="" /> Electrification (EV, Batteries & BMS)
+
 
 Covers **electric and hybrid vehicles**, **battery technology**, **battery management systems (BMS)**, **electric motors**, **power electronics**, **charging infrastructure**, **vehicle-to-grid (V2G)**, **battery thermal management**, **energy management**, and **vehicle electrification architectures**.
 
@@ -400,7 +349,13 @@ Covers **electric and hybrid vehicles**, **battery technology**, **battery manag
 
 </details>
 
+</details>
+
+<details>
+<summary><strong><img src="https://api.iconify.design/lucide/cpu.svg?color=%232563eb" width="18" height="18" alt="" /> Automotive Electronics & Embedded Systems</strong> — expand</summary>
+
 ## <img src="https://api.iconify.design/lucide/cpu.svg?color=%232563eb" width="28" height="28" alt="" /> Automotive Electronics & Embedded Systems
+
 
 Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers**, **in-vehicle networking**, **automotive communication protocols**, **diagnostics**, **ECU calibration**, **automotive software architectures**, and **software-defined vehicle (SDV)** technologies, including CAN/CAN FD/CAN XL, LIN, FlexRay, Automotive Ethernet, UDS, DoIP, OBD-II, XCP, and related standards.
 
@@ -531,6 +486,8 @@ Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers
 - **Vehicle Networking & Diagnostics Testing** — network simulation, bus analysis, ECU testing, protocol testing, fault injection, logging, and validation.
 
 > **Note:** Automotive electronics increasingly spans traditional embedded systems and software-defined vehicle architectures. CAN/CAN FD remain important for many ECU networks, while **CAN XL, Automotive Ethernet, centralized/zonal architectures, AUTOSAR Adaptive, service-oriented software, and high-performance computing** are increasingly important in modern vehicle platforms.
+
+</details>
 
 </details>
 
@@ -1814,6 +1771,11 @@ Sources to find more online courses in automobile engineering:
 
 ## <img src="https://api.iconify.design/lucide/newspaper.svg?color=%232563eb" width="28" height="28" alt="" /> Blogs
 
+<details>
+<summary><strong>Browse the Blogs directory</strong> — expand</summary>
+
+
+
 > 25 automotive engineering, technology, industry, and enthusiast blogs worth following:
 
 - [Car and Driver](https://www.caranddriver.com/) — Automotive news, reviews, technology coverage, and industry commentary.
@@ -1848,10 +1810,13 @@ Sources for more automotive blogs:
 - [Feedspot — Green Car Blogs](https://blog.feedspot.com/green_car_blogs/) — Automotive news, reviews, technology coverage, and industry commentary.
 - [Blogarama — Automobile Engineering Blogs](https://www.blogarama.com/tag/automobile-engineering) — Automotive news, reviews, technology coverage, and industry commentary.
 
-<details>
-<summary><strong>Reddit</strong> — open directory</summary>
+</details>
 
-## Reddit
+## <img src="https://cdn.simpleicons.org/reddit/FF4500" width="22" height="22" alt="" /> Reddit
+
+<details>
+<summary><strong>Browse the Reddit directory</strong> — expand</summary>
+
 
 > 30 subreddits related to automobile engineering, automotive technology, vehicle development, motorsports, and car engineering:
 
@@ -1895,10 +1860,11 @@ Sources for more automotive and engineering subreddits:
 
 </details>
 
-<details>
-<summary><strong>Quora</strong> — open directory</summary>
+## <img src="https://cdn.simpleicons.org/quora/B92B27" width="22" height="22" alt="" /> Quora
 
-## Quora
+<details>
+<summary><strong>Browse the Quora directory</strong> — expand</summary>
+
 
 > 20 Quora topics related to automobile engineering:
 
@@ -1934,10 +1900,11 @@ Sources for more Quora topics:
 
 </details>
 
-<details>
-<summary><strong>Facebook</strong> — open directory</summary>
+## <img src="https://cdn.simpleicons.org/facebook/0866FF" width="22" height="22" alt="" /> Facebook
 
-## Facebook
+<details>
+<summary><strong>Browse the Facebook directory</strong> — expand</summary>
+
 
 > 30 Facebook pages and groups related to automobile engineering:
 
@@ -1984,10 +1951,11 @@ Sources for more Facebook pages and groups:
 
 </details>
 
-<details>
-<summary><strong>Instagram</strong> — open directory</summary>
+## <img src="https://cdn.simpleicons.org/instagram/E4405F" width="22" height="22" alt="" /> Instagram
 
-## Instagram
+<details>
+<summary><strong>Browse the Instagram directory</strong> — expand</summary>
+
 
 > 85 Instagram accounts related to automobile engineering:
 
@@ -2902,7 +2870,11 @@ Website: [IEC](https://www.iec.ch/)
 
 </details>
 
+<details>
+<summary><strong><img src="https://api.iconify.design/lucide/flag.svg?color=%232563eb" width="18" height="18" alt="" /> Motorsport & Competitions</strong> — open directory</summary>
+
 ## <img src="https://api.iconify.design/lucide/flag.svg?color=%232563eb" width="28" height="28" alt="" /> Motorsport & Competitions
+
 
 > Student competitions, professional motorsport series, engineering challenges, and communities where automotive and motorsport engineering skills can be applied in practice.
 
@@ -2927,7 +2899,12 @@ Website: [IEC](https://www.iec.ch/)
 - [/r/FSAE](https://www.reddit.com/r/FSAE/) — Community for Formula SAE students, engineers, and teams.
 - [/r/RaceEngineering](https://www.reddit.com/r/RaceEngineering/) — Community focused on race engineering and motorsport technology.
 
+</details>
+<details>
+<summary><strong><img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%232563eb" width="18" height="18" alt="" /> Jobs & Careers</strong> — open directory</summary>
+
 ## <img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%232563eb" width="28" height="28" alt="" /> Jobs & Careers
+
 
 > Common career paths in automotive engineering and related mobility industries. Salary ranges vary significantly by country, location, experience, specialization, employer, and industry segment; use current job listings and salary data when evaluating compensation.
 
@@ -3043,9 +3020,11 @@ Website: [IEC](https://www.iec.ch/)
 - [Motorsport Jobs](https://www.motorsportjobs.com/) — Jobs and careers across motorsport and racing.
 - [FIA Careers](https://www.fia.com/) — Career opportunities with the Fédération Internationale de l'Automobile.
 
+</details>
+
 ## <img src="https://api.iconify.design/lucide/telescope.svg?color=%232563eb" width="28" height="28" alt="" /> Future Scope
 
-> Automotive engineering is rapidly evolving as vehicles become increasingly electrified, connected, software-defined, automated, and data-driven. Some of the major areas shaping the future of automotive engineering include:
+Automotive engineering is rapidly evolving as vehicles become increasingly electrified, connected, software-defined, automated, and data-driven. Some of the major areas shaping the future of automotive engineering include:
 
 1. **Electric and Hybrid Vehicles** — The continued development of battery-electric and hybrid vehicles is increasing demand for engineers working on electric powertrains, batteries, battery-management systems, power electronics, charging infrastructure, thermal management, and energy optimization.
 
@@ -3074,21 +3053,6 @@ Website: [IEC](https://www.iec.ch/)
 13. **Advanced Vehicle Safety** — Active safety, passive safety, driver monitoring, pedestrian protection, advanced crash avoidance, and increasingly sophisticated ADAS functions will remain important areas of automotive engineering.
 
 14. **Digital Engineering & Virtual Validation** — Simulation, digital twins, model-based systems engineering, hardware-in-the-loop, software-in-the-loop, scenario simulation, and virtual testing are reducing development time and enabling increasingly complex vehicle systems to be validated before physical testing.
-
-### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Sources to Learn More About the Future of Automotive Engineering
-
-- [SAE International](https://www.sae.org/) — Mobility engineering standards, research, publications, events, and technology resources.
-- [IEEE Spectrum – Transportation](https://spectrum.ieee.org/transportation) — Coverage of emerging technologies in transportation and mobility.
-- [Automotive World](https://www.automotiveworld.com/) — Automotive technology, industry, mobility, and future-vehicle developments.
-- [NHTSA – Automated Driving Systems](https://www.nhtsa.gov/vehicle-safety/automated-driving-systems) — U.S. regulatory and safety information on automated driving.
-- [UNECE Vehicle Regulations](https://unece.org/transport/vehicle-regulations) — International vehicle regulations covering safety, emissions, automated driving, cybersecurity, and related technologies.
-- [NREL Transportation Research](https://www.nrel.gov/transportation/) — Research covering electric mobility, advanced transportation technologies, energy systems, and vehicle technologies.
-- [U.S. Department of Energy – Vehicle Technologies Office](https://www.energy.gov/eere/vehicles/vehicle-technologies-office) — Research and development in batteries, electric vehicles, power electronics, lightweight materials, and advanced vehicle technologies.
-- [Waymo Research](https://waymo.com/research/) — Research related to autonomous driving, perception, simulation, and machine learning.
-- [COVESA](https://covesa.global/) — Open technologies for connected vehicles and software-defined vehicles.
-- [Eclipse SDV](https://sdv.eclipse.org/) — Open-source software-defined vehicle ecosystem and projects.
-
-[⬆️ Back to Top](#awesome-automotive-engineering-resources)
 
 ## <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="28" height="28" alt="" /> Contributing
 
