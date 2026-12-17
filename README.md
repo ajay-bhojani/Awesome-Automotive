@@ -226,7 +226,11 @@ Subjects studied in automobile engineering, along with why each matters:
 
 <a id="core-domains"></a>
 
+<details>
+<summary><strong><img src="https://api.iconify.design/lucide/wrench.svg?color=%232563eb" width="18" height="18" alt="" /> Mechanical & Vehicle Engineering</strong> — expand</summary>
+
 ## <img src="https://api.iconify.design/lucide/wrench.svg?color=%232563eb" width="28" height="28" alt="" /> Mechanical & Vehicle Engineering
+
 
 
 
@@ -254,7 +258,13 @@ Classical mechanical engineering disciplines that remain the backbone of vehicle
 
 > **NVH (Noise, Vibration & Harshness), aerodynamics, thermal management, durability & reliability, simulation, testing, and materials engineering** are treated as integral sub-disciplines of vehicle engineering. See the [Books](#books), [Research Papers](#research-papers), and related technical sections for deeper, citable material on each.
 
+</details>
+
+<details>
+<summary><strong><img src="https://api.iconify.design/lucide/battery-charging.svg?color=%232563eb" width="18" height="18" alt="" /> Electrification (EV, Batteries & BMS)</strong> — expand</summary>
+
 ## <img src="https://api.iconify.design/lucide/battery-charging.svg?color=%232563eb" width="28" height="28" alt="" /> Electrification (EV, Batteries & BMS)
+
 
 Covers **electric and hybrid vehicles**, **battery technology**, **battery management systems (BMS)**, **electric motors**, **power electronics**, **charging infrastructure**, **vehicle-to-grid (V2G)**, **battery thermal management**, **energy management**, and **vehicle electrification architectures**.
 
@@ -326,7 +336,13 @@ Covers **electric and hybrid vehicles**, **battery technology**, **battery manag
 
 </details>
 
+</details>
+
+<details>
+<summary><strong><img src="https://api.iconify.design/lucide/cpu.svg?color=%232563eb" width="18" height="18" alt="" /> Automotive Electronics & Embedded Systems</strong> — expand</summary>
+
 ## <img src="https://api.iconify.design/lucide/cpu.svg?color=%232563eb" width="28" height="28" alt="" /> Automotive Electronics & Embedded Systems
+
 
 Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers**, **in-vehicle networking**, **automotive communication protocols**, **diagnostics**, **ECU calibration**, **automotive software architectures**, and **software-defined vehicle (SDV)** technologies, including CAN/CAN FD/CAN XL, LIN, FlexRay, Automotive Ethernet, UDS, DoIP, OBD-II, XCP, and related standards.
 
@@ -457,6 +473,8 @@ Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers
 - **Vehicle Networking & Diagnostics Testing** — network simulation, bus analysis, ECU testing, protocol testing, fault injection, logging, and validation.
 
 > **Note:** Automotive electronics increasingly spans traditional embedded systems and software-defined vehicle architectures. CAN/CAN FD remain important for many ECU networks, while **CAN XL, Automotive Ethernet, centralized/zonal architectures, AUTOSAR Adaptive, service-oriented software, and high-performance computing** are increasingly important in modern vehicle platforms.
+
+</details>
 
 </details>
 
@@ -1741,7 +1759,11 @@ Sources to find more online courses in automobile engineering:
 <details>
 <summary><strong><img src="https://api.iconify.design/lucide/newspaper.svg?color=%232563eb" width="18" height="18" alt="" /> Blogs</strong> — open directory</summary>
 
+<details>
+<summary><strong><img src="https://api.iconify.design/lucide/newspaper.svg?color=%232563eb" width="18" height="18" alt="" /> Blogs</strong> — Browse directory</summary>
+
 ## <img src="https://api.iconify.design/lucide/newspaper.svg?color=%232563eb" width="28" height="28" alt="" /> Blogs
+
 
 
 > 25 automotive engineering, technology, industry, and enthusiast blogs worth following:
@@ -1782,7 +1804,13 @@ Sources for more automotive blogs:
 <details>
 <summary><strong><img src="https://cdn.simpleicons.org/reddit/FF4500" width="18" height="18" alt="Reddit" /> Reddit</strong> — open directory</summary>
 
+</details>
+
+<details>
+<summary><strong><img src="https://api.iconify.design/lucide/reddit.svg?color=%232563eb" width="18" height="18" alt="" /> Reddit</strong> — Browse directory</summary>
+
 ## <img src="https://cdn.simpleicons.org/reddit/FF4500" width="22" height="22" alt="" /> Reddit
+
 
 > 30 subreddits related to automobile engineering, automotive technology, vehicle development, motorsports, and car engineering:
 
@@ -1829,7 +1857,13 @@ Sources for more automotive and engineering subreddits:
 <details>
 <summary><strong><img src="https://cdn.simpleicons.org/quora/B92B27" width="18" height="18" alt="Quora" /> Quora</strong> — open directory</summary>
 
+</details>
+
+<details>
+<summary><strong><img src="https://api.iconify.design/lucide/messages-square.svg?color=%232563eb" width="18" height="18" alt="" /> Quora</strong> — Browse directory</summary>
+
 ## <img src="https://cdn.simpleicons.org/quora/B92B27" width="22" height="22" alt="" /> Quora
+
 
 > 20 Quora topics related to automobile engineering:
 
@@ -1868,7 +1902,13 @@ Sources for more Quora topics:
 <details>
 <summary><strong><img src="https://cdn.simpleicons.org/facebook/0866FF" width="18" height="18" alt="Facebook" /> Facebook</strong> — open directory</summary>
 
+</details>
+
+<details>
+<summary><strong><img src="https://api.iconify.design/lucide/facebook.svg?color=%232563eb" width="18" height="18" alt="" /> Facebook</strong> — Browse directory</summary>
+
 ## <img src="https://cdn.simpleicons.org/facebook/0866FF" width="22" height="22" alt="" /> Facebook
+
 
 > 30 Facebook pages and groups related to automobile engineering:
 
@@ -1918,7 +1958,13 @@ Sources for more Facebook pages and groups:
 <details>
 <summary><strong><img src="https://cdn.simpleicons.org/instagram/E4405F" width="18" height="18" alt="Instagram" /> Instagram</strong> — open directory</summary>
 
+</details>
+
+<details>
+<summary><strong><img src="https://api.iconify.design/lucide/instagram.svg?color=%232563eb" width="18" height="18" alt="" /> Instagram</strong> — Browse directory</summary>
+
 ## <img src="https://cdn.simpleicons.org/instagram/E4405F" width="22" height="22" alt="" /> Instagram
+
 
 > 85 Instagram accounts related to automobile engineering:
 
@@ -2017,6 +2063,8 @@ Sources for more automotive and engineering Instagram accounts:
 - [SAE International](https://www.sae.org/) — Account sharing automotive, engineering, or mobility content.
 - [Automotive World](https://www.automotiveworld.com/) — Account sharing automotive, engineering, or mobility content.
 
+
+</details>
 
 </details>
 
@@ -2984,9 +3032,10 @@ Website: [IEC](https://www.iec.ch/)
 - [FIA Careers](https://www.fia.com/) — Career opportunities with the Fédération Internationale de l'Automobile.
 
 </details>
+
 ## <img src="https://api.iconify.design/lucide/telescope.svg?color=%232563eb" width="28" height="28" alt="" /> Future Scope
 
-> Automotive engineering is rapidly evolving as vehicles become increasingly electrified, connected, software-defined, automated, and data-driven. Some of the major areas shaping the future of automotive engineering include:
+Automotive engineering is rapidly evolving as vehicles become increasingly electrified, connected, software-defined, automated, and data-driven. Some of the major areas shaping the future of automotive engineering include:
 
 1. **Electric and Hybrid Vehicles** — The continued development of battery-electric and hybrid vehicles is increasing demand for engineers working on electric powertrains, batteries, battery-management systems, power electronics, charging infrastructure, thermal management, and energy optimization.
 
@@ -3015,21 +3064,6 @@ Website: [IEC](https://www.iec.ch/)
 13. **Advanced Vehicle Safety** — Active safety, passive safety, driver monitoring, pedestrian protection, advanced crash avoidance, and increasingly sophisticated ADAS functions will remain important areas of automotive engineering.
 
 14. **Digital Engineering & Virtual Validation** — Simulation, digital twins, model-based systems engineering, hardware-in-the-loop, software-in-the-loop, scenario simulation, and virtual testing are reducing development time and enabling increasingly complex vehicle systems to be validated before physical testing.
-
-### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Sources to Learn More About the Future of Automotive Engineering
-
-- [SAE International](https://www.sae.org/) — Mobility engineering standards, research, publications, events, and technology resources.
-- [IEEE Spectrum – Transportation](https://spectrum.ieee.org/transportation) — Coverage of emerging technologies in transportation and mobility.
-- [Automotive World](https://www.automotiveworld.com/) — Automotive technology, industry, mobility, and future-vehicle developments.
-- [NHTSA – Automated Driving Systems](https://www.nhtsa.gov/vehicle-safety/automated-driving-systems) — U.S. regulatory and safety information on automated driving.
-- [UNECE Vehicle Regulations](https://unece.org/transport/vehicle-regulations) — International vehicle regulations covering safety, emissions, automated driving, cybersecurity, and related technologies.
-- [NREL Transportation Research](https://www.nrel.gov/transportation/) — Research covering electric mobility, advanced transportation technologies, energy systems, and vehicle technologies.
-- [U.S. Department of Energy – Vehicle Technologies Office](https://www.energy.gov/eere/vehicles/vehicle-technologies-office) — Research and development in batteries, electric vehicles, power electronics, lightweight materials, and advanced vehicle technologies.
-- [Waymo Research](https://waymo.com/research/) — Research related to autonomous driving, perception, simulation, and machine learning.
-- [COVESA](https://covesa.global/) — Open technologies for connected vehicles and software-defined vehicles.
-- [Eclipse SDV](https://sdv.eclipse.org/) — Open-source software-defined vehicle ecosystem and projects.
-
-[⬆️ Back to Top](#awesome-automotive-engineering-resources)
 
 ## <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="28" height="28" alt="" /> Contributing
 
