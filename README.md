@@ -8,7 +8,7 @@
      alt="Awesome Automotive — Engineering Resources"
      width="100%" />
 
-# Awesome Automotive Engineering Resources <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/car-front.svg" width="18" height="18" alt="" />
+# <img src="https://img.shields.io/badge/Awesome_Automotive_Engineering_Resources-202832?style=for-the-badge&logo=carthrottle&logoColor=white" alt="Awesome Automotive Engineering Resources section" />
 
 **A practical, community-curated directory for automotive engineering.**  
 Explore vehicle systems, electrification, embedded software, intelligent mobility, tools, research, and hands-on projects.
@@ -36,7 +36,7 @@ Explore vehicle systems, electrification, embedded software, intelligent mobilit
 
 ---
 
-## Directory <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/compass.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Directory-202832?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Directory section" />
 
 A compact map of the collection. Each pillar links to its main sections; use GitHub's page search (`/`) to find individual tools, standards, datasets, and resources.
 
@@ -49,7 +49,7 @@ A compact map of the collection. Each pillar links to its main sections; use Git
 | [Reddit](#reddit) · [Quora](#quora) · [Facebook](#facebook) · [Instagram](#instagram) · [YouTube](#youtube-channels) · [Podcasts](#podcasts) | [Organizations](#organizations) · [Motorsport](#motorsport--competitions) · [Jobs & Careers](#jobs--careers) · [Future Scope](#future-scope) · [Contribute](#contributing) · [Maintenance](#maintenance)
 ---
 
-## Why This List Exists <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/target.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Why_This_List_Exists-202832?style=for-the-badge&logo=target&logoColor=white" alt="Why This List Exists section" />
 
 **[Ajay Bhojani](https://github.com/Ajay-Bhojani)** created this repository with a simple vision: to make automotive engineering knowledge easier to discover, access, and share.
 
@@ -60,7 +60,7 @@ A compact map of the collection. Each pillar links to its main sections; use Git
 
 The goal isn't just to collect links. It's to build a useful, well-organized knowledge hub for the automotive engineering community.
 
-## Introduction <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/notebook-text.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Introduction-202832?style=for-the-badge&logo=notion&logoColor=white" alt="Introduction section" />
 
 Automotive engineering is a multidisciplinary branch of engineering focused on the design, development, manufacturing, testing, and maintenance of vehicles. Rooted in mechanical engineering, it brings together disciplines such as electrical and electronics engineering, computer science, materials science, software engineering, and vehicle safety.
 
@@ -81,7 +81,7 @@ This repository brings together useful resources from across these domains to he
 
 **Want to explore the fundamentals?** Read more on [Wikipedia – Automotive Engineering](https://en.wikipedia.org/wiki/Automotive_engineering).
 
-## Automotive Engineering Roadmap <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/route.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Automotive_Engineering_Roadmap-202832?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Automotive Engineering Roadmap section" />
 
 A rough learning path through the field — not strictly linear, but a useful mental model for where to start and where each specialization builds from:
 
@@ -107,7 +107,7 @@ flowchart TD
 
 This roadmap complements — not replaces — the resource lists below.
 
-## Fundamentals <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/graduation-cap.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Fundamentals-202832?style=for-the-badge&logo=googleclassroom&logoColor=white" alt="Fundamentals section" />
 
 ### <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/book-open.svg" width="16" height="16" alt="" /> Study & Curriculum
 
@@ -300,7 +300,7 @@ Subjects studied in automobile engineering, along with why each matters:
 
 <a id="core-domains"></a>
 
-## Mechanical & Vehicle Engineering <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/wrench.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Mechanical_and_Vehicle_Engineering-202832?style=for-the-badge&logo=autodesk&logoColor=white" alt="Mechanical & Vehicle Engineering section" />
 
 
 
@@ -328,7 +328,7 @@ Classical mechanical engineering disciplines that remain the backbone of vehicle
 
 > **NVH (Noise, Vibration & Harshness), aerodynamics, thermal management, durability & reliability, simulation, testing, and materials engineering** are treated as integral sub-disciplines of vehicle engineering. See the [Books](#books), [Research Papers](#research-papers), and related technical sections for deeper, citable material on each.
 
-## Electrification (EV, Batteries & BMS) <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/battery-charging.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Electrification_(EV_Batteries_and_BMS)-202832?style=for-the-badge&logo=tesla&logoColor=white" alt="Electrification (EV, Batteries & BMS) section" />
 
 Covers **electric and hybrid vehicles**, **battery technology**, **battery management systems (BMS)**, **electric motors**, **power electronics**, **charging infrastructure**, **vehicle-to-grid (V2G)**, **battery thermal management**, **energy management**, and **vehicle electrification architectures**.
 
@@ -400,7 +400,7 @@ Covers **electric and hybrid vehicles**, **battery technology**, **battery manag
 
 </details>
 
-## Automotive Electronics & Embedded Systems <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/cpu.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Automotive_Electronics_and_Embedded_Systems-202832?style=for-the-badge&logo=intel&logoColor=white" alt="Automotive Electronics & Embedded Systems section" />
 
 Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers**, **in-vehicle networking**, **automotive communication protocols**, **diagnostics**, **ECU calibration**, **automotive software architectures**, and **software-defined vehicle (SDV)** technologies, including CAN/CAN FD/CAN XL, LIN, FlexRay, Automotive Ethernet, UDS, DoIP, OBD-II, XCP, and related standards.
 
@@ -534,7 +534,7 @@ Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers
 
 </details>
 
-## Automotive Software <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/code.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Automotive_Software-202832?style=for-the-badge&logo=github&logoColor=white" alt="Automotive Software section" />
 
 Covers automotive software engineering practices including **embedded software development**, **model-based development**, **AUTOSAR**, **RTOS**, **automotive Linux**, **middleware**, **software architecture**, **DevOps and CI/CD**, **software testing**, **simulation**, **virtualization**, **over-the-air (OTA) updates**, and **software-defined vehicle (SDV)** development.
 
@@ -663,7 +663,7 @@ Covers automotive software engineering practices including **embedded software d
 
 </details>
 
-## ADAS & Autonomous Driving <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/car-front.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/ADAS_and_Autonomous_Driving-202832?style=for-the-badge&logo=carthrottle&logoColor=white" alt="ADAS & Autonomous Driving section" />
 
 Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vision, localization, prediction, planning, decision-making, simulation, verification & validation, and vehicle control for ADAS and autonomous driving.
 
@@ -796,7 +796,7 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 
 </details>
 
-## Connected Vehicles, V2X & Software-Defined Vehicles <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/network.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Connected_Vehicles_V2X_and_Software-Defined_Vehicles-202832?style=for-the-badge&logo=cisco&logoColor=white" alt="Connected Vehicles, V2X & Software-Defined Vehicles section" />
 
 Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle platforms, cloud connectivity, vehicle data APIs, over-the-air (OTA) updates, cybersecurity, and the transition toward zonal and centralized software-defined vehicle architectures.
 
@@ -940,7 +940,7 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 
 </details>
 
-## Functional Safety & Cybersecurity <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/shield-check.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Functional_Safety_and_Cybersecurity-202832?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Functional Safety & Cybersecurity section" />
 
 Covers functional safety, safety of the intended functionality (SOTIF), automotive cybersecurity engineering, safety and security lifecycle processes, hazard analysis, risk assessment, ASIL, TARA, secure development, and international vehicle regulations.
 
@@ -1054,7 +1054,7 @@ Covers functional safety, safety of the intended functionality (SOTIF), automoti
 
 </details>
 
-## Testing, Simulation & Validation <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/flask-conical.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Testing_Simulation_and_Validation-202832?style=for-the-badge&logo=labview&logoColor=white" alt="Testing, Simulation & Validation section" />
 
 Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, model-based development, MIL/SIL/PIL/HIL/VIL testing, real-time simulation, test automation, scenario-based validation, and physical vehicle testing.
 
@@ -1217,7 +1217,7 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 
 [⬆️ Back to Top](#awesome-automotive-engineering-resources)
 
-## Tools & Software <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/wrench.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Tools_and_Software-202832?style=for-the-badge&logo=autodesk&logoColor=white" alt="Tools & Software section" />
 
 A collection of engineering, simulation, CAD/CAE, automotive networking, embedded, diagnostics, testing, and data-analysis tools used across vehicle development.
 
@@ -1307,7 +1307,7 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 
 ---
 
-## Datasets & Open-Source Projects <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/database.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Datasets_and_Open-Source_Projects-202832?style=for-the-badge&logo=postgresql&logoColor=white" alt="Datasets & Open-Source Projects section" />
 
 A collection of automotive datasets, benchmarks, open-source vehicle platforms, simulation projects, and reusable research resources.
 
@@ -1385,7 +1385,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 
 <a id="projects"></a>
 
-## Practical Project Ideas <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/lightbulb.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Practical_Project_Ideas-202832?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Practical Project Ideas section" />
 
 > These are **suggested project ideas**, not existing repository projects — a good way to apply the resources above hands-on. Start with bench setups, simulators, development boards, or legally authorized vehicles before interacting with production vehicle networks.
 
@@ -1638,7 +1638,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 
 [⬆️ Back to Top](#awesome-automotive-engineering-resources)
 
-## Books <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/book-open.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Books-202832?style=for-the-badge&logo=bookstack&logoColor=white" alt="Books section" />
 
 > A curated reading list spanning vehicle fundamentals, dynamics, powertrain, electrification, electronics, software, and intelligent mobility. Publisher pages are preferred; discovery links are used where a stable publisher listing is unavailable.
 
@@ -1687,7 +1687,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 32. **Internal Combustion Engine Fundamentals, 2nd Edition** by John B. Heywood — [![McGraw Hill](https://img.shields.io/badge/McGraw_Hill-Book-D71920?style=flat-square&logo=book-open&logoColor=white)](https://www.mheducation.com/highered/mhp/product/internal-combustion-engine-fundamentals-2e.html?viewOption=student)
 33. **Race Car Vehicle Dynamics** by William F. Milliken & Douglas L. Milliken — [![Milliken Research](https://img.shields.io/badge/Milliken_Research-Book-444444?style=flat-square&logo=book-open&logoColor=white)](https://www.millikenresearch.com/rcvd.html)
 
-## Online Courses <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/graduation-cap.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Online_Courses-202832?style=for-the-badge&logo=googleclassroom&logoColor=white" alt="Online Courses section" />
 
 > Online courses in automobile engineering worth considering:
 
@@ -1747,7 +1747,7 @@ Sources to find more online courses in automobile engineering:
 - [Class Central](https://www.classcentral.com/search?q=automotive%20engineering) — Course catalog or learning platform with engineering and automotive study options.
 - [OpenLearn](https://www.open.edu/openlearn/) — Course catalog or learning platform with engineering and automotive study options.
 
-## Websites <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/globe.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Websites-202832?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Websites section" />
 
 01. [SAE International](https://www.sae.org/) — Society of Automotive Engineers and a major source for automotive standards, technical papers, publications, and engineering resources
 02. [Automotive Engineering](https://saemobilus.sae.org/periodicals/automotive-engineering-june-2026-26autp06) — Current SAE International automotive engineering publication
@@ -1812,7 +1812,7 @@ Sources to find more online courses in automobile engineering:
 62. [EVLease.net](https://evlease.net/) — Electric car lease, UK salary sacrifice and EV loan comparison across 14 countries by effective monthly cost, with each country's EV company-car tax rule and an open CC BY 4.0 dataset
 63. [TireHow](https://www.tirehow.com/) — Free tire-size and wheel-offset calculators for comparing nominal dimensions and estimating wheel-position and backspacing changes.
 
-## Blogs <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/newspaper.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Blogs-202832?style=for-the-badge&logo=medium&logoColor=white" alt="Blogs section" />
 
 > 25 automotive engineering, technology, industry, and enthusiast blogs worth following:
 
@@ -2089,7 +2089,7 @@ Sources for more automotive and engineering Instagram accounts:
 
 </details>
 
-## YouTube Channels <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/youtube.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/YouTube_Channels-202832?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channels section" />
 
 <details>
 <summary><strong>Browse the YouTube channel directory</strong> — expand</summary>
@@ -2175,7 +2175,7 @@ Sources for more automotive and engineering YouTube channels:
 
 </details>
 
-## Podcasts <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/mic.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Podcasts-202832?style=for-the-badge&logo=spotify&logoColor=white" alt="Podcasts section" />
 
 <details>
 <summary><strong>Browse the podcast directory</strong> — expand</summary>
@@ -2281,7 +2281,7 @@ Sources for more automotive podcasts:
 
 </details>
 
-## Journals <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/book-marked.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Journals-202832?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Journals section" />
 
 <details>
 <summary><strong>Browse the journal directory</strong> — expand</summary>
@@ -2457,7 +2457,7 @@ Use a consistent referencing style and, most importantly, follow the citation an
 
 </details>
 
-## Research Papers <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/file-search.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Research_Papers-202832?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Research Papers section" />
 
 <details>
 <summary><strong>Browse research paper sources</strong> — expand</summary>
@@ -2517,7 +2517,7 @@ Use a consistent referencing style and, most importantly, follow the citation an
 
 </details>
 
-## Organizations <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/building-2.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Organizations-202832?style=for-the-badge&logo=wikipedia&logoColor=white" alt="Organizations section" />
 
 <details>
 <summary><strong>Browse organizations and standards bodies</strong> — expand</summary>
@@ -2902,7 +2902,7 @@ Website: [IEC](https://www.iec.ch/)
 
 </details>
 
-## Motorsport & Competitions <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/flag.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Motorsport_and_Competitions-202832?style=for-the-badge&logo=fia&logoColor=white" alt="Motorsport & Competitions section" />
 
 > Student competitions, professional motorsport series, engineering challenges, and communities where automotive and motorsport engineering skills can be applied in practice.
 
@@ -2927,7 +2927,7 @@ Website: [IEC](https://www.iec.ch/)
 - [/r/FSAE](https://www.reddit.com/r/FSAE/) — Community for Formula SAE students, engineers, and teams.
 - [/r/RaceEngineering](https://www.reddit.com/r/RaceEngineering/) — Community focused on race engineering and motorsport technology.
 
-## Jobs & Careers <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/briefcase-business.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Jobs_and_Careers-202832?style=for-the-badge&logo=linkedin&logoColor=white" alt="Jobs & Careers section" />
 
 > Common career paths in automotive engineering and related mobility industries. Salary ranges vary significantly by country, location, experience, specialization, employer, and industry segment; use current job listings and salary data when evaluating compensation.
 
@@ -3043,7 +3043,7 @@ Website: [IEC](https://www.iec.ch/)
 - [Motorsport Jobs](https://www.motorsportjobs.com/) — Jobs and careers across motorsport and racing.
 - [FIA Careers](https://www.fia.com/) — Career opportunities with the Fédération Internationale de l'Automobile.
 
-## Future Scope <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/telescope.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Future_Scope-202832?style=for-the-badge&logo=nasa&logoColor=white" alt="Future Scope section" />
 
 > Automotive engineering is rapidly evolving as vehicles become increasingly electrified, connected, software-defined, automated, and data-driven. Some of the major areas shaping the future of automotive engineering include:
 
@@ -3090,7 +3090,7 @@ Website: [IEC](https://www.iec.ch/)
 
 [⬆️ Back to Top](#awesome-automotive-engineering-resources)
 
-## Contributing <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/git-pull-request.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Contributing-202832?style=for-the-badge&logo=github&logoColor=white" alt="Contributing section" />
 
 Contributions are welcome. Help improve this collection by adding useful resources, correcting information, reporting broken links, or suggesting better ways to organize the directory.
 
@@ -3098,11 +3098,11 @@ Contributions are welcome. Help improve this collection by adding useful resourc
 
 [Open an issue](https://github.com/ajay-bhojani/Awesome-Automotive/issues) · [Read the contribution guide](CONTRIBUTING.md) · [Browse pull requests](https://github.com/ajay-bhojani/Awesome-Automotive/pulls)
 
-## Maintenance <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/settings-2.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Maintenance-202832?style=for-the-badge&logo=dependabot&logoColor=white" alt="Maintenance section" />
 
 The collection is maintained through periodic link verification, duplicate checks, resource review, and community feedback. If you find an outdated entry, please [report it](https://github.com/ajay-bhojani/Awesome-Automotive/issues).
 
-## Reporting Issues & Suggesting Resources <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/message-square-warning.svg" width="18" height="18" alt="" />
+## <img src="https://img.shields.io/badge/Reporting_Issues_and_Suggesting_Resources-202832?style=for-the-badge&logo=github&logoColor=white" alt="Reporting Issues & Suggesting Resources section" />
 
 When reporting a problem, include the resource name, URL, relevant category, and a short explanation. Suggestions for tools, datasets, research, standards, and learning material are especially welcome.
 
