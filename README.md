@@ -838,7 +838,7 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 - [COVESA Vehicle Signal Specification (VSS)](https://covesa.global/project/vehicle-signal-specification/) — open, technology-agnostic data model that standardizes the meaning and structure of vehicle signals such as speed, tire pressure, lights, and vehicle state.
 - [COVESA Vehicle Information Service Specification (VISS)](https://covesa.global/project/vehicle-information-service-specification/) — API specification for accessing vehicle data represented using VSS.
 - [COVESA VSS Tools](https://github.com/COVESA/vss-tools) — tools for working with Vehicle Signal Specification models and transforming vehicle data representations.
-- [W3C Automotive](https://www.w3.org/ecosystems/automotive-transportation/) — web technologies and standards work related to vehicle data, APIs, and automotive applications. (The site returned HTTP 500 during the latest automated check; retained because this is a server-side response, not a confirmed dead page.)
+- [W3C Automotive Working Group archive](https://www.w3.org/groups/wg/auto/) — archived specifications and working-group resources for in-vehicle services and vehicle-data APIs; the group closed in February 2024, with ongoing VISS development continuing through COVESA.
 - [Eclipse Kuksa](https://eclipse.dev/kuksa/) — open-source software and tooling for vehicle data access, VSS-based vehicle abstraction, and connected-vehicle applications.
 
 ### Software-Defined Vehicle Platforms
@@ -2532,7 +2532,7 @@ Website: [JAMA](https://www.jama.or.jp/)
 
 A major Chinese automotive industry association representing vehicle manufacturers, suppliers, and related organizations.
 
-Website: [CAAM](https://www.caam.org.cn/)
+Website: [CAAM](https://en.caam.org.cn/Index/index.html)
 
 ### Society of Indian Automobile Manufacturers (SIAM)
 
