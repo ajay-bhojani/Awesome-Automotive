@@ -633,7 +633,7 @@ Covers automotive software engineering practices including **embedded software d
 ### <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics
 
 <details>
-<summary><strong>🔍 Key Topics</strong></summary>
+<summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics</strong></summary>
 
 - **Embedded C/C++** — core programming languages for automotive ECUs, microcontrollers, and real-time systems.
 - **Real-Time Operating Systems (RTOS)** — task scheduling, interrupts, synchronization, timing, and deterministic execution.
@@ -745,7 +745,7 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 ### <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics
 
 <details>
-<summary><strong>🔍 Key Topics</strong></summary>
+<summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics</strong></summary>
 
 - ADAS architectures
 - Autonomous driving stacks
@@ -889,7 +889,7 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 ### <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics
 
 <details>
-<summary><strong>🔍 Key Topics</strong></summary>
+<summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics</strong></summary>
 
 - Connected vehicles
 - Vehicle-to-Vehicle (V2V)
@@ -1150,7 +1150,7 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 ### <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics
 
 <details>
-<summary><strong>🔍 Key Topics</strong></summary>
+<summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics</strong></summary>
 
 - Model-in-the-Loop (MIL)
 - Software-in-the-Loop (SIL)
