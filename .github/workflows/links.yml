@@ -39,7 +39,8 @@ jobs:
             --timeout 30
             --max-redirects 10
             --max-concurrency 8
-            --accept '200..=299, 403, 429'            './**/*.md'
+            --accept '200..=299, 403, 429'
+            './**/*.md'
           fail: true
           failIfEmpty: true
           format: markdown
