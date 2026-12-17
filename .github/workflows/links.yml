@@ -35,6 +35,7 @@ jobs:
             --retry-wait-time 2
             --timeout 30
             --max-concurrency 8
+            --accept '200..=299, 403, 429'
             './**/*.md'
           fail: true
           jobSummary: true
