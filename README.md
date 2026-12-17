@@ -469,7 +469,7 @@ Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers
 
 - [Eclipse Software Defined Vehicle Landscape](https://projects.eclipse.org/projects/automotive.sdv-landscape) — continuously maintained overview of Eclipse Foundation projects related to software-defined vehicles, including tooling, middleware, RTOS, AI, digital twins, and orchestration.
 
-- [Eclipse Foundation — Automotive and Mobility](https://www.eclipse.org/collaborations/working-groups/automotive/) — open-source automotive software ecosystem covering SDV technologies, tooling, middleware, vehicle platforms, and development frameworks.
+- [Eclipse Foundation — Automotive and Mobility](https://www.eclipse.org/topics/automotive-and-mobility/) — open-source automotive software ecosystem covering SDV technologies, tooling, middleware, vehicle platforms, and development frameworks.
 
 - [Eclipse Kuksa](https://www.eclipse.org/kuksa/) — open-source software ecosystem for connected and software-defined vehicles, including vehicle data access, services, and cloud/edge integration.
 
@@ -499,7 +499,7 @@ Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers
 
 - [Elektrobit](https://www.elektrobit.com/) — automotive embedded software technologies covering AUTOSAR, ECU software, operating systems, cybersecurity, and software-defined vehicle development.
 
-- [NXP Automotive](https://www.nxp.com/applications/automotive/) — semiconductor and embedded-system resources covering automotive microcontrollers, processors, networking, radar, electrification, and vehicle architectures.
+- [NXP Automotive](https://www.nxp.com/applications/automotive:SECURE-CONNECTED-VEHICLE) — semiconductor and embedded-system resources covering automotive microcontrollers, processors, networking, radar, electrification, and vehicle architectures.
 
 - [STMicroelectronics Automotive](https://www.st.com/content/st_com/en/solutions/automotive.html) — automotive microcontrollers, sensors, connectivity, power management, embedded processing, and vehicle electronics resources.
 
@@ -568,7 +568,7 @@ Covers automotive software engineering practices including **embedded software d
 
 - [Eclipse Software Defined Vehicle](https://sdv.eclipse.org/) — open-source ecosystem focused on software-defined vehicle technologies, including vehicle software platforms, middleware, tooling, and cloud-native development.
 
-- [Eclipse Foundation — Automotive and Mobility](https://www.eclipse.org/collaborations/working-groups/automotive/) — open-source automotive ecosystem covering SDV technologies, vehicle software, tooling, middleware, and connected mobility.
+- [Eclipse Foundation — Automotive and Mobility](https://www.eclipse.org/topics/automotive-and-mobility/) — open-source automotive ecosystem covering SDV technologies, vehicle software, tooling, middleware, and connected mobility.
 
 - [Eclipse Kuksa](https://www.eclipse.org/kuksa/) — open-source software ecosystem for connected and software-defined vehicles, including vehicle data access, services, and cloud/edge integration.
 
@@ -736,7 +736,7 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 - [CommonRoad-CriMe](https://github.com/CommonRoad/commonroad-crime) — framework for analyzing and evaluating criticality and safety of motion-planning trajectories.
 - [CommonRoad Motion Planning](https://commonroad.in.tum.de/) — research ecosystem providing standardized scenarios and tools for evaluating autonomous-vehicle motion-planning algorithms.
 - [Apollo Planning](https://github.com/ApolloAuto/apollo/tree/master/modules/planning) — planning modules within Apollo covering behavior and trajectory planning for autonomous vehicles.
-- [Autoware Planning](https://docs.autoware.org/main/design/autoware-architecture/planning/) — planning architecture and components within the Autoware autonomous-driving stack.
+- [Autoware Planning](https://docs.autoware.org/main/design/autoware-architecture-v1/components/planning/) — planning architecture and components within the Autoware autonomous-driving stack.
 
 ### Safety, Regulation & Automation Levels
 
@@ -824,7 +824,7 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 
 - [5G Automotive Association (5GAA)](https://5gaa.org/) — global cross-industry organization developing connected-mobility and C-V2X/5G-V2X solutions, use cases, technical reports, and deployment guidance.
 - [ETSI Intelligent Transport Systems (ITS)](https://www.etsi.org/technical-groups/its/) — European standards and specifications covering cooperative ITS, V2X communications, applications, and conformance testing.
-- [3GPP — V2X](https://www.3gpp.org/technologies/v2x) — cellular V2X specifications and standards covering LTE-V2X, 5G NR-V2X, and related communications technologies.
+- [3GPP — V2X](https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=3180) — cellular V2X specifications and standards covering LTE-V2X, 5G NR-V2X, and related communications technologies.
 - [CAR 2 CAR Communication Consortium](https://www.car-2-car.org/) — industry consortium focused on cooperative intelligent transport systems and vehicle-to-vehicle/infrastructure communication in Europe.
 - [C-V2X](https://www.5gaa.org/c-v2x/) — resources covering cellular vehicle-to-everything communication and its role in connected and automated driving.
 - [IEEE 802.11bd](https://www.ieee802.org/11/Reports/tgbd_update.htm) — IEEE work related to next-generation vehicular communications and enhanced V2X capabilities.
@@ -1145,7 +1145,7 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 
 - [Vector CANoe](https://www.vector.com/int/en/products/products-a-z/software/canoe/) — development and test environment for automotive networks, ECUs, diagnostics, simulation, and automated testing.
 - [Vector CANalyzer](https://www.vector.com/int/en/products/products-a-z/software/canalyzer/) — analysis and measurement tool for automotive communication networks.
-- [ETAS INCA](https://www.etas.com/ww/en/products/) — measurement, calibration, diagnostics, and ECU-development environment.
+- [ETAS INCA](https://www.etas.com/en/products-services/) — measurement, calibration, diagnostics, and ECU-development environment.
 - [dSPACE AutomationDesk](https://www.dspace.com/) — test automation environment for HIL and embedded-system testing.
 - [TPT — Piketec](https://www.piketec.com/) — test automation platform supporting model-based testing, ECU testing, HIL, regression testing, and requirements traceability.
 - [Speedgoat HIL](https://www.speedgoat.com/knowledge-center/whitepapers-and-technical-articles/whitepaper-hardware-in-the-loop-with-matlab-simulink) — real-time HIL testing with MATLAB/Simulink and Speedgoat target machines.
@@ -1269,7 +1269,7 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 - [Vector CANoe](https://www.vector.com/int/en/products/products-a-z/software/canoe/) — development, simulation, diagnostics, analysis, and automated testing environment for automotive networks and ECUs.
 - [Vector CANalyzer](https://www.vector.com/int/en/products/products-a-z/software/canalyzer/) — analysis and measurement tool for CAN, LIN, FlexRay, Automotive Ethernet, and related vehicle networks.
 - [Vector CANape](https://www.vector.com/int/en/products/products-a-z/software/canape/) — ECU measurement, calibration, diagnostics, and data-analysis environment.
-- [ETAS INCA](https://www.etas.com/ww/en/products/) — ECU measurement, calibration, diagnostics, and development environment.
+- [ETAS INCA](https://www.etas.com/en/products-services/) — ECU measurement, calibration, diagnostics, and development environment.
 - [Kvaser](https://kvaser.com/) — CAN/CAN FD hardware and software ecosystem with tools and educational resources for vehicle-network development.
 - [SocketCAN](https://www.kernel.org/doc/html/latest/networking/can.html) — Linux CAN networking implementation providing native CAN support.
 - [Wireshark](https://www.wireshark.org/) — network protocol analyzer useful for Automotive Ethernet and supported CAN-related workflows.
@@ -1624,7 +1624,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 06. [Electric Cars: Business, Engineering, and Policy](https://www.edx.org/certificates/professional-certificate/delftx-electric-cars) — edX
 07. [Electric Vehicle Charging Infrastructure](https://www.coursera.org/learn/plug-into-the-future-ev-charging-essentials) — Coursera
 08. [Introduction to Automotive Engineering and Design](https://www.udemy.com/course/introduction-to-automotive-engineering-and-design/) — Udemy
-09. [Mechanics of Materials I: Fundamentals of Stress & Strain and Axial Loading](https://ocw.mit.edu/courses/3-11-mechanics-of-materials-i-fall-1999/) — MIT OpenCourseWare
+09. [Mechanics of Materials I: Fundamentals of Stress & Strain and Axial Loading](https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/) — MIT OpenCourseWare
 10. [Fundamentals of Combustion](https://ocw.mit.edu/courses/2-51-fundamentals-of-combustion-fall-2010/) — MIT OpenCourseWare
 11. [Vehicle Engineering](https://www.edx.org/school/chalmersx) — University of Liverpool Online
 12. [Introduction to Automotive Embedded Systems](https://www.udemy.com/course/introduction-to-automotive-embedded-systems/) — Udemy
@@ -1649,7 +1649,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 30. [Automotive Software Engineering](https://www.coursera.org/search?query=automotive%20software%20engineering) — Coursera
 31. [Autonomous Driving](https://www.coursera.org/search?query=autonomous%20driving) — Coursera
 32. [Electric Vehicle Systems and Technologies](https://www.coursera.org/search?query=electric%20vehicle%20systems%20and%20technologies) — Coursera
-33. [Automotive Engineering Courses](https://www.nptel.ac.in/courses) — NPTEL
+33. [Automotive Engineering Courses](https://nptel.ac.in/courses) — NPTEL
 34. [Automotive Engineering](https://onlinecourses.nptel.ac.in/) — NPTEL / SWAYAM
 35. [Electric Vehicle Technology](https://www.edx.org/school/delftx) — edX
 36. [Autonomous Vehicles](https://www.edx.org/learn/decision-making/chalmers-university-of-technology-decision-making-for-autonomous-systems) — edX
@@ -1717,7 +1717,7 @@ Sources to find more online courses in automobile engineering:
 42. [MIT OpenCourseWare](https://ocw.mit.edu/) — Free university-level engineering course materials, including mechanics, thermodynamics, controls, materials, and transportation topics
 43. [Eclipse SDV](https://sdv.eclipse.org/) — Open-source software-defined vehicle projects and ecosystem
 44. [Eclipse Foundation Automotive & Mobility](https://www.eclipse.org/automotive/) — Open-source automotive software, connected mobility, embedded systems, and SDV projects
-45. [Linux Foundation Automotive](https://www.automotivelinux.org/-grade-linux) — Open-source platform and ecosystem for automotive infotainment, connected vehicles, and software-defined vehicles
+45. [Linux Foundation Automotive](https://www.automotivelinux.org/) — Open-source platform and ecosystem for automotive infotainment, connected vehicles, and software-defined vehicles
 46. [Uptane](https://uptane.github.io/) — Secure software-update framework for connected and automated vehicles
 47. [CARLA](https://carla.org/) — Open-source simulator for autonomous driving research and development
 48. [Autoware Foundation](https://www.autoware.org/) — Open-source autonomous-driving software ecosystem
@@ -2705,7 +2705,7 @@ Key projects include:
 - Eclipse OpenSOVD
 - Eclipse Kanto
 
-Website: [Eclipse Foundation – Automotive & Mobility](https://www.eclipse.org/collaborations/working-groups/automotive/)
+Website: [Eclipse Foundation – Automotive & Mobility](https://www.eclipse.org/topics/automotive-and-mobility/)
 
 ### Linux Foundation Automotive
 
