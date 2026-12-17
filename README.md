@@ -1759,7 +1759,7 @@ Sources to find more online courses in automobile engineering:
 ## <img src="https://api.iconify.design/lucide/newspaper.svg?color=%232563eb" width="28" height="28" alt="" /> Blogs
 
 <details>
-<summary><strong>Browse the blogs directory</strong> — expand</summary>
+<summary><strong>Browse the Blogs directory</strong> — expand</summary>
 
 
 
@@ -1798,10 +1798,11 @@ Sources for more automotive blogs:
 - [Blogarama — Automobile Engineering Blogs](https://www.blogarama.com/tag/automobile-engineering) — Automotive news, reviews, technology coverage, and industry commentary.
 
 </details>
+
 ## <img src="https://cdn.simpleicons.org/reddit/FF4500" width="22" height="22" alt="" /> Reddit
 
 <details>
-<summary><strong>Browse the reddit directory</strong> — expand</summary>
+<summary><strong>Browse the Reddit directory</strong> — expand</summary>
 
 
 > 30 subreddits related to automobile engineering, automotive technology, vehicle development, motorsports, and car engineering:
@@ -1849,7 +1850,7 @@ Sources for more automotive and engineering subreddits:
 ## <img src="https://cdn.simpleicons.org/quora/B92B27" width="22" height="22" alt="" /> Quora
 
 <details>
-<summary><strong>Browse the quora directory</strong> — expand</summary>
+<summary><strong>Browse the Quora directory</strong> — expand</summary>
 
 
 > 20 Quora topics related to automobile engineering:
@@ -1889,7 +1890,7 @@ Sources for more Quora topics:
 ## <img src="https://cdn.simpleicons.org/facebook/0866FF" width="22" height="22" alt="" /> Facebook
 
 <details>
-<summary><strong>Browse the facebook directory</strong> — expand</summary>
+<summary><strong>Browse the Facebook directory</strong> — expand</summary>
 
 
 > 30 Facebook pages and groups related to automobile engineering:
@@ -1940,7 +1941,7 @@ Sources for more Facebook pages and groups:
 ## <img src="https://cdn.simpleicons.org/instagram/E4405F" width="22" height="22" alt="" /> Instagram
 
 <details>
-<summary><strong>Browse the instagram directory</strong> — expand</summary>
+<summary><strong>Browse the Instagram directory</strong> — expand</summary>
 
 
 > 85 Instagram accounts related to automobile engineering:
