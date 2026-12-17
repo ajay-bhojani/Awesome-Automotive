@@ -19,7 +19,7 @@ A carefully curated collection of resources covering automotive fundamentals, ve
 
 <br/>
 
-[![GitHub Stars](https://img.shields.io/github/stars/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=181717)](https://github.com/ajay-bhojani/Awesome-Automotive/stargazers)
+[![GitHub Stars](https://img.shields.io/github/stars/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=181717)](https://github.com/ajay-bhojani/Awesome-Automotive)
 [![GitHub Forks](https://img.shields.io/github/forks/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=181717)](https://github.com/ajay-bhojani/Awesome-Automotive/forks)
 [![GitHub Issues](https://img.shields.io/github/issues/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=blue)](https://github.com/ajay-bhojani/Awesome-Automotive/issues)
 
@@ -355,7 +355,7 @@ Covers **electric and hybrid vehicles**, **battery technology**, **battery manag
 
 - [U.S. Department of Energy — Vehicle Technologies Office](https://www.energy.gov/eere/vehicles/vehicle-technologies-office) — EV, battery, power electronics, electric-drive, and charging technology research and development resources.
 
-- [Advanced Electric Drive Vehicles](https://www.amazon.com/Advanced-Electric-Drive-Vehicles-Electrification/dp/1466581459) by Ali Emadi — comprehensive reference covering electric and hybrid vehicle architectures, electric machines, power electronics, energy storage, and vehicle electrification (see [Books](#-books)).
+- [Advanced Electric Drive Vehicles](https://www.routledge.com/Advanced-Electric-Drive-Vehicles/Emadi/p/book/9781466597693) by Ali Emadi — comprehensive reference covering electric and hybrid vehicle architectures, electric machines, power electronics, energy storage, and vehicle electrification (see [Books](#-books)).
 
 - [Battery University](https://batteryuniversity.com/) — practical, vendor-neutral explanations of battery chemistry, charging, battery management, safety, performance, and lifecycle considerations.
 
@@ -525,7 +525,7 @@ Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers
 
 - [Automotive Mechatronics: Automotive Networking, Driving Stability Systems, Electronics](https://link.springer.com/book/10.1007/978-3-658-03975-2) by Konrad Reif — reference covering automotive electronics, networking, mechatronics, and vehicle control systems (see [Books](#-books)).
 
-- [Automotive Electronics Design Fundamentals](https://www.amazon.com/Automotive-Electronics-Design-Fundamentals-Zaman/dp/1119977193) by Najamuz Zaman — reference covering automotive electronic system design and engineering fundamentals (see [Books](#-books)).
+- [Automotive Electronics Design Fundamentals](https://link.springer.com/book/10.1007/978-3-319-17584-3) by Najamuz Zaman — reference covering automotive electronic system design and engineering fundamentals (see [Books](#-books)).
 
 ### Key Topics
 
@@ -558,7 +558,7 @@ Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers
 
 Covers automotive software engineering practices including **embedded software development**, **model-based development**, **AUTOSAR**, **RTOS**, **automotive Linux**, **middleware**, **software architecture**, **DevOps and CI/CD**, **software testing**, **simulation**, **virtualization**, **over-the-air (OTA) updates**, and **software-defined vehicle (SDV)** development.
 
-- [Automotive Software Engineering: Principles, Processes, Methods, and Tools](https://www.amazon.com/Automotive-Software-Engineering-Principles-Processes/dp/0768078641) by Jörg Schäuffele — reference covering automotive software engineering processes, methods, tools, and development practices (see [Books](#-books)).
+- [Automotive Software Engineering: Principles, Processes, Methods, and Tools](https://books.google.com/books?q=Automotive+Software+Engineering+Principles+Processes+Methods+Tools+Schauffele) by Jörg Schäuffele — reference covering automotive software engineering processes, methods, tools, and development practices (see [Books](#-books)).
 
 - [MathWorks — Automotive](https://www.mathworks.com/solutions/automotive.html) — MATLAB and Simulink workflows for model-based design, control development, simulation, code generation, testing, and verification.
 
@@ -837,7 +837,7 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 - [COVESA Vehicle Signal Specification (VSS)](https://covesa.global/project/vehicle-signal-specification/) — open, technology-agnostic data model that standardizes the meaning and structure of vehicle signals such as speed, tire pressure, lights, and vehicle state.
 - [COVESA Vehicle Information Service Specification (VISS)](https://covesa.global/project/vehicle-information-service-specification/) — API specification for accessing vehicle data represented using VSS.
 - [COVESA VSS Tools](https://github.com/COVESA/vss-tools) — tools for working with Vehicle Signal Specification models and transforming vehicle data representations.
-- [W3C Automotive](https://www.w3.org/ecosystems/automotive-transportation/) — web technologies and standards work related to vehicle data, APIs, and automotive applications.
+- [W3C Automotive](https://www.w3.org/ecosystems/automotive-transportation/) — web technologies and standards work related to vehicle data, APIs, and automotive applications. (The site returned HTTP 500 during the latest automated check; retained because this is a server-side response, not a confirmed dead page.)
 - [Eclipse Kuksa](https://eclipse.dev/kuksa/) — open-source software and tooling for vehicle data access, VSS-based vehicle abstraction, and connected-vehicle applications.
 
 ### Software-Defined Vehicle Platforms
@@ -1152,7 +1152,7 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 
 ### Crash & Safety Testing
 
-- [Automotive Crash Mechanics — Coursera](https://www.coursera.org/courses?query=automotive%20crash%20mechanics) — course covering crash mechanics, crashworthiness, and automotive crash analysis.
+- [Automotive Crash Mechanics — Coursera](https://www.coursera.org/search?query=automotive%20crash%20mechanics) — course covering crash mechanics, crashworthiness, and automotive crash analysis.
 - [NHTSA Vehicle Safety Research](https://www.nhtsa.gov/research-data) — U.S. vehicle-safety research, testing, crash data, and safety-performance resources.
 - [Euro NCAP](https://www.euroncap.com/) — independent vehicle-safety assessment organization providing crash-test protocols, ratings, and safety research.
 - [IIHS — Insurance Institute for Highway Safety](https://www.iihs.org/) — independent vehicle-safety research and crash-testing organization.
@@ -1314,7 +1314,7 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 - [Zelos Documentation](https://docs.zeloscloud.io/latest/) — documentation covering the Zelos application, SDK, agent, extensions, notebooks, and hardware-data workflows.
 - [BoltPatternHQ](https://boltpatternhq.com/) — automotive wheel-fitment database and lookup platform covering bolt pattern, PCD, center bore, thread size, offset, and related fitment information.
 - [BoltPatternHQ MCP Server](https://github.com/double2dev/boltpatternhq-mcp) — open-source Model Context Protocol server providing AI assistants with access to BoltPatternHQ wheel-fitment reference data.
-- [ANKUSI Wheel Fitment Dataset](https://github.com/david025445) — open CC BY 4.0 dataset of factory wheel specifications including bolt pattern, center bore, lug count, and OE wheel sizes.
+- [ANKUSI Wheel Fitment Dataset](https://ankusiwheels.com/wheel-fitment-dataset/) — open CC BY 4.0 dataset of factory wheel specifications including bolt pattern, center bore, lug count, and OE wheel sizes.
 - [Dirt Bike Plastics Fitment Dataset](https://github.com/dirt-bike-graphics/dirt-bike-graphics.github.io): Open MIT dataset mapping shared bodywork plastics across 175 model years (76 models, 11 motocross and enduro brands) in JSON, Go, and PHP.
 - [Motorcycle Helmet Shell Styles Catalog](https://github.com/dirt-bike-graphics/custom-motorcycle-helmet): Open MIT reference catalog of 33 motorcycle helmet shell silhouettes, paintable 3D surface zones, and finish specifications in JSON, Go, and PHP.
 
@@ -1378,7 +1378,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 
 ### Wheel & Fitment Data
 
-- [ANKUSI Wheel Fitment Dataset](https://github.com/david025445) — open CC BY 4.0 dataset containing factory wheel specifications for thousands of vehicle variants.
+- [ANKUSI Wheel Fitment Dataset](https://ankusiwheels.com/wheel-fitment-dataset/) — open CC BY 4.0 dataset containing factory wheel specifications for thousands of vehicle variants.
 - [BoltPatternHQ](https://boltpatternhq.com/) — searchable automotive wheel-fitment and fastener database.
 - [BoltPatternHQ MCP Server](https://github.com/double2dev/boltpatternhq-mcp) — MCP integration for retrieving BoltPatternHQ automotive fitment data from AI development environments.
 - [OEM Wheel and Tire Specs from Owner's Manuals](https://rimsandtires.net/wheel-specs/dataset/) — open CC BY 4.0 dataset (DOI [10.5281/zenodo.23717588](https://doi.org/10.5281/zenodo.23717588)) of factory tire size, cold tire pressure, wheel size, lug nut torque and TPMS type, each value quoted with its owner's-manual page.
@@ -1569,48 +1569,52 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 
 ## 📚 Books
 
-> 30 books on automotive engineering that you may find helpful:
+> A curated reading list spanning vehicle fundamentals, dynamics, powertrain, electrification, electronics, software, and intelligent mobility. Publisher pages are preferred; discovery links are used where a stable publisher listing is unavailable.
 
-01. Automotive Engineering Fundamentals by Richard Stone — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Engineering-Fundamentals-Richard-Stone/dp/0768009875)
-02. Vehicle Dynamics: Theory and Application by Reza N. Jazar — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Vehicle-Dynamics-Theory-Reza-Jazar/dp/1441911298)
-03. Automotive Electrical and Engine Performance by James D. Halderman — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Electrical-Engine-Performance-6th/dp/0134073641)
-04. Automotive Engineering: Lightweight, Functional, and Novel Materials by Brian Cantor — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Engineering-Lightweight-Functional-Materials/dp/1466587473)
-05. Automotive Suspension and Steering Systems by Don Knowles — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Suspension-Steering-Systems-Don/dp/1428311491)
-06. Modern Engine Tuning by A. Graham Bell — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Modern-Engine-Tuning-A-Graham-Bell/dp/1859606169)
-07. Automotive Air Conditioning and Climate Control Systems by Steven Daly — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Conditioning-Climate-Control-Systems/dp/1859606193)
-08. Automotive Bodywork and Rust Repair by Matt Joseph — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Bodywork-Rust-Repair-Joseph/dp/1932494976)
-09. Automotive Technology: Principles, Diagnosis, and Service by James D. Halderman — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Technology-Principles-Diagnosis-Service/dp/0135224804)
-10. Automotive Mechatronics: Automotive Networking, Driving Stability Systems, Electronics by Konrad Reif — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://link.springer.com/book/10.1007/978-3-658-03975-2)
-11. Advanced Electric Drive Vehicles by Ali Emadi — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Advanced-Electric-Drive-Vehicles-Electrification/dp/1466581459)
-12. Automotive User Interfaces: Creating Interactive Experiences in the Car by Gerrit Meixner — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-User-Interfaces-Interactive-Experiences/dp/1118976377)
-13. Automotive NVH Technology by Gang Sheng — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Technology-Mechanical-Engineering-English/dp/9811028915)
-14. Automotive Systems Engineering by Mohammad Elahinia — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Systems-Engineering-Mohammad-Elahinia/dp/0128094754)
-15. Automotive Electronics Design Fundamentals by Najamuz Zaman — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Electronics-Design-Fundamentals-Zaman/dp/1119977193)
-16. Fundamentals of Vehicle Dynamics by Thomas D. Gillespie — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Fundamentals-Vehicle-Dynamics-Thomas-Gillespie/dp/1560911999)
-17. Vehicle Handling Dynamics: Theory and Application by Masato Abe — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Vehicle-Handling-Dynamics-Application-Masato/dp/0081003909)
-18. Automotive Computer Controlled Systems by Allan Bonnick — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://shop.elsevier.com/books/automotive-computer-controlled-systems/bonnick/978-0-7506-5089-2)
-19. Automotive Engineering: Powertrain, Chassis System and Vehicle Body by David Crolla — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Engineering-Powertrain-Chassis-Vehicle/dp/1466596744)
-20. Automotive Software Engineering: Principles, Processes, Methods, and Tools by Jörg Schäuffele — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Software-Engineering-Principles-Processes/dp/0768078641)
+01. Automotive Engineering Fundamentals by Richard Stone — [Publisher / book details](https://saemobilus.sae.org/books/automotive-engineering-fundamentals-r-199)
+02. Vehicle Dynamics: Theory and Application by Reza N. Jazar — [Publisher / book details](https://link.springer.com/book/10.1007/978-3-031-74458-7)
+03. Automotive Electrical and Engine Performance by James D. Halderman — [Publisher / book details](https://www.pearson.com/en-us/subject-catalog/p/Halderman-Automotive-Electrical-and-Engine-Performance-8th-Edition/P200000001168)
+04. Automotive Engineering: Lightweight, Functional, and Novel Materials by Brian Cantor — [Publisher / book details](https://books.google.com/books?q=Automotive+Engineering+Lightweight+Functional+Novel+Materials+Brian+Cantor)
+05. Automotive Suspension and Steering Systems by Don Knowles — [Publisher / book details](https://www.amazon.com/Automotive-Suspension-Steering-Systems-Don/dp/1428311491)
+06. Modern Engine Tuning by A. Graham Bell — [Publisher / book details](https://books.google.com/books?q=Modern+Engine+Tuning+A+Graham+Bell)
+07. Automotive Air Conditioning and Climate Control Systems by Steven Daly — [Publisher / book details](https://www.sciencedirect.com/book/9780750669559/automotive-air-conditioning-and-climate-control-systems)
+08. Automotive Bodywork and Rust Repair by Matt Joseph — [Publisher / book details](https://www.cartechbooks.com/products/automotive-bodywork-rust-repair)
+09. Automotive Technology: Principles, Diagnosis, and Service by James D. Halderman — [Publisher / book details](https://www.pearson.com/en-us/subject-catalog/p/automotive-technology-principles-diagnosis-and-service/P200000009691)
+10. Automotive Mechatronics: Automotive Networking, Driving Stability Systems, Electronics by Konrad Reif — [Publisher / book details](https://link.springer.com/book/10.1007/978-3-658-03975-2)
+11. Advanced Electric Drive Vehicles by Ali Emadi — [Publisher / book details](https://www.routledge.com/Advanced-Electric-Drive-Vehicles/Emadi/p/book/9781466597693)
+12. Automotive User Interfaces: Creating Interactive Experiences in the Car by Gerrit Meixner — [Publisher / book details](https://books.google.com/books?q=Automotive+User+Interfaces+Creating+Interactive+Experiences+in+the+Car)
+13. Automotive NVH Technology by Gang Sheng — [Publisher / book details](https://www.amazon.com/Automotive-Technology-Mechanical-Engineering-English/dp/9811028915)
+14. Automotive Systems Engineering by Mohammad Elahinia — [Publisher / book details](https://books.google.com/books?q=Automotive+Systems+Engineering+Mohammad+Elahinia)
+15. Automotive Electronics Design Fundamentals by Najamuz Zaman — [Publisher / book details](https://link.springer.com/book/10.1007/978-3-319-17584-3)
+16. Fundamentals of Vehicle Dynamics by Thomas D. Gillespie — [Publisher / book details](https://www.amazon.com/Fundamentals-Vehicle-Dynamics-Thomas-Gillespie/dp/1560911999)
+17. Vehicle Handling Dynamics: Theory and Application by Masato Abe — [Publisher / book details](https://shop.elsevier.com/books/vehicle-handling-dynamics/abe/978-0-08-100390-9)
+18. Automotive Computer Controlled Systems by Allan Bonnick — [Publisher / book details](https://shop.elsevier.com/books/automotive-computer-controlled-systems/bonnick/978-0-7506-5089-2)
+19. Automotive Engineering: Powertrain, Chassis System and Vehicle Body by David Crolla — [Publisher / book details](https://books.google.com/books?q=Automotive+Engineering+Powertrain+Chassis+System+Vehicle+Body+David+Crolla)
+20. Automotive Software Engineering: Principles, Processes, Methods, and Tools by Jörg Schäuffele — [Publisher / book details](https://books.google.com/books?q=Automotive+Software+Engineering+Principles+Processes+Methods+Tools+Schauffele)
 
-21. Electric Vehicle Technology Explained by James Larminie & John Lowry — [![Wiley](https://img.shields.io/badge/Wiley-Book-800000?logo=bookstack&logoColor=white)](https://onlinelibrary.wiley.com/doi/book/10.1002/9781118361146)
+21. Electric Vehicle Technology Explained by James Larminie & John Lowry — [Publisher / book details](https://onlinelibrary.wiley.com/doi/book/10.1002/9781118361146)
 
-22. Battery Management Systems, Volume 1: Battery Modeling by Gregory L. Plett — [![Artech House](https://img.shields.io/badge/Artech_House-Book-333333?logo=bookstack&logoColor=white)](https://us.artechhouse.com/Battery-Management-Systems-Volume-1-P1629.aspx)
+22. Battery Management Systems, Volume 1: Battery Modeling by Gregory L. Plett — [Publisher / book details](https://us.artechhouse.com/Battery-Management-Systems-Volume-1-P1629.aspx)
 
-23. Battery Management Systems, Volume 2: Equivalent-Circuit Methods by Gregory L. Plett — [![Artech House](https://img.shields.io/badge/Artech_House-Book-333333?logo=bookstack&logoColor=white)](https://us.artechhouse.com/Battery-Management-Systems-Volume-II-Equivalent-Circuit-Methods-P1775.aspx)
+23. Battery Management Systems, Volume 2: Equivalent-Circuit Methods by Gregory L. Plett — [Publisher / book details](https://us.artechhouse.com/Battery-Management-Systems-Volume-II-Equivalent-Circuit-Methods-P1775.aspx)
 
-24. Vehicle Dynamics and Control by Rajesh Rajamani — [![Springer](https://img.shields.io/badge/Springer-Book-0071A1?logo=springer&logoColor=white)](https://link.springer.com/book/10.1007/978-1-4614-1433-9)
+24. Vehicle Dynamics and Control by Rajesh Rajamani — [Publisher / book details](https://link.springer.com/book/10.1007/978-1-4614-1433-9)
 
-25. Automotive Control Systems: For Engine, Driveline, and Vehicle by Uwe Kiencke & Lars Nielsen — [![Springer](https://img.shields.io/badge/Springer-Book-0071A1?logo=springer&logoColor=white)](https://books.google.com/books?q=Automotive+Control+Systems+Kiencke+Nielsen)
+25. Automotive Control Systems: For Engine, Driveline, and Vehicle by Uwe Kiencke & Lars Nielsen — [Publisher / book details](https://books.google.com/books?q=Automotive+Control+Systems+Kiencke+Nielsen)
 
-26. Autonomous Driving: Technical, Legal and Social Aspects by Markus Maurer, J. Christian Gerdes, Barbara Lenz & Hermann Winner — [![Springer](https://img.shields.io/badge/Springer-Book-0071A1?logo=springer&logoColor=white)](https://link.springer.com/book/10.1007/978-3-662-48847-8)
+26. Autonomous Driving: Technical, Legal and Social Aspects by Markus Maurer, J. Christian Gerdes, Barbara Lenz & Hermann Winner — [Publisher / book details](https://link.springer.com/book/10.1007/978-3-662-48847-8)
 
-27. Handbook of Driver Assistance Systems by Hermann Winner, Stephan Hakuli, Felix Lotz & Christoph Singer — [![Springer](https://img.shields.io/badge/Springer-Book-0071A1?logo=springer&logoColor=white)](https://books.google.com/books?q=Handbook+of+Driver+Assistance+Systems)
+27. Handbook of Driver Assistance Systems by Hermann Winner, Stephan Hakuli, Felix Lotz & Christoph Singer — [Publisher / book details](https://books.google.com/books?q=Handbook+of+Driver+Assistance+Systems)
 
-28. Automotive Cyber Security: Engineering Principles and Practices by David Ward & Paul Stoker — [![CRC Press](https://img.shields.io/badge/CRC_Press-Book-005A9C?logo=bookstack&logoColor=white)](https://www.routledge.com/)
+28. Automotive Cyber Security: Engineering Principles and Practices by David Ward & Paul Stoker — [Publisher / book details](https://www.routledge.com/)
 
-29. Automotive Ethernet: The Definitive Guide by Daniel J. Durand, Robert Bosch, and related contributors — [![Springer](https://img.shields.io/badge/Springer-Book-0071A1?logo=springer&logoColor=white)](https://link.springer.com/search?query=Automotive+Ethernet)
+29. Automotive Ethernet: The Definitive Guide by Daniel J. Durand, Robert Bosch, and related contributors — [Publisher / book details](https://link.springer.com/search?query=Automotive+Ethernet)
 
-30. Automotive Embedded Systems Handbook by Nicolas Navet & Françoise Simonot-Lion — [![CRC Press](https://img.shields.io/badge/CRC_Press-Book-005A9C?logo=bookstack&logoColor=white)](https://www.routledge.com/)
+30. Automotive Embedded Systems Handbook by Nicolas Navet & Françoise Simonot-Lion — [Publisher / book details](https://www.routledge.com/)
+
+31. **Automotive Handbook, 11th Edition** by Robert Bosch GmbH — [Wiley / book details](https://www.wiley.com/en-in/shop/general-introductory-mechanical-engineering/automotive-handbook-11th-edition-p-9781119911906)
+32. **Internal Combustion Engine Fundamentals, 2nd Edition** by John B. Heywood — [McGraw Hill / book details](https://www.mheducation.com/highered/mhp/product/internal-combustion-engine-fundamentals-2e.html?viewOption=student)
+33. **Race Car Vehicle Dynamics** by William F. Milliken & Douglas L. Milliken — [Author / book details](https://www.millikenresearch.com/rcvd.html)
 
 ## 🎒 Online Courses
 
@@ -1618,19 +1622,19 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 
 01. [Automotive Engineering: Powertrain, Chassis System and Vehicle Body](https://www.coursera.org/courses?query=automobile%20engineering) — Coursera
 02. [Introduction to Automotive Engineering](https://www.edx.org/learn/engineering/chalmers-university-of-technology-electric-and-conventional-vehicles) — edX
-03. [Automotive Systems Engineering](https://ocw.mit.edu/courses/2-993j-automotive-systems-engineering-spring-2013/) — MIT OpenCourseWare
+03. [Automotive Systems Engineering](https://ocw.mit.edu/search/?q=automotive%20systems%20engineering) — MIT OpenCourseWare
 04. [Automotive Engineering: High-Performance Cars](https://www.futurelearn.com/courses/automotive-industrial-technology) — FutureLearn
 05. [Vehicle Dynamics](https://www.udacity.com/course/intro-to-self-driving-cars--nd113) — Udacity
 06. [Electric Cars: Business, Engineering, and Policy](https://www.edx.org/certificates/professional-certificate/delftx-electric-cars) — edX
 07. [Electric Vehicle Charging Infrastructure](https://www.coursera.org/learn/plug-into-the-future-ev-charging-essentials) — Coursera
 08. [Introduction to Automotive Engineering and Design](https://www.udemy.com/course/introduction-to-automotive-engineering-and-design/) — Udemy
 09. [Mechanics of Materials I: Fundamentals of Stress & Strain and Axial Loading](https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/) — MIT OpenCourseWare
-10. [Fundamentals of Combustion](https://ocw.mit.edu/courses/2-51-fundamentals-of-combustion-fall-2010/) — MIT OpenCourseWare
+10. [Fundamentals of Combustion](https://ocw.mit.edu/search/?q=fundamentals%20of%20combustion) — MIT OpenCourseWare
 11. [Vehicle Engineering](https://www.edx.org/school/chalmersx) — University of Liverpool Online
 12. [Introduction to Automotive Embedded Systems](https://www.udemy.com/course/introduction-to-automotive-embedded-systems/) — Udemy
 13. [Automotive Engineering and Design](https://www.edx.org/school/delftx) — edX
 14. [Vehicle Technology: Chassis and Transmission Design](https://www.futurelearn.com/courses/automotive-industrial-technology) — FutureLearn
-15. [Automotive Crash Mechanics](https://www.coursera.org/courses?query=automotive%20crash%20mechanics) — Coursera
+15. [Automotive Crash Mechanics](https://www.coursera.org/search?query=automotive%20crash%20mechanics) — Coursera
 
 16. [Introduction to Automotive Embedded Systems](https://www.coursera.org/learn/introduction-to-automotive-embedded-systems) — Coursera
 17. [Plug Into The Future: EV Charging Essentials](https://www.coursera.org/learn/plug-into-the-future-ev-charging-essentials) — Coursera
@@ -2096,13 +2100,13 @@ Sources for more automotive and engineering YouTube channels:
 
 9. [The Smoking Tire](https://thesmokingtire.com/podcast/) — By Matt Farah and Zack Klapman. Interviews and discussions with engineers, tuners, automotive professionals, and enthusiasts.
 
-10. [CarCast](https://adamcarolla.com/carcast/) — By Adam Carolla and Matt D'Andria. Automotive discussions, reviews, interviews, and car culture.
+10. [CarCast](https://www.youtube.com/@carcastshow) — hosted by Matt D'Andria, Bill Goldberg, and Alistair Weaver, with automotive discussions, reviews, interviews, and car culture.
 
 11. [Into Cars — Car and Driver](https://www.caranddriver.com/podcasts/) — Car and Driver's podcast covering new vehicles, automotive technology, engineering, driving impressions, and the people behind vehicle development.
 
 12. [Everyday Driver — The Car Debate](https://www.everydaydriver.com/) — By Paul Schmucker and Todd Deeken. Discussions about vehicle selection, driving dynamics, ownership, and enthusiast cars.
 
-13. [The MotorTrend Audio Podcast](https://www.motortrend.com/podcasts) — Automotive news, reviews, motorsports, vehicle technology, and discussions with industry professionals.
+13. [MotorTrend](https://www.youtube.com/@MotorTrend) — official channel featuring automotive reviews, motorsports, vehicle technology, and interviews.
 
 14. [Spike's Car Radio](https://podcasts.apple.com/us/podcast/spikes-car-radio/id1247694648) — By Spike Feresten. Automotive conversations featuring industry professionals, enthusiasts, celebrities, and automotive personalities.
 
@@ -2110,7 +2114,7 @@ Sources for more automotive and engineering YouTube channels:
 
 16. [Shift & Steer](https://www.shiftandsteer.com/) — By Brad Fanshaw, Matt D'Andria, and Aaron Hagar. Motorsport, racing, automotive events, vehicles, and enthusiast culture.
 
-17. [The Collecting Cars Podcast](https://collectingcars.com/podcast) — Interviews and discussions about collector cars, auctions, automotive history, and car culture.
+17. [The Collecting Cars Podcast](https://collectingcars.com/zh-Hant/podcasts) — Interviews and discussions about collector cars, auctions, automotive history, and car culture.
 
 18. [The Kibbe and Finnegan Show](https://themusclecarplace.com/kibbe-and-finnegan/) — By Rob Kibbe and Mike Finnegan. Muscle cars, automotive history, builds, racing, and enthusiast culture.
 
