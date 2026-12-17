@@ -355,7 +355,7 @@ Covers **electric and hybrid vehicles**, **battery technology**, **battery manag
 
 - [U.S. Department of Energy — Vehicle Technologies Office](https://www.energy.gov/eere/vehicles/vehicle-technologies-office) — EV, battery, power electronics, electric-drive, and charging technology research and development resources.
 
-- [Advanced Electric Drive Vehicles](https://www.routledge.com/Advanced-Electric-Drive-Vehicles/Emadi/p/book/9781466597693) by Ali Emadi — comprehensive reference covering electric and hybrid vehicle architectures, electric machines, power electronics, energy storage, and vehicle electrification (see [Books](#-books)).
+- [Advanced Electric Drive Vehicles](https://electrification.mcmaster.ca/publications/) by Ali Emadi — comprehensive reference covering electric and hybrid vehicle architectures, electric machines, power electronics, energy storage, and vehicle electrification (see [Books](#-books)).
 
 - [Battery University](https://batteryuniversity.com/) — practical, vendor-neutral explanations of battery chemistry, charging, battery management, safety, performance, and lifecycle considerations.
 
@@ -1574,23 +1574,23 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 01. Automotive Engineering Fundamentals by Richard Stone — [Publisher / book details](https://saemobilus.sae.org/books/automotive-engineering-fundamentals-r-199)
 02. Vehicle Dynamics: Theory and Application by Reza N. Jazar — [Publisher / book details](https://link.springer.com/book/10.1007/978-3-031-74458-7)
 03. Automotive Electrical and Engine Performance by James D. Halderman — [Publisher / book details](https://www.pearson.com/en-us/subject-catalog/p/Halderman-Automotive-Electrical-and-Engine-Performance-8th-Edition/P200000001168)
-04. Automotive Engineering: Lightweight, Functional, and Novel Materials by Brian Cantor — [Publisher / book details](https://books.google.com/books?q=Automotive+Engineering+Lightweight+Functional+Novel+Materials+Brian+Cantor)
+04. Automotive Engineering: Lightweight, Functional, and Novel Materials by Brian Cantor — [Find book details](https://books.google.com/books?q=Automotive+Engineering+Lightweight+Functional+Novel+Materials+Brian+Cantor)
 05. Automotive Suspension and Steering Systems by Don Knowles — [Publisher / book details](https://www.amazon.com/Automotive-Suspension-Steering-Systems-Don/dp/1428311491)
-06. Modern Engine Tuning by A. Graham Bell — [Publisher / book details](https://books.google.com/books?q=Modern+Engine+Tuning+A+Graham+Bell)
+06. Modern Engine Tuning by A. Graham Bell — [Find book details](https://books.google.com/books?q=Modern+Engine+Tuning+A+Graham+Bell)
 07. Automotive Air Conditioning and Climate Control Systems by Steven Daly — [Publisher / book details](https://www.sciencedirect.com/book/9780750669559/automotive-air-conditioning-and-climate-control-systems)
 08. Automotive Bodywork and Rust Repair by Matt Joseph — [Publisher / book details](https://www.cartechbooks.com/products/automotive-bodywork-rust-repair)
 09. Automotive Technology: Principles, Diagnosis, and Service by James D. Halderman — [Publisher / book details](https://www.pearson.com/en-us/subject-catalog/p/automotive-technology-principles-diagnosis-and-service/P200000009691)
 10. Automotive Mechatronics: Automotive Networking, Driving Stability Systems, Electronics by Konrad Reif — [Publisher / book details](https://link.springer.com/book/10.1007/978-3-658-03975-2)
-11. Advanced Electric Drive Vehicles by Ali Emadi — [Publisher / book details](https://www.routledge.com/Advanced-Electric-Drive-Vehicles/Emadi/p/book/9781466597693)
-12. Automotive User Interfaces: Creating Interactive Experiences in the Car by Gerrit Meixner — [Publisher / book details](https://books.google.com/books?q=Automotive+User+Interfaces+Creating+Interactive+Experiences+in+the+Car)
+11. Advanced Electric Drive Vehicles by Ali Emadi — [Author's publication list](https://electrification.mcmaster.ca/publications/)
+12. Automotive User Interfaces: Creating Interactive Experiences in the Car by Gerrit Meixner — [Find book details](https://books.google.com/books?q=Automotive+User+Interfaces+Creating+Interactive+Experiences+in+the+Car)
 13. Automotive NVH Technology by Gang Sheng — [Publisher / book details](https://www.amazon.com/Automotive-Technology-Mechanical-Engineering-English/dp/9811028915)
-14. Automotive Systems Engineering by Mohammad Elahinia — [Publisher / book details](https://books.google.com/books?q=Automotive+Systems+Engineering+Mohammad+Elahinia)
+14. Automotive Systems Engineering by Mohammad Elahinia — [Find book details](https://books.google.com/books?q=Automotive+Systems+Engineering+Mohammad+Elahinia)
 15. Automotive Electronics Design Fundamentals by Najamuz Zaman — [Publisher / book details](https://link.springer.com/book/10.1007/978-3-319-17584-3)
 16. Fundamentals of Vehicle Dynamics by Thomas D. Gillespie — [Publisher / book details](https://www.amazon.com/Fundamentals-Vehicle-Dynamics-Thomas-Gillespie/dp/1560911999)
 17. Vehicle Handling Dynamics: Theory and Application by Masato Abe — [Publisher / book details](https://shop.elsevier.com/books/vehicle-handling-dynamics/abe/978-0-08-100390-9)
 18. Automotive Computer Controlled Systems by Allan Bonnick — [Publisher / book details](https://shop.elsevier.com/books/automotive-computer-controlled-systems/bonnick/978-0-7506-5089-2)
-19. Automotive Engineering: Powertrain, Chassis System and Vehicle Body by David Crolla — [Publisher / book details](https://books.google.com/books?q=Automotive+Engineering+Powertrain+Chassis+System+Vehicle+Body+David+Crolla)
-20. Automotive Software Engineering: Principles, Processes, Methods, and Tools by Jörg Schäuffele — [Publisher / book details](https://books.google.com/books?q=Automotive+Software+Engineering+Principles+Processes+Methods+Tools+Schauffele)
+19. Automotive Engineering: Powertrain, Chassis System and Vehicle Body by David Crolla — [Find book details](https://books.google.com/books?q=Automotive+Engineering+Powertrain+Chassis+System+Vehicle+Body+David+Crolla)
+20. Automotive Software Engineering: Principles, Processes, Methods, and Tools by Jörg Schäuffele — [Find book details](https://books.google.com/books?q=Automotive+Software+Engineering+Principles+Processes+Methods+Tools+Schauffele)
 
 21. Electric Vehicle Technology Explained by James Larminie & John Lowry — [Publisher / book details](https://onlinelibrary.wiley.com/doi/book/10.1002/9781118361146)
 
@@ -1600,17 +1600,17 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 
 24. Vehicle Dynamics and Control by Rajesh Rajamani — [Publisher / book details](https://link.springer.com/book/10.1007/978-1-4614-1433-9)
 
-25. Automotive Control Systems: For Engine, Driveline, and Vehicle by Uwe Kiencke & Lars Nielsen — [Publisher / book details](https://books.google.com/books?q=Automotive+Control+Systems+Kiencke+Nielsen)
+25. Automotive Control Systems: For Engine, Driveline, and Vehicle by Uwe Kiencke & Lars Nielsen — [Find book details](https://books.google.com/books?q=Automotive+Control+Systems+Kiencke+Nielsen)
 
 26. Autonomous Driving: Technical, Legal and Social Aspects by Markus Maurer, J. Christian Gerdes, Barbara Lenz & Hermann Winner — [Publisher / book details](https://link.springer.com/book/10.1007/978-3-662-48847-8)
 
-27. Handbook of Driver Assistance Systems by Hermann Winner, Stephan Hakuli, Felix Lotz & Christoph Singer — [Publisher / book details](https://books.google.com/books?q=Handbook+of+Driver+Assistance+Systems)
+27. Handbook of Driver Assistance Systems by Hermann Winner, Stephan Hakuli, Felix Lotz & Christoph Singer — [Find book details](https://books.google.com/books?q=Handbook+of+Driver+Assistance+Systems)
 
-28. Automotive Cyber Security: Engineering Principles and Practices by David Ward & Paul Stoker — [Publisher / book details](https://www.routledge.com/)
+28. Automotive Cyber Security: Engineering Principles and Practices by David Ward & Paul Stoker — [Find book details](https://books.google.com/books?q=automotive+engineering+books+publisher+catalog)
 
 29. Automotive Ethernet: The Definitive Guide by Daniel J. Durand, Robert Bosch, and related contributors — [Publisher / book details](https://link.springer.com/search?query=Automotive+Ethernet)
 
-30. Automotive Embedded Systems Handbook by Nicolas Navet & Françoise Simonot-Lion — [Publisher / book details](https://www.routledge.com/)
+30. Automotive Embedded Systems Handbook by Nicolas Navet & Françoise Simonot-Lion — [Find book details](https://books.google.com/books?q=automotive+engineering+books+publisher+catalog)
 
 31. **Automotive Handbook, 11th Edition** by Robert Bosch GmbH — [Wiley / book details](https://www.wiley.com/en-in/shop/general-introductory-mechanical-engineering/automotive-handbook-11th-edition-p-9781119911906)
 32. **Internal Combustion Engine Fundamentals, 2nd Edition** by John B. Heywood — [McGraw Hill / book details](https://www.mheducation.com/highered/mhp/product/internal-combustion-engine-fundamentals-2e.html?viewOption=student)
