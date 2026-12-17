@@ -44,12 +44,9 @@ A compact map of the collection. Each pillar links to its main sections; use Git
 |:--|:--|
 | [Why this list exists](#-why-this-list-exists) · [Introduction](#-introduction) · [Roadmap](#roadmap) · [Fundamentals](#-fundamentals) | [Mechanical](#-mechanical--vehicle-engineering) · [EV & BMS](#-electrification-ev-batteries--bms) · [Embedded](#-automotive-electronics--embedded-systems) · [Software](#-automotive-software) · [ADAS](#-adas--autonomous-driving) · [V2X & SDV](#-connected-vehicles-v2x--software-defined-vehicles) · [Safety & Cybersecurity](#️-functional-safety--cybersecurity) · [Testing](#-testing-simulation--validation) |
 | **Tools, Datasets & Projects** | **Learning & Literature** |
-|:--|:--|
 | [Tools & Software](#tools-data) · [Datasets & Open Source](#-datasets--open-source-projects) · [Practical Project Ideas](#projects) | [Books](#-books) · [Courses](#-online-courses) · [Websites](#-websites) · [Blogs](#-blogs) · [Journals](#-journals) · [Research Papers](#-research-papers) |
 | **Community & Media** | **Careers, Organizations & Governance** |
-|:--|:--|
-| [Reddit](#reddit) · [Quora](#quora) · [Facebook](#facebook) · [Instagram](#instagram) · [YouTube](#youtube-channels) · [Podcasts](#-podcasts) | [Organizations](#-organizations) · [Motorsport](#-motorsport--competitions) · [Jobs & Careers](#-jobs--careers) · [Future Scope](#-future-scope) · [Contribute](#-contributing) · [Maintenance](#-maintenance) |
-
+| [Reddit](#reddit) · [Quora](#quora) · [Facebook](#facebook) · [Instagram](#instagram) · [YouTube](#youtube-channels) · [Podcasts](#-podcasts) | [Organizations](#-organizations) · [Motorsport](#-motorsport--competitions) · [Jobs & Careers](#-jobs--careers) · [Future Scope](#-future-scope) · [Contribute](#-contributing) · [Maintenance](#-maintenance)
 ---
 
 ## 🎯 Why This List Exists
@@ -299,11 +296,13 @@ Subjects studied in automobile engineering, along with why each matters:
 
 50. **Sustainable Automotive Engineering** — Life-cycle assessment, sustainable materials, energy efficiency, low-carbon manufacturing, circular economy, and environmental design. *Importance: Reduces the environmental footprint of vehicles throughout their entire lifecycle.*
 
+</details>
+
 <a id="core-domains"></a>
 
 ## 🔧 Mechanical & Vehicle Engineering
 
-</details>
+
 
 
 Classical mechanical engineering disciplines that remain the backbone of vehicle design, spanning **powertrain**, **chassis, suspension & steering**, **braking systems**, **vehicle dynamics**, **materials & manufacturing**, **aerodynamics**, **thermal management**, **NVH**, **durability & reliability**, **vehicle testing**, and **vehicle systems engineering**.
