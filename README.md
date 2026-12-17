@@ -358,6 +358,7 @@ Covers **electric and hybrid vehicles**, **battery technology**, **battery manag
 - [Advanced Electric Drive Vehicles](https://electrification.mcmaster.ca/publications/) by Ali Emadi — comprehensive reference covering electric and hybrid vehicle architectures, electric machines, power electronics, energy storage, and vehicle electrification (see [Books](#-books)).
 
 - [Battery University](https://batteryuniversity.com/) — practical, vendor-neutral explanations of battery chemistry, charging, battery management, safety, performance, and lifecycle considerations.
+- [U.S. Department of Energy — Battery Research](https://www.energy.gov/cmei/vehicles/batteries) — research on advanced battery materials, electrochemical performance, durability, safety, and next-generation vehicle energy storage.
 
 - [NREL Battery Research](https://www.nrel.gov/transportation/battery-research.html) — National Renewable Energy Laboratory research covering battery performance, degradation, safety, materials, manufacturing, and energy-storage technologies.
 
@@ -993,6 +994,7 @@ Covers functional safety, safety of the intended functionality (SOTIF), automoti
 ### Automotive Cybersecurity
 
 - [ISO/SAE 21434 — Road Vehicles: Cybersecurity Engineering](https://www.iso.org/standard/70918.html) — international framework for cybersecurity risk management across the lifecycle of automotive electrical and electronic systems.
+- [NHTSA — Vehicle Cybersecurity](https://www.nhtsa.gov/research/vehicle-cybersecurity) — U.S. research on vehicle cybersecurity, firmware and OTA update security, intrusion detection, and connected-vehicle risks.
 - [ISO/SAE 21434](https://www.iso.org/standard/70918.html) — covers cybersecurity governance, concept, product development, post-development, incident response, and cybersecurity assurance.
 - [ISO/SAE 21434 Revision](https://www.iso.org/standard/70918.html) — the 2021 edition is currently being revised; use the ISO page to track the latest status.
 - [ISO/SAE TR 8477 — Cybersecurity Verification and Validation](https://www.iso.org/standard/83188.html) — technical report addressing planning and execution of cybersecurity verification and validation in the context of ISO/SAE 21434.
@@ -1136,6 +1138,7 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 
 - [ASAM](https://www.asam.net/) — international standards organization developing open standards for automotive testing, measurement, simulation, data exchange, and tool interoperability.
 - [ASAM XIL](https://www.asam.net/standards/detail/xil/) — standardized API for connecting test automation systems with simulation and test benches.
+- [ASAM ODS](https://www.asam.net/standards/detail/ods/) — open data services standard for storing, retrieving, and analyzing measurement, fleet-test, simulation, and vehicle-test data.
 - [ASAM OTX](https://www.asam.net/standards/) — standardized language for describing diagnostic and test sequences.
 - [ASAM MDF](https://www.asam.net/standards/detail/mdf/) — standardized measurement-data format widely used for automotive test and calibration data.
 - [ASAM ODS](https://www.asam.net/standards/detail/ods/) — standard for storing and managing test and measurement data.
@@ -1153,7 +1156,8 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 ### Crash & Safety Testing
 
 - [Automotive Crash Mechanics — Coursera](https://www.coursera.org/search?query=automotive%20crash%20mechanics) — course covering crash mechanics, crashworthiness, and automotive crash analysis.
-- [NHTSA Vehicle Safety Research](https://www.nhtsa.gov/research-data) — U.S. vehicle-safety research, testing, crash data, and safety-performance resources.
+- [NHTSA Vehicle Research & Testing](https://www.nhtsa.gov/research-data/vehicle-research-testing) — official research and laboratory testing covering crash avoidance, crashworthiness, biomechanics, defects analysis, and vehicle safety.
+- [NHTSA Vehicle Crash Test Database](https://data.transportation.gov/Automobiles/Vehicle-Crash-Test-Database-Query-by-vehicle-param/fkwe-2c3r) — searchable engineering crash-test data from research, NCAP, and compliance testing.
 - [Euro NCAP](https://www.euroncap.com/) — independent vehicle-safety assessment organization providing crash-test protocols, ratings, and safety research.
 - [IIHS — Insurance Institute for Highway Safety](https://www.iihs.org/) — independent vehicle-safety research and crash-testing organization.
 
@@ -2383,6 +2387,7 @@ Use a consistent referencing style and, most importantly, follow the citation an
 ### Additional Research Topics & Paper Sources
 
 - [SAE Mobilus — Automotive Research](https://saemobilus.sae.org/)
+- [NHTSA Crash Test Database API & Reference Guides](https://nrd.api.nhtsa.dot.gov/) — API documentation and test-reference guides for vehicle, biomechanics, component, and crash-avoidance test data.
 - [IEEE Xplore — Transportation & Vehicle Research](https://ieeexplore.ieee.org/)
 - [ScienceDirect — Automotive & Transportation Research](https://www.sciencedirect.com/)
 - [SpringerLink — Automotive Engineering](https://link.springer.com/)
