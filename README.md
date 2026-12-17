@@ -126,7 +126,7 @@ Automobile engineering requires a strong foundation in engineering, physics, and
 
 In addition to classroom instruction, students may gain practical experience through internships, co-op programs, or research projects. Pursuing a master's degree or PhD can provide advanced knowledge in specific sub-fields.
 
-# Resources to find schools and programs in automotive engineering:
+### <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/graduation-cap.svg" width="16" height="16" alt="" /> Resources to find schools and programs in automotive engineering:
 
 ### <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/globe-2.svg" width="16" height="16" alt="" /> Global & International
 
@@ -374,7 +374,7 @@ Covers **electric and hybrid vehicles**, **battery technology**, **battery manag
 **Suggested sub-topics for future contributions:**
 
 <details>
-<summary><strong>⚡ Explore advanced EV & battery topics</strong></summary>
+<summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/zap.svg" width="16" height="16" alt="" /> Explore advanced EV & battery topics</strong></summary>
 
 - **Battery Thermal Management** — cooling and heating strategies for cells, modules, and packs.
 - **Battery State Estimation** — state of charge (SOC), state of health (SOH), state of power (SOP), and remaining useful life (RUL).
@@ -510,7 +510,7 @@ Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers
 ### <img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics
 
 <details>
-<summary><strong>🔍 Key Topics</strong></summary>
+<summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics</strong></summary>
 
 - **Electronic Control Units (ECUs)** — microcontrollers, processors, sensors, actuators, memory, communication interfaces, and ECU architectures.
 - **Microcontrollers & Automotive SoCs** — MCU/MPU architectures, peripherals, timers, ADCs, communication interfaces, memory, and automotive-grade processors.
@@ -986,7 +986,7 @@ Covers functional safety, safety of the intended functionality (SOTIF), automoti
 ### Cybersecurity Engineering Topics
 
 <details>
-<summary><strong>🔐 Cybersecurity Engineering Topics</strong></summary>
+<summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/shield-check.svg" width="16" height="16" alt="" /> Cybersecurity Engineering Topics</strong></summary>
 
 - Threat Analysis and Risk Assessment (TARA)
 - Cybersecurity goals
@@ -1034,7 +1034,7 @@ Covers functional safety, safety of the intended functionality (SOTIF), automoti
 ### Key Safety Standards
 
 <details>
-<summary><strong>📋 Key Safety Standards</strong></summary>
+<summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/clipboard-check.svg" width="16" height="16" alt="" /> Key Safety Standards</strong></summary>
 
 - ISO 26262 — Functional Safety
 - ISO 21448 — SOTIF
@@ -3122,7 +3122,7 @@ A community-maintained directory for learning, building, testing, and researchin
 
 **Connect with the maintainer**
 
-[GitHub](https://github.com/ajay-bhojani) · [Twitter / X](https://twitter.com/AjayBhojaniAB) · [LinkedIn](https://www.linkedin.com/in/AjayBhojaniAB/) · [Telegram](https://t.me/Ajay_Bhojani) · [Website](https://ajaybhojaniab.cv/) · [Email](mailto:bhojaniajay2001@gmail.com)
+[GitHub](https://github.com/ajay-bhojani) · [Twitter / X](https://twitter.com/AjayBhojaniAB) · [LinkedIn](https://www.linkedin.com/in/AjayBhojaniAB/) · [Telegram](https://t.me/Ajay_Bhojani) · [Website](https://ajaybhojaniab.cv) · [Email](mailto:bhojaniajay2001@gmail.com)
 
 <sub>Maintained with care by <a href="https://ajaybhojaniab.cv">Ajay Bhojani AB</a>. Contributions from the community are always appreciated.</sub>
 
