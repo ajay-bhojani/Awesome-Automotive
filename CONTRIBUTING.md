@@ -100,6 +100,93 @@ Be respectful, constructive, and open to review feedback. Keep discussions focus
 
 By submitting a contribution, you confirm that you have the right to share the material you submit and that your changes follow the repository's applicable license and GitHub terms.
 
+## Contributors
+
+A sincere thank-you to everyone who has contributed through code, documentation, resource suggestions, corrections, reviews, and maintenance. Your time and knowledge help make this collection more useful to the automotive engineering community.
+
+<table>
+<tr>
+<td align="center" width="16.66%">
+<a href="https://github.com/ajay-bhojani">
+<img src="https://avatars.githubusercontent.com/u/53934145?v=4" width="64" height="64" alt="ajay-bhojani avatar" /><br />
+<strong>Ajay Bhojani AB</strong>
+</a>
+</td>
+<td align="center" width="16.66%">
+<a href="https://github.com/jave-lee">
+<img src="https://avatars.githubusercontent.com/u/282182694?v=4" width="64" height="64" alt="jave-lee avatar" /><br />
+<strong>jave-lee</strong>
+</a>
+</td>
+<td align="center" width="16.66%">
+<a href="https://github.com/SenseiIssei">
+<img src="https://avatars.githubusercontent.com/u/54678128?v=4" width="64" height="64" alt="SenseiIssei avatar" /><br />
+<strong>Jakob</strong>
+</a>
+</td>
+<td align="center" width="16.66%">
+<a href="https://github.com/behoss">
+<img src="https://avatars.githubusercontent.com/u/35468490?v=4" width="64" height="64" alt="behoss avatar" /><br />
+<strong>behoss</strong>
+</a>
+</td>
+<td align="center" width="16.66%">
+<a href="https://github.com/MatinF">
+<img src="https://avatars.githubusercontent.com/u/26184427?v=4" width="64" height="64" alt="MatinF avatar" /><br />
+<strong>MatinF</strong>
+</a>
+</td>
+<td align="center" width="16.66%">
+<a href="https://github.com/cutecatsforyou">
+<img src="https://avatars.githubusercontent.com/u/342011754?v=4" width="64" height="64" alt="cutecatsforyou avatar" /><br />
+<strong>cutecatsforyou</strong>
+</a>
+</td>
+</tr>
+<tr>
+<td align="center" width="16.66%">
+<a href="https://github.com/tanveerhussainisd-ship-it">
+<img src="https://avatars.githubusercontent.com/u/351538450?v=4" width="64" height="64" alt="tanveerhussainisd-ship-it avatar" /><br />
+<strong>tanveerhussainisd-ship-it</strong>
+</a>
+</td>
+<td align="center" width="16.66%">
+<a href="https://github.com/michael-zelos">
+<img src="https://avatars.githubusercontent.com/u/9059603?v=4" width="64" height="64" alt="michael-zelos avatar" /><br />
+<strong>michael-zelos</strong>
+</a>
+</td>
+<td align="center" width="16.66%">
+<a href="https://github.com/hypery11">
+<img src="https://avatars.githubusercontent.com/u/4160414?v=4" width="64" height="64" alt="hypery11 avatar" /><br />
+<strong>hypery11</strong>
+</a>
+</td>
+<td align="center" width="16.66%">
+<a href="https://github.com/david025445">
+<img src="https://avatars.githubusercontent.com/u/204631457?v=4" width="64" height="64" alt="david025445 avatar" /><br />
+<strong>david025445</strong>
+</a>
+</td>
+<td align="center" width="16.66%">
+<a href="https://github.com/double2dev">
+<img src="https://avatars.githubusercontent.com/u/295352235?v=4" width="64" height="64" alt="double2dev avatar" /><br />
+<strong>double2dev</strong>
+</a>
+</td>
+<td align="center" width="16.66%">
+<a href="https://github.com/founden-bot">
+<img src="https://avatars.githubusercontent.com/u/337962266?v=4" width="64" height="64" alt="founden-bot avatar" /><br />
+<strong>founden-bot (automation)</strong>
+</a>
+</td>
+</tr>
+</table>
+
+<sub>Contributor avatars and profile links are sourced from GitHub. Historical commit author names that GitHub does not associate with a user profile may not have a public avatar to display.</sub>
+
+**Special thanks:** WonkaRed and Rafik Salama are also credited in historical commit author metadata that is not linked to a GitHub user profile.
+
 ## Thank You
 
 Every carefully selected resource makes this collection more useful. Thank you for helping maintain an accurate, discoverable, and community-driven automotive engineering knowledge base.
