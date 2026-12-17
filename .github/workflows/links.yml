@@ -30,7 +30,7 @@ jobs:
         with:
           # Accept 403/429 because some legitimate sites block automated clients or rate-limit requests.
           # Keep 404, 5xx, TLS, and network failures blocking so broken resources are not hidden.
-          # Social platforms and the exact book URLs in README.md are intentionally excluded.
+          # Social platforms and book purchase/reference links are listed in .lycheeignore.
           args: >
             --verbose
             --no-progress
@@ -39,9 +39,7 @@ jobs:
             --timeout 30
             --max-redirects 10
             --max-concurrency 8
-            --accept '200..=299, 403, 429'
-            --exclude '(?i)^(?:https?://(?:[a-z0-9-]+\.)*(?:instagram\.com|twitter\.com|x\.com|reddit\.com|facebook\.com|youtube\.com|youtu\.be|quora\.com)(?:/|$)|https://saemobilus\.sae\.org/books/automotive-engineering-fundamentals-r-199|https://link\.springer\.com/book/10\.1007/978-3-031-74458-7|https://www\.pearson\.com/en-us/subject-catalog/p/Halderman-Automotive-Electrical-and-Engine-Performance-8th-Edition/P200000001168|https://books\.google\.com/books\?q=Automotive\+Engineering\+Lightweight\+Functional\+Novel\+Materials\+Brian\+Cantor|https://www\.amazon\.com/Automotive-Suspension-Steering-Systems-Don/dp/1428311491|https://books\.google\.com/books\?q=Modern\+Engine\+Tuning\+A\+Graham\+Bell|https://www\.sciencedirect\.com/book/9780750669559/automotive-air-conditioning-and-climate-control-systems|https://www\.cartechbooks\.com/products/automotive-bodywork-rust-repair|https://www\.pearson\.com/en-us/subject-catalog/p/automotive-technology-principles-diagnosis-and-service/P200000009691|https://link\.springer\.com/book/10\.1007/978-3-658-03975-2|https://electrification\.mcmaster\.ca/publications/|https://books\.google\.com/books\?q=Automotive\+User\+Interfaces\+Creating\+Interactive\+Experiences\+in\+the\+Car|https://www\.amazon\.com/Automotive-Technology-Mechanical-Engineering-English/dp/9811028915|https://books\.google\.com/books\?q=Automotive\+Systems\+Engineering\+Mohammad\+Elahinia|https://link\.springer\.com/book/10\.1007/978-3-319-17584-3|https://www\.amazon\.com/Fundamentals-Vehicle-Dynamics-Thomas-Gillespie/dp/1560911999|https://shop\.elsevier\.com/books/vehicle-handling-dynamics/abe/978-0-08-100390-9|https://shop\.elsevier\.com/books/automotive-computer-controlled-systems/bonnick/978-0-7506-5089-2|https://books\.google\.com/books\?q=Automotive\+Engineering\+Powertrain\+Chassis\+System\+Vehicle\+Body\+David\+Crolla|https://books\.google\.com/books\?q=Automotive\+Software\+Engineering\+Principles\+Processes\+Methods\+Tools\+Schauffele|https://onlinelibrary\.wiley\.com/doi/book/10\.1002/9781118361146|https://us\.artechhouse\.com/Battery-Management-Systems-Volume-1-P1629\.aspx|https://us\.artechhouse\.com/Battery-Management-Systems-Volume-II-Equivalent-Circuit-Methods-P1775\.aspx|https://link\.springer\.com/book/10\.1007/978-1-4614-1433-9|https://books\.google\.com/books\?q=Automotive\+Control\+Systems\+Kiencke\+Nielsen|https://link\.springer\.com/book/10\.1007/978-3-662-48847-8|https://books\.google\.com/books\?q=Handbook\+of\+Driver\+Assistance\+Systems|https://books\.google\.com/books\?q=automotive\+engineering\+books\+publisher\+catalog|https://link\.springer\.com/search\?query=Automotive\+Ethernet|https://www\.wiley\.com/en-in/shop/general-introductory-mechanical-engineering/automotive-handbook-11th-edition-p-9781119911906|https://www\.mheducation\.com/highered/mhp/product/internal-combustion-engine-fundamentals-2e\.html\?viewOption=student|https://www\.millikenresearch\.com/rcvd\.html)'
-            './**/*.md'
+            --accept '200..=299, 403, 429'            './**/*.md'
           fail: true
           failIfEmpty: true
           format: markdown
