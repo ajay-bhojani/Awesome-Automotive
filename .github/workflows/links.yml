@@ -34,8 +34,23 @@ jobs:
             --max-retries 3
             --retry-wait-time 2
             --timeout 30
+            --max-redirects 10
             --max-concurrency 8
+            # Some legitimate sites block automated clients or rate-limit requests.
+            # Accept only those access-control responses; 404/5xx/TLS/network errors still fail.
             --accept '200..=299, 403, 429'
             './**/*.md'
           fail: true
+          failIfEmpty: true
+          format: markdown
+          output: lychee/out.md
           jobSummary: true
+
+      - name: Upload link-check report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lychee-link-check-report
+          path: lychee/out.md
+          if-no-files-found: ignore
+          retention-days: 14
