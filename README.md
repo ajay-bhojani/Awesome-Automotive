@@ -8,7 +8,7 @@
      alt="Awesome Automotive — Engineering Resources"
      width="100%" />
 
-# <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=carthrottle&logoColor=white" width="38" height="30" alt="" /> Awesome Automotive Engineering Resources
+# <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="28" height="28" alt="" /> Awesome Automotive Engineering Resources
 
 **A practical, community-curated directory for automotive engineering.**  
 Explore vehicle systems, electrification, embedded software, intelligent mobility, tools, research, and hands-on projects.
@@ -36,7 +36,7 @@ Explore vehicle systems, electrification, embedded software, intelligent mobilit
 
 ---
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=googlemaps&logoColor=white" width="38" height="30" alt="" /> Directory
+## <img src="https://api.iconify.design/lucide:map.svg?color=%232563eb" width="28" height="28" alt="" /> Directory
 
 A compact map of the collection. Each pillar links to its main sections; use GitHub's page search (`/`) to find individual tools, standards, datasets, and resources.
 
@@ -49,7 +49,7 @@ A compact map of the collection. Each pillar links to its main sections; use Git
 | [Reddit](#reddit) · [Quora](#quora) · [Facebook](#facebook) · [Instagram](#instagram) · [YouTube](#youtube-channels) · [Podcasts](#podcasts) | [Organizations](#organizations) · [Motorsport](#motorsport--competitions) · [Jobs & Careers](#jobs--careers) · [Future Scope](#future-scope) · [Contribute](#contributing) · [Maintenance](#maintenance)
 ---
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=target&logoColor=white" width="38" height="30" alt="" /> Why This List Exists
+## <img src="https://api.iconify.design/lucide:target.svg?color=%232563eb" width="28" height="28" alt="" /> Why This List Exists
 
 **[Ajay Bhojani](https://github.com/Ajay-Bhojani)** created this repository with a simple vision: to make automotive engineering knowledge easier to discover, access, and share.
 
@@ -60,7 +60,7 @@ A compact map of the collection. Each pillar links to its main sections; use Git
 
 The goal isn't just to collect links. It's to build a useful, well-organized knowledge hub for the automotive engineering community.
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=notion&logoColor=white" width="38" height="30" alt="" /> Introduction
+## <img src="https://api.iconify.design/lucide:book-open.svg?color=%232563eb" width="28" height="28" alt="" /> Introduction
 
 Automotive engineering is a multidisciplinary branch of engineering focused on the design, development, manufacturing, testing, and maintenance of vehicles. Rooted in mechanical engineering, it brings together disciplines such as electrical and electronics engineering, computer science, materials science, software engineering, and vehicle safety.
 
@@ -81,7 +81,7 @@ This repository brings together useful resources from across these domains to he
 
 **Want to explore the fundamentals?** Read more on [Wikipedia – Automotive Engineering](https://en.wikipedia.org/wiki/Automotive_engineering).
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=googlemaps&logoColor=white" width="38" height="30" alt="" /> Automotive Engineering Roadmap
+## <img src="https://api.iconify.design/lucide:map.svg?color=%232563eb" width="28" height="28" alt="" /> Automotive Engineering Roadmap
 
 A rough learning path through the field — not strictly linear, but a useful mental model for where to start and where each specialization builds from:
 
@@ -107,9 +107,9 @@ flowchart TD
 
 This roadmap complements — not replaces — the resource lists below.
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=googleclassroom&logoColor=white" width="38" height="30" alt="" /> Fundamentals
+## <img src="https://api.iconify.design/lucide:graduation-cap.svg?color=%232563eb" width="28" height="28" alt="" /> Fundamentals
 
-### <img src="https://api.iconify.design/lucide:book-open.svg?color=%232563eb" width="22" height="22" alt="" /> Study & Curriculum
+### <img src="https://api.iconify.design/lucide:book-open.svg?color=%232563eb" width="26" height="26" alt="" /> Study & Curriculum
 
 Automobile engineering requires a strong foundation in engineering, physics, and mathematics. Students interested in the field should aim to complete a bachelor's degree in mechanical or automotive engineering. Some of the [core subjects](#core-subjects) covered in a typical degree program include:
 
@@ -126,9 +126,9 @@ Automobile engineering requires a strong foundation in engineering, physics, and
 
 In addition to classroom instruction, students may gain practical experience through internships, co-op programs, or research projects. Pursuing a master's degree or PhD can provide advanced knowledge in specific sub-fields.
 
-### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="22" height="22" alt="" /> Resources to find schools and programs in automotive engineering:
+### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="26" height="26" alt="" /> Resources to find schools and programs in automotive engineering:
 
-### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="22" height="22" alt="" /> Global & International
+### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="26" height="26" alt="" /> Global & International
 
 - [EUR-ACE / ENAEE – Accredited Engineering Programmes](https://eurace.enaee.eu/node/163) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 - [Studyportals – Bachelor's Degrees](https://www.bachelorsportal.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
@@ -136,53 +136,53 @@ In addition to classroom instruction, students may gain practical experience thr
 - [FindAMasters – Engineering Master's Programs](https://www.findamasters.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 - [FindAPhD – Engineering PhD Programs](https://www.findaphd.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="22" height="22" alt="" /> United States
+### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="26" height="26" alt="" /> United States
 
 - [ABET – Accredited Program Search](https://www.abet.org/accreditation/find-programs/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 - [College Navigator – National Center for Education Statistics](https://nces.ed.gov/collegenavigator/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> United Kingdom
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> United Kingdom
 
 - [UCAS – Undergraduate Course Search](https://www.ucas.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 - [Engineering Council – Accredited Course Search](https://www.engc.org.uk/education-and-skills/find-your-course) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="22" height="22" alt="" /> Germany
+### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="26" height="26" alt="" /> Germany
 
 - [DAAD – International Degree Programmes](https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 - [DAAD – International Automotive Engineering Programs](https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="22" height="22" alt="" /> Europe
+### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="26" height="26" alt="" /> Europe
 
 - [EUR-ACE – Accredited Engineering Programmes](https://eurace.enaee.eu/node/163) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 - [European Engineering Education Database](https://www.enaee.eu/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="22" height="22" alt="" /> India
+### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="26" height="26" alt="" /> India
 
 - [AICTE – Approved Institutions & Programs](https://www.aicte-india.org/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 - [JoSAA – Engineering Admissions](https://josaa.nic.in/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 - [NIRF – India Rankings](https://www.nirfindia.org/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="22" height="22" alt="" /> Australia & New Zealand
+### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="26" height="26" alt="" /> Australia & New Zealand
 
 - [Study Australia – Course Search](https://www.studyaustralia.gov.au/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 - [Engineers Australia – Accredited Programs](https://www.engineersaustralia.org.au/publications/engineers-australia-accredited-programs) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="22" height="22" alt="" /> Canada
+### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="26" height="26" alt="" /> Canada
 
 - [Engineers Canada – Accredited Engineering Programs](https://engineerscanada.ca/accreditation/accredited-programs) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 - [EduCanada – Study Program Search](https://www.educanada.ca/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="22" height="22" alt="" /> Japan
+### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="26" height="26" alt="" /> Japan
 
 - [JASSO – Study in Japan](https://www.studyinjapan.go.jp/en/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 - [Japan Accreditation Board for Engineering Education (JABEE)](https://www.jabee.org/en/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="22" height="22" alt="" /> South Korea
+### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="26" height="26" alt="" /> South Korea
 
 - [Study in Korea – University & Program Search](https://www.studyinkorea.go.kr/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 - [ABEEK – Accredited Engineering Programs](https://www.abeek.or.kr/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Worldwide University Discovery
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Worldwide University Discovery
 
 - [Wikiversity – Automotive Engineering](https://en.wikiversity.org/wiki/Automotive_engineering) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 - [Wikipedia – Automotive Engineering](https://en.wikipedia.org/wiki/Automotive_engineering) — Official or searchable portal for engineering education, programme discovery, or accreditation.
@@ -192,7 +192,7 @@ Internships, co-ops, and student organizations such as [SAE International](https
 <details>
 <summary><strong>50 Core Subjects</strong> — expand the complete curriculum reference</summary>
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Core Subjects
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Core Subjects
 
 Subjects studied in automobile engineering, along with why each matters:
 
@@ -300,7 +300,7 @@ Subjects studied in automobile engineering, along with why each matters:
 
 <a id="core-domains"></a>
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=autodesk&logoColor=white" width="38" height="30" alt="" /> Mechanical & Vehicle Engineering
+## <img src="https://api.iconify.design/lucide:wrench.svg?color=%232563eb" width="28" height="28" alt="" /> Mechanical & Vehicle Engineering
 
 
 
@@ -328,7 +328,7 @@ Classical mechanical engineering disciplines that remain the backbone of vehicle
 
 > **NVH (Noise, Vibration & Harshness), aerodynamics, thermal management, durability & reliability, simulation, testing, and materials engineering** are treated as integral sub-disciplines of vehicle engineering. See the [Books](#books), [Research Papers](#research-papers), and related technical sections for deeper, citable material on each.
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=tesla&logoColor=white" width="38" height="30" alt="" /> Electrification (EV, Batteries & BMS)
+## <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="28" height="28" alt="" /> Electrification (EV, Batteries & BMS)
 
 Covers **electric and hybrid vehicles**, **battery technology**, **battery management systems (BMS)**, **electric motors**, **power electronics**, **charging infrastructure**, **vehicle-to-grid (V2G)**, **battery thermal management**, **energy management**, and **vehicle electrification architectures**.
 
@@ -400,7 +400,7 @@ Covers **electric and hybrid vehicles**, **battery technology**, **battery manag
 
 </details>
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=intel&logoColor=white" width="38" height="30" alt="" /> Automotive Electronics & Embedded Systems
+## <img src="https://api.iconify.design/lucide:cpu.svg?color=%232563eb" width="28" height="28" alt="" /> Automotive Electronics & Embedded Systems
 
 Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers**, **in-vehicle networking**, **automotive communication protocols**, **diagnostics**, **ECU calibration**, **automotive software architectures**, and **software-defined vehicle (SDV)** technologies, including CAN/CAN FD/CAN XL, LIN, FlexRay, Automotive Ethernet, UDS, DoIP, OBD-II, XCP, and related standards.
 
@@ -507,7 +507,7 @@ Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers
 
 - [Automotive Electronics Design Fundamentals](https://link.springer.com/book/10.1007/978-3-319-17584-3) by Najamuz Zaman — reference covering automotive electronic system design and engineering fundamentals (see [Books](#books)).
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Key Topics
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Key Topics
 
 <details>
 <summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics</strong></summary>
@@ -534,7 +534,7 @@ Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers
 
 </details>
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=github&logoColor=white" width="38" height="30" alt="" /> Automotive Software
+## <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="28" height="28" alt="" /> Automotive Software
 
 Covers automotive software engineering practices including **embedded software development**, **model-based development**, **AUTOSAR**, **RTOS**, **automotive Linux**, **middleware**, **software architecture**, **DevOps and CI/CD**, **software testing**, **simulation**, **virtualization**, **over-the-air (OTA) updates**, and **software-defined vehicle (SDV)** development.
 
@@ -630,7 +630,7 @@ Covers automotive software engineering practices including **embedded software d
 
 - [AUTOMOTIVE SPICE — VDA QMC](https://vda-qmc.de/en/automotive-spice/) — resources and publications related to Automotive SPICE process assessment and automotive software development quality.
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Key Topics
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Key Topics
 
 <details>
 <summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics</strong></summary>
@@ -663,11 +663,11 @@ Covers automotive software engineering practices including **embedded software d
 
 </details>
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=carthrottle&logoColor=white" width="38" height="30" alt="" /> ADAS & Autonomous Driving
+## <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="28" height="28" alt="" /> ADAS & Autonomous Driving
 
 Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vision, localization, prediction, planning, decision-making, simulation, verification & validation, and vehicle control for ADAS and autonomous driving.
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Open-Source Autonomous Driving Platforms
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Open-Source Autonomous Driving Platforms
 
 - [Apollo (Baidu)](https://github.com/ApolloAuto/apollo) — open autonomous driving platform covering perception, localization, prediction, planning, control, simulation, and vehicle integration.
 - [Autoware Foundation](https://autoware.org/) — open-source autonomous driving ecosystem built around ROS 2, with tooling and software for perception, localization, planning, control, and simulation.
@@ -675,7 +675,7 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 - [openpilot (comma.ai)](https://github.com/commaai/openpilot) — open-source driver-assistance system used as a practical reference for production-vehicle ADAS software.
 - [ROS 2](https://docs.ros.org/en/rolling/) — middleware and robotics framework widely used for autonomous vehicle research, prototyping, sensor integration, and robotics software development.
 
-### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="22" height="22" alt="" /> Simulation & Virtual Testing
+### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Simulation & Virtual Testing
 
 - [CARLA Simulator](https://carla.org/) — open-source simulator designed for autonomous driving research, including configurable sensors, vehicles, traffic, environments, and weather.
 - [Eclipse SUMO](https://eclipse.dev/sumo/) — open-source microscopic traffic simulator useful for traffic-flow simulation, scenario generation, routing, and autonomous-driving research.
@@ -685,7 +685,7 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 - [ASAM OpenCRG](https://www.asam.net/standards/detail/opencrg/) — standardized description of road-surface profiles for vehicle and driving simulation.
 - [ASAM OpenLABEL](https://www.asam.net/standards/detail/openlabel/) — standard for describing and exchanging annotations and labels used in perception and autonomous-driving datasets.
 
-### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="22" height="22" alt="" /> Datasets & Benchmarks
+### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Datasets & Benchmarks
 
 - [nuScenes](https://www.nuscenes.org/) — multimodal autonomous-driving dataset containing camera, LiDAR, radar, maps, and annotations for perception and prediction research.
 - [Waymo Open Dataset](https://waymo.com/open/) — large-scale autonomous-driving dataset containing camera and LiDAR data for machine perception and autonomous-driving research.
@@ -695,7 +695,7 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 - [BDD100K](https://www.vis.xyz/bdd100k/) — large-scale driving video dataset supporting tasks such as object detection, lane detection, drivable-area detection, and domain understanding.
 - [Waymo Open Motion Dataset](https://waymo.com/open/data/motion/) — dataset and benchmarks focused on motion forecasting and prediction for autonomous driving.
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Perception, Sensor Fusion & Computer Vision
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Perception, Sensor Fusion & Computer Vision
 
 - [Open3D](https://www.open3d.org/) — open-source library for 3D data processing, point clouds, 3D reconstruction, registration, and visualization.
 - [MMDetection3D](https://github.com/open-mmlab/mmdetection3d) — open-source toolbox for 3D object detection and perception research supporting autonomous-driving datasets and models.
@@ -704,13 +704,13 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 - [TensorRT](https://developer.nvidia.com/tensorrt) — NVIDIA inference optimization SDK commonly used to deploy deep-learning perception models on automotive and edge platforms.
 - [ONNX](https://onnx.ai/) — open model format and ecosystem supporting interoperability between machine-learning frameworks and inference runtimes.
 
-### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="22" height="22" alt="" /> Mapping & Localization
+### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="26" height="26" alt="" /> Mapping & Localization
 
 - [Lanelet2](https://github.com/fzi-forschungszentrum-informatik/Lanelet2) — open-source map format and library for highly detailed road-network representations used in autonomous-driving applications.
 - [OpenStreetMap](https://www.openstreetmap.org/) — open geographic database useful as a source for road-network and map data in research and prototyping.
 - [ROS Navigation / Nav2](https://navigation.ros.org/) — ROS 2 navigation framework providing localization, planning, control, and navigation components applicable to autonomous systems.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Planning, Prediction & Vehicle Control
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Planning, Prediction & Vehicle Control
 
 - [CommonRoad](https://commonroad.in.tum.de/) — open ecosystem for motion planning research, scenario representation, benchmarking, and autonomous-driving algorithms.
 - [CommonRoad-CriMe](https://github.com/CommonRoad/commonroad-crime) — framework for analyzing and evaluating criticality and safety of motion-planning trajectories.
@@ -718,7 +718,7 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 - [Apollo Planning](https://github.com/ApolloAuto/apollo/tree/master/modules/planning) — planning modules within Apollo covering behavior and trajectory planning for autonomous vehicles.
 - [Autoware Planning](https://docs.autoware.org/main/design/autoware-architecture-v1/components/planning/) — planning architecture and components within the Autoware autonomous-driving stack.
 
-### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="22" height="22" alt="" /> Safety, Regulation & Automation Levels
+### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> Safety, Regulation & Automation Levels
 
 - [NHTSA — Automated Vehicle Safety](https://www.nhtsa.gov/vehicle-safety/automated-vehicle-safety) — U.S. government resources covering automated-driving safety, testing, deployment, regulatory activity, and driver-assistance technologies.
 - [SAE J3016 — Taxonomy and Definitions for Driving Automation](https://saemobilus.sae.org/topics/electrical-electronics-and-avionics/automation/driving-automation) — SAE reference for defining driving-automation levels from Level 0 through Level 5. The current SAE listing is J3016_202609.
@@ -726,7 +726,7 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 - [ISO 21448 — Safety of the Intended Functionality (SOTIF)](https://www.iso.org/standard/77490.html) — safety framework addressing hazards arising from functional insufficiencies and foreseeable misuse in road-vehicle functions.
 - [ISO 26262](https://www.iso.org/standard/68383.html) — functional-safety standard for electrical and electronic systems in road vehicles.
 
-### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="22" height="22" alt="" /> Scenario-Based Testing & Verification
+### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Scenario-Based Testing & Verification
 
 - [ASAM OpenX](https://www.asam.net/standards/) — family of open automotive standards supporting interoperable simulation, scenario description, road-network representation, labeling, and testing.
 - [ASAM OpenDRIVE](https://www.asam.net/standards/detail/opendrive/) — road-network representation for simulation and virtual validation.
@@ -734,7 +734,7 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 - [ASAM OpenLABEL](https://www.asam.net/standards/detail/openlabel/) — standardized representation of labels and annotations for automotive perception data.
 - [CARLA ScenarioRunner](https://github.com/carla-simulator/scenario_runner) — scenario-based testing framework for CARLA used to evaluate autonomous-driving systems under predefined driving situations.
 
-### <img src="https://api.iconify.design/lucide:book-open.svg?color=%232563eb" width="22" height="22" alt="" /> Research & Learning
+### <img src="https://api.iconify.design/lucide:book-open.svg?color=%232563eb" width="26" height="26" alt="" /> Research & Learning
 
 - [Stanford AI Lab — Autonomous Driving](https://ai.stanford.edu/) — research resources covering computer vision, robotics, machine learning, and autonomous systems.
 - [Berkeley DeepDrive](https://bdd.berkeley.edu/) — research community and dataset ecosystem focused on computer vision and autonomous driving.
@@ -742,7 +742,7 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 - [NVIDIA Autonomous Vehicles](https://www.nvidia.com/en-us/self-driving-cars/) — resources covering autonomous-driving compute platforms, AI perception, simulation, and vehicle software.
 - [MIT OpenCourseWare](https://ocw.mit.edu/) — open course materials covering robotics, computer vision, machine learning, controls, and related foundations useful for autonomous-driving research.
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Key Topics
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Key Topics
 
 <details>
 <summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics</strong></summary>
@@ -796,11 +796,11 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 
 </details>
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=cisco&logoColor=white" width="38" height="30" alt="" /> Connected Vehicles, V2X & Software-Defined Vehicles
+## <img src="https://api.iconify.design/lucide:network.svg?color=%232563eb" width="28" height="28" alt="" /> Connected Vehicles, V2X & Software-Defined Vehicles
 
 Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle platforms, cloud connectivity, vehicle data APIs, over-the-air (OTA) updates, cybersecurity, and the transition toward zonal and centralized software-defined vehicle architectures.
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> V2X & Connected Mobility
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> V2X & Connected Mobility
 
 - [5G Automotive Association (5GAA)](https://5gaa.org/) — global cross-industry organization developing connected-mobility and C-V2X/5G-V2X solutions, use cases, technical reports, and deployment guidance.
 - [ETSI Intelligent Transport Systems (ITS)](https://www.etsi.org/technical-groups/its/) — European standards and specifications covering cooperative ITS, V2X communications, applications, and conformance testing.
@@ -811,7 +811,7 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 - [SAE J2735](https://www.sae.org/standards/content/j2735_202409/) — SAE standard defining message sets used for connected-vehicle and V2X communications.
 - [SAE J2945](https://www.sae.org/standards/) — SAE standards and recommended practices supporting connected-vehicle communications and performance requirements.
 
-### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="22" height="22" alt="" /> Vehicle Data & Open Automotive APIs
+### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Data & Open Automotive APIs
 
 - [COVESA (Connected Vehicle Systems Alliance)](https://covesa.global/) — open industry ecosystem developing technologies, specifications, and APIs for connected and software-defined vehicles.
 - [COVESA Vehicle Signal Specification (VSS)](https://covesa.global/project/vehicle-signal-specification/) — open, technology-agnostic data model that standardizes the meaning and structure of vehicle signals such as speed, tire pressure, lights, and vehicle state.
@@ -820,7 +820,7 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 - [W3C Automotive Working Group archive](https://www.w3.org/groups/wg/auto/) — archived specifications and working-group resources for in-vehicle services and vehicle-data APIs; the group closed in February 2024, with ongoing VISS development continuing through COVESA.
 - [Eclipse Kuksa](https://eclipse.dev/kuksa/) — open-source software and tooling for vehicle data access, VSS-based vehicle abstraction, and connected-vehicle applications.
 
-### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="22" height="22" alt="" /> Software-Defined Vehicle Platforms
+### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="26" height="26" alt="" /> Software-Defined Vehicle Platforms
 
 - [Eclipse Software Defined Vehicle Working Group](https://www.eclipse.org/collaborations/working-groups/sdv/) — open collaboration ecosystem for scalable, modular, extensible software-defined vehicle platforms.
 - [Eclipse SDV Projects](https://projects.eclipse.org/working-group/eclipse-software-defined-vehicle) — collection of open-source SDV projects covering vehicle software platforms, diagnostics, middleware, tooling, and cloud/edge integration.
@@ -830,14 +830,14 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 - [Eclipse Velocitas](https://eclipse.dev/velocitas/) — development framework for building cloud-connected applications for software-defined vehicles.
 - [Eclipse SDV Landscape](https://eclipse.dev/sdv/) — overview of projects and technologies within the Eclipse SDV ecosystem.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Cloud-Native Automotive Architecture
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Cloud-Native Automotive Architecture
 
 - [SOAFEE](https://www.soafee.io/) — industry-led architecture initiative bringing cloud-native development paradigms, virtualization, and hardware abstraction to automotive software-defined vehicles.
 - [SOAFEE Specifications](https://www.soafee.io/) — specifications and architectural guidance for cloud-native automotive workloads spanning development, deployment, and vehicle-edge environments.
 - [CoreAVI / CoreCollective](https://www.corecollective.io/) — open collaboration ecosystem associated with the evolution of SOAFEE and cloud-native embedded-edge technologies.
 - [Eclipse Foundation Automotive & Mobility](https://automotive.eclipse.org/) — open-source automotive ecosystem covering SDV, vehicle middleware, tooling, simulation, and connected mobility.
 
-### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="22" height="22" alt="" /> OTA Updates & Vehicle Software Lifecycle
+### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="26" height="26" alt="" /> OTA Updates & Vehicle Software Lifecycle
 
 - [Uptane](https://uptane.org/) — secure software-update framework designed specifically for connected vehicles and automotive OTA update systems.
 - [The Update Framework (TUF)](https://theupdateframework.io/) — secure framework for software-update systems and a foundational technology related to Uptane.
@@ -845,7 +845,7 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 - [Eclipse Oniro](https://eclipse-oniro.org/) — open-source operating-system ecosystem for secure, distributed, connected devices and edge computing.
 - [SOTA — Software Over-the-Air](https://www.eclipse.org/) — ecosystem of technologies and frameworks supporting remote vehicle software deployment and lifecycle management.
 
-### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Cybersecurity & Connected-Vehicle Security
+### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Cybersecurity & Connected-Vehicle Security
 
 - [ISO/SAE 21434](https://www.iso.org/standard/70918.html) — international standard for cybersecurity engineering throughout the lifecycle of road-vehicle electrical and electronic systems.
 - [UNECE WP.29](https://unece.org/transport/vehicle-regulations-wp29) — international vehicle-regulation framework covering cybersecurity and software-update requirements.
@@ -853,7 +853,7 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 - [UNECE R156 — Software Updates](https://unece.org/transport/documents/2021/03/standards/un-regulation-no-156-software-update-and-software-updates-management-system) — regulation addressing vehicle software updates and Software Update Management Systems.
 - [Uptane](https://uptane.org/) — secure update architecture protecting automotive OTA systems against compromised repositories, update servers, and vehicle networks.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Vehicle Connectivity & Telematics
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Connectivity & Telematics
 
 - [MQTT](https://mqtt.org/) — lightweight publish/subscribe messaging protocol widely used in IoT, telematics, fleet-management, and vehicle-to-cloud applications.
 - [Eclipse Mosquitto](https://mosquitto.org/) — open-source MQTT broker suitable for connected-device and automotive cloud prototypes.
@@ -861,7 +861,7 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 - [Kuksa.val](https://github.com/eclipse-kuksa) — open-source vehicle abstraction and data-access platform based on the COVESA VSS model.
 - [Eclipse Hono](https://eclipse.dev/hono/) — scalable IoT messaging and device-connectivity framework that can be used as part of vehicle-to-cloud architectures.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Vehicle Networking & Middleware
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Networking & Middleware
 
 - [COVESA Vehicle Signal Specification](https://covesa.global/project/vehicle-signal-specification/) — common semantic model for vehicle data and signals.
 - [AUTOSAR Adaptive Platform](https://www.autosar.org/standards/adaptive-platform/) — service-oriented automotive software platform targeting high-performance computing and connected/automated vehicle applications.
@@ -870,14 +870,14 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 - [DDS — Object Management Group](https://www.omg.org/dds/) — data-distribution middleware standard used in distributed real-time systems and robotics.
 - [ROS 2](https://docs.ros.org/en/rolling/) — robotics middleware ecosystem widely used for autonomous vehicles, connected systems, prototyping, and distributed vehicle applications.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Ethernet & High-Speed Connectivity
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Ethernet & High-Speed Connectivity
 
 - [OPEN Alliance](https://opensig.org/) — industry alliance developing standards and interoperability specifications for automotive Ethernet technologies.
 - [IEEE 802.1](https://www.ieee802.org/1/) — standards family covering Ethernet networking technologies including time-sensitive networking (TSN).
 - [IEEE Time-Sensitive Networking (TSN)](https://1.ieee802.org/tsn/) — Ethernet networking technologies supporting deterministic and time-sensitive communication.
 - [Automotive Ethernet Congress](https://www.automotive-ethernet-congress.com/) — technical resource and industry event focused on automotive Ethernet technologies and applications.
 
-### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="22" height="22" alt="" /> Software-Defined Vehicle Architecture
+### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="26" height="26" alt="" /> Software-Defined Vehicle Architecture
 
 - [Eclipse SDV Working Group](https://www.eclipse.org/collaborations/working-groups/sdv/) — open-source ecosystem for modular and scalable SDV platforms.
 - [COVESA](https://covesa.global/) — open ecosystem for connected-vehicle data, APIs, services, and SDV technologies.
@@ -886,7 +886,7 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 - [Eclipse Kanto](https://eclipse.dev/kanto/) — open-source edge platform for managing connected devices and applications.
 - [Eclipse Zenoh](https://zenoh.io/) — data-centric communication technology connecting distributed applications across vehicle, edge, and cloud environments.
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Key Topics
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Key Topics
 
 <details>
 <summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics</strong></summary>
@@ -940,11 +940,11 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 
 </details>
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=letsencrypt&logoColor=white" width="38" height="30" alt="" /> Functional Safety & Cybersecurity
+## <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="28" height="28" alt="" /> Functional Safety & Cybersecurity
 
 Covers functional safety, safety of the intended functionality (SOTIF), automotive cybersecurity engineering, safety and security lifecycle processes, hazard analysis, risk assessment, ASIL, TARA, secure development, and international vehicle regulations.
 
-### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="22" height="22" alt="" /> Functional Safety
+### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> Functional Safety
 
 - [ISO 26262 — Road Vehicles: Functional Safety](https://www.iso.org/publication/PUB200262.html) — the primary functional-safety standard for electrical and electronic systems in series-production road vehicles, covering management, concept, system, hardware, software, production, operation, supporting processes, and safety analyses.
 - [ISO 26262-2 — Management of Functional Safety](https://www.iso.org/standard/68384.html) — covers management of functional safety throughout the automotive safety lifecycle.
@@ -955,13 +955,13 @@ Covers functional safety, safety of the intended functionality (SOTIF), automoti
 - [ISO/DIS 26262-9](https://www.iso.org/standard/90028.html) — next-generation revision of ISO 26262-9 currently under development.
 - [ISO/DIS 26262-10](https://www.iso.org/standard/90029.html) — next-generation revision of ISO 26262-10 currently under development.
 
-### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="22" height="22" alt="" /> SOTIF — Safety of the Intended Functionality
+### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> SOTIF — Safety of the Intended Functionality
 
 - [ISO 21448 — SOTIF](https://www.iso.org/standard/77490.html) — addresses unreasonable risk arising from functional insufficiencies rather than random or systematic faults, particularly for systems relying on complex sensors and algorithms.
 - [ISO 21448 — SOTIF Overview](https://www.iso.org/standard/77490.html) — includes design, verification, validation, and operational activities needed to achieve and maintain SOTIF.
 - [SOTIF and ADAS/AD](https://www.iso.org/standard/77490.html) — particularly relevant to perception-dependent systems such as emergency intervention systems and automated-driving functions.
 
-### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="22" height="22" alt="" /> Safety Analysis & Engineering
+### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> Safety Analysis & Engineering
 
 - [Hazard Analysis and Risk Assessment (HARA)](https://www.iso.org/standard/68386.html) — fundamental ISO 26262 activity for identifying hazards and determining Automotive Safety Integrity Levels (ASILs).
 - [ASIL — Automotive Safety Integrity Levels](https://www.iso.org/standard/68383.html) — ISO 26262 classification from QM through ASIL A–D based on safety risk.
@@ -970,7 +970,7 @@ Covers functional safety, safety of the intended functionality (SOTIF), automoti
 - [Dependent Failure Analysis (DFA)](https://www.iso.org/standard/68391.html) — analysis of dependent failures that can violate safety assumptions or safety goals.
 - [Safety Case Engineering](https://www.iso.org/standard/77490.html) — structured safety arguments and evidence supporting the safety of complex automotive functions.
 
-### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Cybersecurity
+### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Cybersecurity
 
 - [ISO/SAE 21434 — Road Vehicles: Cybersecurity Engineering](https://www.iso.org/standard/70918.html) — international framework for cybersecurity risk management across the lifecycle of automotive electrical and electronic systems.
 - [NHTSA — Vehicle Cybersecurity](https://www.nhtsa.gov/research/vehicle-cybersecurity) — U.S. research on vehicle cybersecurity, firmware and OTA update security, intrusion detection, and connected-vehicle risks.
@@ -983,7 +983,7 @@ Covers functional safety, safety of the intended functionality (SOTIF), automoti
 - [ISO 24089 — Road Vehicles: Software Update Engineering](https://www.iso.org/standard/77796.html) — engineering guidance for vehicle software-update processes and update packages.
 - [ISO 21434 / UNECE R155 Relationship](https://www.iso.org/standard/70918.html) — ISO/SAE 21434 provides the engineering framework while UNECE R155 establishes regulatory requirements for vehicle cybersecurity management.
 
-### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="22" height="22" alt="" /> Cybersecurity Engineering Topics
+### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="26" height="26" alt="" /> Cybersecurity Engineering Topics
 
 <details>
 <summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/shield-check.svg" width="16" height="16" alt="" /> Cybersecurity Engineering Topics</strong></summary>
@@ -1022,7 +1022,7 @@ Covers functional safety, safety of the intended functionality (SOTIF), automoti
 
 </details>
 
-### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="22" height="22" alt="" /> Functional Safety & Cybersecurity Process Frameworks
+### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="26" height="26" alt="" /> Functional Safety & Cybersecurity Process Frameworks
 
 - [Automotive SPICE (ASPICE)](https://vda-qmc.de/en/automotive-spice/) — process assessment framework widely used to evaluate automotive software and systems-development processes.
 - [VDA QMC](https://vda-qmc.de/) — Quality Management Center of the German Association of the Automotive Industry and home of Automotive SPICE process-assessment resources.
@@ -1031,7 +1031,7 @@ Covers functional safety, safety of the intended functionality (SOTIF), automoti
 - [MISRA C++](https://misra.org.uk/misra-cpp/) — guidelines for developing safer and more reliable C++ software.
 - [AUTOSAR](https://www.autosar.org/) — standardized automotive software architecture supporting safety, security, interoperability, and scalable ECU development.
 
-### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="22" height="22" alt="" /> Key Safety Standards
+### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> Key Safety Standards
 
 <details>
 <summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/clipboard-check.svg" width="16" height="16" alt="" /> Key Safety Standards</strong></summary>
@@ -1054,11 +1054,11 @@ Covers functional safety, safety of the intended functionality (SOTIF), automoti
 
 </details>
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=labview&logoColor=white" width="38" height="30" alt="" /> Testing, Simulation & Validation
+## <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="28" height="28" alt="" /> Testing, Simulation & Validation
 
 Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, model-based development, MIL/SIL/PIL/HIL/VIL testing, real-time simulation, test automation, scenario-based validation, and physical vehicle testing.
 
-### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="22" height="22" alt="" /> X-in-the-Loop Testing
+### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> X-in-the-Loop Testing
 
 - [MIL — Model-in-the-Loop](https://www.mathworks.com/help/simulink/mdl-in-the-loop-testing.html) — validates control algorithms and system models before implementation on production hardware.
 - [SIL — Software-in-the-Loop](https://www.mathworks.com/help/sldv/ug/software-in-the-loop-testing.html) — executes generated or production software against simulated plant models.
@@ -1067,7 +1067,7 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 - [VIL — Vehicle-in-the-Loop](https://www.dspace.com/en/inc/home/news/engineers-insights/blog-vehicle-in-the-loop-sim.cfm) — combines physical vehicle hardware with simulated environments for advanced vehicle-function validation.
 - [XiL — X-in-the-Loop](https://www.asam.net/standards/detail/xil/) — standardized approach for connecting different test environments and test automation systems.
 
-### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="22" height="22" alt="" /> HIL & Real-Time Simulation
+### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> HIL & Real-Time Simulation
 
 - [dSPACE](https://www.dspace.com/) — automotive development and validation platform covering rapid control prototyping, HIL testing, simulation, ECU testing, and autonomous-driving validation.
 - [Speedgoat](https://www.speedgoat.com/) — real-time simulation and HIL testing platforms integrated with MATLAB and Simulink.
@@ -1078,7 +1078,7 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 - [IPG Automotive](https://ipg-automotive.com/) — virtual vehicle development and real-time simulation platform for ADAS, autonomous driving, powertrain, and vehicle dynamics.
 - [dSPACE HIL for Autonomous Driving](https://www.dspace.com/en/ltd/home/learning-center/recordings/learningconnections/video_lc_hil-sensorsimulation.cfm) — HIL validation using physics-based sensor simulation, vehicle-network simulation, and fault injection.
 
-### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="22" height="22" alt="" /> CAE, FEA & Structural Simulation
+### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> CAE, FEA & Structural Simulation
 
 - [Ansys Automotive](https://www.ansys.com/industries/automotive) — simulation tools for structural mechanics, crash, fluids, thermal systems, electromagnetics, batteries, electronics, and vehicle systems.
 - [Ansys](https://www.ansys.com/en-in/products) — broad engineering simulation ecosystem covering structural, thermal, CFD, electromagnetic, battery, electric-motor, and electronics-reliability analysis.
@@ -1088,14 +1088,14 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 - [CalculiX](https://www.calculix.de/) — free and open-source finite-element analysis software for structural and thermal simulation.
 - [OpenFOAM](https://www.openfoam.com/) — open-source computational fluid dynamics platform widely used for aerodynamics, thermal management, and fluid-flow simulation.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> CFD & Aerodynamics
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> CFD & Aerodynamics
 
 - [OpenFOAM](https://www.openfoam.com/) — open-source CFD platform for aerodynamic, thermal, multiphase, and fluid-flow analysis.
 - [NASA Glenn Research Center](https://www.grc.nasa.gov/www/k-12/airplane/) — educational aerodynamics resources covering fundamental aerodynamic principles.
 - [SimScale](https://www.simscale.com/) — cloud-based engineering simulation platform supporting CFD, FEA, and thermal analysis.
 - [Ansys Fluent](https://www.ansys.com/products/fluids/ansys-fluent) — CFD platform for external aerodynamics, thermal management, fluids, and multiphysics applications.
 
-### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="22" height="22" alt="" /> Vehicle Dynamics & Powertrain Simulation
+### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Dynamics & Powertrain Simulation
 
 - [CarSim](https://www.carsim.com/) — vehicle-dynamics simulation environment for handling, ride, braking, steering, and ADAS development.
 - [TruckSim](https://www.carsim.com/products/trucksim/) — vehicle-dynamics simulation environment for trucks and commercial vehicles.
@@ -1103,7 +1103,7 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 - [AVL CRUISE M](https://www.avl.com/en-in/simulation-solutions) — vehicle and powertrain simulation environment for conventional, hybrid, and electric vehicles.
 - [Eclipse SUMO](https://eclipse.dev/sumo/) — open-source traffic simulation platform useful for traffic, routing, connected vehicles, and autonomous-driving research.
 
-### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="22" height="22" alt="" /> Autonomous Driving Simulation & Validation
+### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Autonomous Driving Simulation & Validation
 
 - [CARLA](https://carla.org/) — open-source autonomous-driving simulator supporting configurable environments, sensors, vehicles, traffic, and weather.
 - [CARLA ScenarioRunner](https://github.com/carla-simulator/scenario_runner) — scenario-based testing framework for evaluating autonomous-driving systems.
@@ -1113,7 +1113,7 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 - [ASAM OpenSCENARIO](https://www.asam.net/standards/detail/openscenario-xml/) — standardized representation of dynamic driving scenarios for ADAS and autonomous-driving validation.
 - [ASAM OpenLABEL](https://www.asam.net/standards/detail/openlabel/) — standardized format for representing labels and annotations used in automotive perception datasets.
 
-### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Test Standards & APIs
+### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Test Standards & APIs
 
 - [ASAM](https://www.asam.net/) — international standards organization developing open standards for automotive testing, measurement, simulation, data exchange, and tool interoperability.
 - [ASAM XIL](https://www.asam.net/standards/detail/xil/) — standardized API for connecting test automation systems with simulation and test benches.
@@ -1123,7 +1123,7 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 - [ASAM ODS](https://www.asam.net/standards/detail/ods/) — standard for storing and managing test and measurement data.
 - [ASAM OpenSCENARIO](https://www.asam.net/standards/detail/openscenario-xml/) — scenario description standard for automated-driving simulation and validation.
 
-### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="22" height="22" alt="" /> Test Automation & ECU Validation
+### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="26" height="26" alt="" /> Test Automation & ECU Validation
 
 - [Vector CANoe](https://www.vector.com/int/en/products/products-a-z/software/canoe/) — development and test environment for automotive networks, ECUs, diagnostics, simulation, and automated testing.
 - [Vector CANalyzer](https://www.vector.com/int/en/products/products-a-z/software/canalyzer/) — analysis and measurement tool for automotive communication networks.
@@ -1132,7 +1132,7 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 - [TPT — Piketec](https://www.piketec.com/) — test automation platform supporting model-based testing, ECU testing, HIL, regression testing, and requirements traceability.
 - [Speedgoat HIL](https://www.speedgoat.com/knowledge-center/whitepapers-and-technical-articles/whitepaper-hardware-in-the-loop-with-matlab-simulink) — real-time HIL testing with MATLAB/Simulink and Speedgoat target machines.
 
-### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="22" height="22" alt="" /> Crash & Safety Testing
+### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> Crash & Safety Testing
 
 - [Automotive Crash Mechanics — Coursera](https://www.coursera.org/search?query=automotive%20crash%20mechanics) — course covering crash mechanics, crashworthiness, and automotive crash analysis.
 - [NHTSA Vehicle Research & Testing](https://www.nhtsa.gov/research-data/vehicle-research-testing) — official research and laboratory testing covering crash avoidance, crashworthiness, biomechanics, defects analysis, and vehicle safety.
@@ -1140,14 +1140,14 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 - [Euro NCAP](https://www.euroncap.com/) — independent vehicle-safety assessment organization providing crash-test protocols, ratings, and safety research.
 - [IIHS — Insurance Institute for Highway Safety](https://www.iihs.org/) — independent vehicle-safety research and crash-testing organization.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Model-Based Engineering
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Model-Based Engineering
 
 - [MathWorks Automotive](https://www.mathworks.com/solutions/automotive.html) — MATLAB and Simulink ecosystem for model-based design, simulation, code generation, testing, and automotive controls.
 - [Simulink Test](https://www.mathworks.com/products/simulink-test.html) — test authoring and automated testing for model-based systems.
 - [Simulink Design Verifier](https://www.mathworks.com/products/simulink-design-verifier.html) — formal-methods-based analysis for detecting design errors and proving properties of Simulink models.
 - [Polyspace](https://www.mathworks.com/products/polyspace.html) — static-analysis tools for detecting runtime errors and verifying C/C++ code used in embedded systems.
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Key Topics
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Key Topics
 
 <details>
 <summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics</strong></summary>
@@ -1217,11 +1217,11 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 
 [⬆️ Back to Top](#awesome-automotive-engineering-resources)
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=autodesk&logoColor=white" width="38" height="30" alt="" /> Tools & Software
+## <img src="https://api.iconify.design/lucide:wrench.svg?color=%232563eb" width="28" height="28" alt="" /> Tools & Software
 
 A collection of engineering, simulation, CAD/CAE, automotive networking, embedded, diagnostics, testing, and data-analysis tools used across vehicle development.
 
-### <img src="https://api.iconify.design/lucide:wrench.svg?color=%232563eb" width="22" height="22" alt="" /> Model-Based Design & Control
+### <img src="https://api.iconify.design/lucide:wrench.svg?color=%232563eb" width="26" height="26" alt="" /> Model-Based Design & Control
 
 - [MATLAB / Simulink](https://www.mathworks.com/products/simulink.html) — model-based design, multidomain simulation, automatic code generation, and verification for automotive control systems.
 - [Stateflow](https://www.mathworks.com/products/stateflow.html) — state-machine and flow-chart modeling for control logic and embedded software.
@@ -1230,7 +1230,7 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 - [OpenModelica](https://openmodelica.org/) — open-source Modelica-based modeling and simulation environment for multidomain engineering systems.
 - [Modelica](https://modelica.org/) — open, equation-based modeling language for complex physical systems.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> CAD, CAE & Vehicle Engineering
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> CAD, CAE & Vehicle Engineering
 
 - [CATIA](https://www.3ds.com/products/catia) — CAD/CAE platform widely used for automotive product design, engineering, surfacing, assemblies, and manufacturing development.
 - [SOLIDWORKS](https://www.solidworks.com/) — mechanical CAD and product-development platform used for components, assemblies, and engineering design.
@@ -1243,7 +1243,7 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 - [OpenFOAM](https://www.openfoam.com/) — open-source computational fluid dynamics platform widely used for aerodynamics and thermal-fluid simulation.
 - [CalculiX](https://www.calculix.de/) — free and open-source finite-element analysis software for structural and thermal analysis.
 
-### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="22" height="22" alt="" /> Vehicle Dynamics & Virtual Vehicle Simulation
+### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Dynamics & Virtual Vehicle Simulation
 
 - [CarSim](https://www.carsim.com/) — vehicle-dynamics simulation environment for handling, ride, braking, steering, and ADAS development.
 - [TruckSim](https://www.carsim.com/products/trucksim/) — vehicle-dynamics simulation environment for commercial vehicles.
@@ -1251,7 +1251,7 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 - [AVL](https://www.avl.com/) — engineering and simulation solutions covering powertrain, electrification, vehicle dynamics, ADAS, testing, and development.
 - [SimScale](https://www.simscale.com/) — cloud-based engineering simulation platform supporting CFD, FEA, and thermal analysis.
 
-### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Networks, Diagnostics & ECU Development
+### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Networks, Diagnostics & ECU Development
 
 - [Vector CANoe](https://www.vector.com/int/en/products/products-a-z/software/canoe/) — development, simulation, diagnostics, analysis, and automated testing environment for automotive networks and ECUs.
 - [Vector CANalyzer](https://www.vector.com/int/en/products/products-a-z/software/canalyzer/) — analysis and measurement tool for CAN, LIN, FlexRay, Automotive Ethernet, and related vehicle networks.
@@ -1267,7 +1267,7 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 - [DBC Editor](https://www.csselectronics.com/pages/dbc-editor-can-bus-database) — free online DBC editor (incl. J1939, OBD2 and multiplexing) that runs locally in the browser.
 - [J1939 PGN Converter](https://www.csselectronics.com/pages/j1939-pgn-conversion-tool) — free online tool to convert 29-bit CAN IDs to J1939 PGNs and back.
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Robotics & Autonomous Driving
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Robotics & Autonomous Driving
 
 - [ROS 2](https://www.ros.org/) — robotics middleware ecosystem widely used for autonomous vehicles, robotics, sensor integration, simulation, and distributed systems.
 - [Autoware](https://autoware.org/) — open-source autonomous-driving software stack built around ROS 2.
@@ -1277,7 +1277,7 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 - [OpenCV](https://opencv.org/) — computer-vision library widely used for automotive perception and image-processing pipelines.
 - [PCL — Point Cloud Library](https://pointclouds.org/) — open-source library for 3D point-cloud processing and perception.
 
-### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Embedded Software
+### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Embedded Software
 
 - [AUTOSAR](https://www.autosar.org/) — standardized automotive software architecture for ECU development.
 - [Automotive Grade Linux](https://www.automotivelinux.org/) — Linux Foundation project providing an open software platform for automotive applications.
@@ -1286,7 +1286,7 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 - [Eclipse Kuksa](https://eclipse.dev/kuksa/) — open-source ecosystem for vehicle data access and software-defined vehicle applications.
 - [Eclipse Velocitas](https://eclipse.dev/velocitas/) — framework for developing cloud-connected applications for software-defined vehicles.
 
-### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Testing & HIL
+### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Testing & HIL
 
 - [dSPACE](https://www.dspace.com/) — development and validation platform covering rapid control prototyping, HIL testing, ECU validation, and autonomous-driving simulation.
 - [Speedgoat](https://www.speedgoat.com/) — real-time simulation and HIL platforms integrated with MATLAB and Simulink.
@@ -1295,7 +1295,7 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 - [ASAM](https://www.asam.net/) — open automotive standards for testing, simulation, measurement, data exchange, and tool interoperability.
 - [ASAM XIL](https://www.asam.net/standards/detail/xil/) — standardized API for connecting test automation systems with simulation and test benches.
 
-### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Data & Hardware Testing
+### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Data & Hardware Testing
 
 - [Zelos](https://zeloscloud.io/) — data platform for hardware systems that supports real-time and recorded telemetry, testing, analysis, visualization, and hardware integrations.
 - [Zelos Documentation](https://docs.zeloscloud.io/latest/) — documentation covering the Zelos application, SDK, agent, extensions, notebooks, and hardware-data workflows.
@@ -1307,11 +1307,11 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 
 ---
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=postgresql&logoColor=white" width="38" height="30" alt="" /> Datasets & Open-Source Projects
+## <img src="https://api.iconify.design/lucide:database.svg?color=%232563eb" width="28" height="28" alt="" /> Datasets & Open-Source Projects
 
 A collection of automotive datasets, benchmarks, open-source vehicle platforms, simulation projects, and reusable research resources.
 
-### <img src="https://api.iconify.design/lucide:database.svg?color=%232563eb" width="22" height="22" alt="" /> Autonomous Driving Datasets
+### <img src="https://api.iconify.design/lucide:database.svg?color=%232563eb" width="26" height="26" alt="" /> Autonomous Driving Datasets
 
 - [nuScenes](https://www.nuscenes.org/) — large-scale multimodal autonomous-driving dataset containing camera, LiDAR, radar, maps, and annotations.
 - [Waymo Open Dataset](https://waymo.com/open/) — large-scale autonomous-driving dataset covering perception, motion, interaction prediction, scenario generation, and related research tasks.
@@ -1322,7 +1322,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - [Mapillary](https://www.mapillary.com/) — crowdsourced street-level imagery platform useful for mapping and computer-vision research.
 - [OpenStreetMap](https://www.openstreetmap.org/) — open geographic database providing road and map data useful for automotive research, navigation, and simulation.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Open-Source Platforms
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Open-Source Platforms
 
 - [Apollo](https://github.com/ApolloAuto/apollo) — open autonomous-driving platform covering perception, localization, planning, prediction, control, and vehicle integration.
 - [Autoware](https://github.com/autowarefoundation/autoware) — open-source autonomous-driving stack built around ROS 2.
@@ -1334,7 +1334,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - [Eclipse Velocitas](https://eclipse.dev/velocitas/) — open-source framework for cloud-connected vehicle applications.
 - [COVESA](https://covesa.global/) — open ecosystem for connected-vehicle technologies, vehicle data models, APIs, and software-defined vehicles.
 
-### <img src="https://api.iconify.design/lucide:lightbulb.svg?color=%232563eb" width="22" height="22" alt="" /> Perception & Computer Vision Projects
+### <img src="https://api.iconify.design/lucide:lightbulb.svg?color=%232563eb" width="26" height="26" alt="" /> Perception & Computer Vision Projects
 
 - [OpenCV](https://github.com/opencv/opencv) — open-source computer-vision library.
 - [Open3D](https://github.com/isl-org/Open3D) — open-source 3D data-processing library.
@@ -1342,7 +1342,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - [MMDetection3D](https://github.com/open-mmlab/mmdetection3d) — open-source toolbox for 3D object detection and perception research.
 - [OpenMMLab](https://github.com/open-mmlab) — collection of open-source computer-vision and machine-learning projects, including perception tools relevant to autonomous driving.
 
-### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="22" height="22" alt="" /> Vehicle Simulation & Testing
+### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Simulation & Testing
 
 - [CARLA](https://github.com/carla-simulator/carla) — open-source simulator for autonomous-driving research.
 - [ScenarioRunner](https://github.com/carla-simulator/scenario_runner) — scenario-based testing framework for CARLA.
@@ -1352,7 +1352,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - [ASAM OpenSCENARIO](https://www.asam.net/standards/detail/openscenario-xml/) — standardized dynamic driving-scenario format.
 - [ASAM OpenLABEL](https://www.asam.net/standards/detail/openlabel/) — standardized format for automotive perception annotations and labels.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Networking & Diagnostics
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Networking & Diagnostics
 
 - [SocketCAN](https://www.kernel.org/doc/html/latest/networking/can.html) — Linux implementation of CAN networking.
 - [python-can](https://github.com/hardbyte/python-can) — Python library for CAN-bus communication.
@@ -1363,21 +1363,21 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - [CAN Bus Reverse Engineering Skills](https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills) — open-source Claude Code skills for reverse engineering CAN signals into DBC files with python-can.
 - [Caruspex](https://github.com/SenseiIssei/Caruspex) — open-source (MIT) car diagnostics desktop app in Rust for reading and clearing fault codes and live data from every control unit over OBD-II, UDS and K-Line, with ELM327, J2534, SocketCAN, KKL, BMW ENET and DoIP adapters.
 
-### <img src="https://api.iconify.design/lucide:database.svg?color=%232563eb" width="22" height="22" alt="" /> Wheel & Fitment Data
+### <img src="https://api.iconify.design/lucide:database.svg?color=%232563eb" width="26" height="26" alt="" /> Wheel & Fitment Data
 
 - [ANKUSI Wheel Fitment Dataset](https://ankusiwheels.com/wheel-fitment-dataset/) — open CC BY 4.0 dataset containing factory wheel specifications for thousands of vehicle variants.
 - [BoltPatternHQ](https://boltpatternhq.com/) — searchable automotive wheel-fitment and fastener database.
 - [BoltPatternHQ MCP Server](https://github.com/double2dev/boltpatternhq-mcp) — MCP integration for retrieving BoltPatternHQ automotive fitment data from AI development environments.
 - [OEM Wheel and Tire Specs from Owner's Manuals](https://rimsandtires.net/wheel-specs/dataset/) — open CC BY 4.0 dataset (DOI [10.5281/zenodo.23717588](https://doi.org/10.5281/zenodo.23717588)) of factory tire size, cold tire pressure, wheel size, lug nut torque and TPMS type, each value quoted with its owner's-manual page.
 
-### <img src="https://api.iconify.design/lucide:database.svg?color=%232563eb" width="22" height="22" alt="" /> Vehicle Reliability & Inspection Data
+### <img src="https://api.iconify.design/lucide:database.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Reliability & Inspection Data
 
 - [DVSA Anonymised MOT Tests and Results](https://www.data.gov.uk/dataset/e3939ef8-30c7-4ca8-9c7c-ad9475cc9b2f/anonymised-mot-tests-and-results) — every MOT roadworthiness test in Great Britain since 2005, with make, model, mileage, result and failure items, under the Open Government Licence.
 - [UK MOT Reliability Index](https://getfreecarcheck.co.uk/data) — first-time MOT fail rates for 553 car and van models from 105 million DVSA tests (2022 to 2024), compared with vehicles of the same age and mileage, as CSV under the Open Government Licence.
 - [UK MOT Failures by Car Model](https://getfreecarcheck.co.uk/research/mot-failures-by-model) — the component areas (brakes, suspension, lights, tyres and more) and top fail reasons for each model against the national rate, as CSV with a Zenodo DOI.
 - [UK First MOT Fail Rates by Car Model](https://getfreecarcheck.co.uk/research/first-mot-fail-rates) — how often each model fails its first MOT at three years old, from 7.4 million tests, with the full CSV and a Zenodo DOI.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Other Useful Open Automotive Resources
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Other Useful Open Automotive Resources
 
 - [Awesome Automotive](https://github.com/ajay-bhojani/Awesome-Automotive) — this repository: a curated collection of automotive engineering resources, tools, datasets, standards, courses, books, and open-source projects.
 - [Awesome ROS](https://github.com/ahundt/awesome-robotics) — curated robotics resources relevant to ROS and autonomous-system development.
@@ -1385,14 +1385,14 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 
 <a id="projects"></a>
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=opensourceinitiative&logoColor=white" width="38" height="30" alt="" /> Practical Project Ideas
+## <img src="https://api.iconify.design/lucide:lightbulb.svg?color=%232563eb" width="28" height="28" alt="" /> Practical Project Ideas
 
 > These are **suggested project ideas**, not existing repository projects — a good way to apply the resources above hands-on. Start with bench setups, simulators, development boards, or legally authorized vehicles before interacting with production vehicle networks.
 
 <details>
 <summary><strong>Diagnostics, CAN & Automotive Networks</strong></summary>
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Diagnostics, CAN & Automotive Networks
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Diagnostics, CAN & Automotive Networks
 
 - **OBD-II Reader** — build a basic scan tool using an OBD-II interface to read supported live parameters, diagnostic information, vehicle identification data, and emissions-related data. See [SAE J1979](https://saemobilus.sae.org/standards/j1979_202505-e-e-diagnostic-test-modes) and [SAE OBD Resources](https://saemobilus.sae.org/topics/electrical-electronics-and-avionics/on-board-diagnostics-obd).
 - **OBD-II Data Logger** — continuously record supported OBD-II parameters such as vehicle speed, engine speed, coolant temperature, load, and fuel-related measurements and visualize them over time.
@@ -1411,7 +1411,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 <details>
 <summary><strong>ECU Diagnostics & UDS</strong></summary>
 
-### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="22" height="22" alt="" /> ECU Diagnostics & UDS
+### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="26" height="26" alt="" /> ECU Diagnostics & UDS
 
 - **ECU Diagnostic Simulator** — implement a basic UDS client/server pair supporting services such as Diagnostic Session Control, Read Data By Identifier, and Read/Reset Diagnostic Information.
 - **UDS Client** — build a Python-based diagnostic client capable of communicating with a simulated ECU over CAN.
@@ -1430,7 +1430,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 <details>
 <summary><strong>Vehicle Telemetry & Data</strong></summary>
 
-### <img src="https://api.iconify.design/lucide:database.svg?color=%232563eb" width="22" height="22" alt="" /> Vehicle Telemetry & Data
+### <img src="https://api.iconify.design/lucide:database.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Telemetry & Data
 
 - **Vehicle Telemetry Logger** — combine GPS, IMU, and CAN data into a synchronized driving-data logger.
 - **Driving Behavior Analyzer** — analyze acceleration, braking, cornering, speed, and other signals to identify driving patterns.
@@ -1447,7 +1447,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 <details>
 <summary><strong>EV & Battery Projects</strong></summary>
 
-### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="22" height="22" alt="" /> EV & Battery Projects
+### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> EV & Battery Projects
 
 - **EV Battery Monitor** — prototype a battery-monitoring system that tracks cell voltage, temperature, pack voltage, current, and estimated state of charge.
 - **Mini BMS Prototype** — build a low-voltage battery-management prototype using safe laboratory cells and monitor individual cell measurements.
@@ -1468,7 +1468,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 <details>
 <summary><strong>Vehicle Dynamics & Controls</strong></summary>
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Vehicle Dynamics & Controls
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Dynamics & Controls
 
 - **Bicycle Model Simulator** — implement a linear bicycle model and simulate lateral vehicle behavior during steering maneuvers.
 - **Nonlinear Vehicle Dynamics Model** — extend the bicycle model with nonlinear tire behavior and vehicle-load effects.
@@ -1489,7 +1489,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 <details>
 <summary><strong>ADAS & Computer Vision</strong></summary>
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> ADAS & Computer Vision
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> ADAS & Computer Vision
 
 - **Lane Detection Prototype** — implement classical lane detection using OpenCV.
 - **Lane Departure Warning** — detect lane boundaries and generate warnings when the vehicle approaches a lane boundary.
@@ -1511,7 +1511,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 <details>
 <summary><strong>Autonomous Driving</strong></summary>
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Autonomous Driving
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Autonomous Driving
 
 - **Autonomous Parking Simulator** — implement parking-space detection, path planning, and low-speed vehicle control in simulation.
 - **Path Planning Algorithm** — implement A*, RRT, RRT*, or another planning algorithm for a simulated vehicle.
@@ -1531,7 +1531,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 <details>
 <summary><strong>HIL, SIL & Simulation</strong></summary>
 
-### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="22" height="22" alt="" /> HIL, SIL & Simulation
+### <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> HIL, SIL & Simulation
 
 - **MIL Vehicle Controller** — test a control algorithm entirely within a vehicle model before generating embedded code.
 - **SIL ECU Test Bench** — execute production-like control software against a simulated vehicle plant.
@@ -1550,7 +1550,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 <details>
 <summary><strong>Automotive Cybersecurity</strong></summary>
 
-### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Cybersecurity
+### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Cybersecurity
 
 > Perform cybersecurity experiments only on systems you own or are explicitly authorized to test.
 
@@ -1569,7 +1569,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 <details>
 <summary><strong>Connected Vehicles & SDV</strong></summary>
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Connected Vehicles & SDV
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Connected Vehicles & SDV
 
 - **CAN-to-Cloud Gateway** — collect simulated CAN signals and expose them through a cloud API.
 - **Vehicle Signal API** — model vehicle signals using COVESA VSS and expose them through a simple API.
@@ -1587,7 +1587,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 <details>
 <summary><strong>Data Science & Machine Learning</strong></summary>
 
-### <img src="https://api.iconify.design/lucide:book-open.svg?color=%232563eb" width="22" height="22" alt="" /> Data Science & Machine Learning
+### <img src="https://api.iconify.design/lucide:book-open.svg?color=%232563eb" width="26" height="26" alt="" /> Data Science & Machine Learning
 
 - **Predictive Maintenance Model** — train a model to identify abnormal vehicle or component behavior from historical telemetry.
 - **Battery Remaining Useful Life Prediction** — estimate battery degradation or remaining useful life from cycle and temperature data.
@@ -1604,7 +1604,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 <details>
 <summary><strong>Manufacturing & Engineering</strong></summary>
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Manufacturing & Engineering
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Manufacturing & Engineering
 
 - **Digital Workstation Dashboard** — create a production dashboard showing assembly-line status, cycle time, defects, and machine data.
 - **Predictive Maintenance for Manufacturing Equipment** — analyze vibration, temperature, current, or cycle data to predict equipment failures.
@@ -1619,7 +1619,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 <details>
 <summary><strong>Capstone-Level Projects</strong></summary>
 
-### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="22" height="22" alt="" /> Capstone-Level Projects
+### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> Capstone-Level Projects
 
 - **Mini Autonomous Vehicle** — combine perception, localization, planning, control, and telemetry into a small autonomous platform.
 - **Open-Source ADAS Stack** — build an end-to-end simulated ADAS pipeline from sensor input to vehicle control.
@@ -1638,7 +1638,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 
 [⬆️ Back to Top](#awesome-automotive-engineering-resources)
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=bookstack&logoColor=white" width="38" height="30" alt="" /> Books
+## <img src="https://api.iconify.design/lucide:book-open.svg?color=%232563eb" width="28" height="28" alt="" /> Books
 
 > A curated reading list spanning vehicle fundamentals, dynamics, powertrain, electrification, electronics, software, and intelligent mobility. Publisher pages are preferred; discovery links are used where a stable publisher listing is unavailable.
 
@@ -1687,7 +1687,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 32. **Internal Combustion Engine Fundamentals, 2nd Edition** by John B. Heywood — [![McGraw Hill](https://img.shields.io/badge/McGraw_Hill-Book-D71920?style=flat-square&logo=book-open&logoColor=white)](https://www.mheducation.com/highered/mhp/product/internal-combustion-engine-fundamentals-2e.html?viewOption=student)
 33. **Race Car Vehicle Dynamics** by William F. Milliken & Douglas L. Milliken — [![Milliken Research](https://img.shields.io/badge/Milliken_Research-Book-444444?style=flat-square&logo=book-open&logoColor=white)](https://www.millikenresearch.com/rcvd.html)
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=googleclassroom&logoColor=white" width="38" height="30" alt="" /> Online Courses
+## <img src="https://api.iconify.design/lucide:graduation-cap.svg?color=%232563eb" width="28" height="28" alt="" /> Online Courses
 
 > Online courses in automobile engineering worth considering:
 
@@ -1747,7 +1747,7 @@ Sources to find more online courses in automobile engineering:
 - [Class Central](https://www.classcentral.com/search?q=automotive%20engineering) — Course catalog or learning platform with engineering and automotive study options.
 - [OpenLearn](https://www.open.edu/openlearn/) — Course catalog or learning platform with engineering and automotive study options.
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=googlechrome&logoColor=white" width="38" height="30" alt="" /> Websites
+## <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="28" height="28" alt="" /> Websites
 
 01. [SAE International](https://www.sae.org/) — Society of Automotive Engineers and a major source for automotive standards, technical papers, publications, and engineering resources
 02. [Automotive Engineering](https://saemobilus.sae.org/periodicals/automotive-engineering-june-2026-26autp06) — Current SAE International automotive engineering publication
@@ -1812,7 +1812,7 @@ Sources to find more online courses in automobile engineering:
 62. [EVLease.net](https://evlease.net/) — Electric car lease, UK salary sacrifice and EV loan comparison across 14 countries by effective monthly cost, with each country's EV company-car tax rule and an open CC BY 4.0 dataset
 63. [TireHow](https://www.tirehow.com/) — Free tire-size and wheel-offset calculators for comparing nominal dimensions and estimating wheel-position and backspacing changes.
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=medium&logoColor=white" width="38" height="30" alt="" /> Blogs
+## <img src="https://api.iconify.design/lucide:newspaper.svg?color=%232563eb" width="28" height="28" alt="" /> Blogs
 
 > 25 automotive engineering, technology, industry, and enthusiast blogs worth following:
 
@@ -1941,7 +1941,7 @@ Sources for more Quora topics:
 
 > 30 Facebook pages and groups related to automobile engineering:
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Pages
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Pages
 
 - [Automobile Engineering](https://www.facebook.com/Automobile-Engineering-137984357564083/) — Facebook page sharing automotive, engineering, or mobility updates.
 - [Mechanical Engineering World](https://www.facebook.com/MechanicalEngineeringWorld/) — Facebook page sharing automotive, engineering, or mobility updates.
@@ -1959,7 +1959,7 @@ Sources for more Quora topics:
 - [Automotive Engineering Exposition](https://www.facebook.com/Automotive-Engineering-Exposition-280308342164051/) — Facebook page sharing automotive, engineering, or mobility updates.
 - [Vehicle Dynamics International](https://www.facebook.com/vehicledynamicsinternational/) — Facebook page sharing automotive, engineering, or mobility updates.
 
-### <img src="https://api.iconify.design/lucide:users.svg?color=%232563eb" width="22" height="22" alt="" /> Groups
+### <img src="https://api.iconify.design/lucide:users.svg?color=%232563eb" width="26" height="26" alt="" /> Groups
 
 - [Automobile Engineering Club](https://www.facebook.com/groups/122663761086037/) — Facebook community group for automotive and engineering discussion.
 - [Mechanical Engineering](https://www.facebook.com/groups/118251719513/) — Facebook community group for automotive and engineering discussion.
@@ -2052,7 +2052,7 @@ Sources for more Facebook pages and groups:
 - [@car.build](https://www.instagram.com/car.build/) — Account sharing automotive, engineering, or mobility content.
 - [@enginemasters](https://www.instagram.com/enginemasters/) — Account sharing automotive, engineering, or mobility content.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Additional Automotive & Engineering Accounts
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Additional Automotive & Engineering Accounts
 
 61. [@saeintl](https://www.instagram.com/saeintl/) — SAE International
 62. [@autocarindia](https://www.instagram.com/autocarindia/) — Autocar India
@@ -2089,7 +2089,7 @@ Sources for more automotive and engineering Instagram accounts:
 
 </details>
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=youtube&logoColor=white" width="38" height="30" alt="" /> YouTube Channels
+## <img src="https://api.iconify.design/lucide:youtube.svg?color=%232563eb" width="28" height="28" alt="" /> YouTube Channels
 
 <details>
 <summary><strong>Browse the YouTube channel directory</strong> — expand</summary>
@@ -2097,14 +2097,14 @@ Sources for more automotive and engineering Instagram accounts:
 
 > YouTube channels related to automobile engineering, automotive technology, vehicle dynamics, EVs, motorsport, manufacturing, and engineering education:
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Engineering & Engineering Education
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Engineering & Engineering Education
 
 - [Engineering Explained](https://www.youtube.com/@EngineeringExplained) — Video channel covering automotive engineering, technology, or industry topics.
 - [Engineering Mindset](https://www.youtube.com/c/TheEngineeringMindset) — Video channel covering automotive engineering, technology, or industry topics.
 - [Engineering Academy](https://www.youtube.com/c/EngineeringAcademy) — Video channel covering automotive engineering, technology, or industry topics.
 - [Real Engineering](https://www.youtube.com/@RealEngineering) — Video channel covering automotive engineering, technology, or industry topics.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive & Vehicle Technology
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive & Vehicle Technology
 
 - [Carfection](https://www.youtube.com/c/Carfection) — Video channel covering automotive engineering, technology, or industry topics.
 - [Donut](https://www.youtube.com/@Donut) — Video channel covering automotive engineering, technology, or industry topics.
@@ -2116,7 +2116,7 @@ Sources for more automotive and engineering Instagram accounts:
 - [MotoManTV](https://www.youtube.com/c/MotoManTV) — Video channel covering automotive engineering, technology, or industry topics.
 - [Roadshow](https://www.youtube.com/c/Roadshow) — Video channel covering automotive engineering, technology, or industry topics.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Motorsports & Vehicle Dynamics
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Motorsports & Vehicle Dynamics
 
 - [Motorsport.tv](https://www.youtube.com/c/Motorsporttv) — Video channel covering automotive engineering, technology, or industry topics.
 - [Formula 1](https://www.youtube.com/@F1) — Video channel covering automotive engineering, technology, or industry topics.
@@ -2127,13 +2127,13 @@ Sources for more automotive and engineering Instagram accounts:
 - [BoostedBoiz](https://www.youtube.com/c/Boostedboiz) — Video channel covering automotive engineering, technology, or industry topics.
 - [Cleetus McFarland](https://www.youtube.com/c/CleetusMcFarland) — Video channel covering automotive engineering, technology, or industry topics.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Powertrain, Engines & Mechanical Systems
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Powertrain, Engines & Mechanical Systems
 
 - [Car Wizard](https://www.youtube.com/c/CarWizard) — Video channel covering automotive engineering, technology, or industry topics.
 - [Hoovie's Garage](https://www.youtube.com/c/HooviesGarage) — Video channel covering automotive engineering, technology, or industry topics.
 - [Drivin' Ivan](https://www.youtube.com/c/DrivinIvanKatz) — Video channel covering automotive engineering, technology, or industry topics.
 
-### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="22" height="22" alt="" /> EVs, Electronics & Automotive Technology
+### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> EVs, Electronics & Automotive Technology
 
 - [Engineering Explained — EV & Powertrain](https://www.youtube.com/@EngineeringExplained) — Video channel covering automotive engineering, technology, or industry topics.
 - [Real Engineering — Transportation & Technology](https://www.youtube.com/@RealEngineering) — Video channel covering automotive engineering, technology, or industry topics.
@@ -2144,7 +2144,7 @@ Sources for more automotive and engineering Instagram accounts:
 - [Ansys](https://www.youtube.com/@Ansys) — Video channel covering automotive engineering, technology, or industry topics.
 - [Siemens](https://www.youtube.com/@Siemens) — Video channel covering automotive engineering, technology, or industry topics.
 
-### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="22" height="22" alt="" /> CAD, Simulation & Engineering Software
+### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="26" height="26" alt="" /> CAD, Simulation & Engineering Software
 
 - [Dassault Systèmes](https://www.youtube.com/@DassaultSystemes) — Video channel covering automotive engineering, technology, or industry topics.
 - [SOLIDWORKS](https://www.youtube.com/@SOLIDWORKS) — Video channel covering automotive engineering, technology, or industry topics.
@@ -2152,7 +2152,7 @@ Sources for more automotive and engineering Instagram accounts:
 - [COMSOL](https://www.youtube.com/@COMSOL) — Video channel covering automotive engineering, technology, or industry topics.
 - [Vector Informatik](https://www.youtube.com/@VectorInformatik) — Video channel covering automotive engineering, technology, or industry topics.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Autonomous Driving, Robotics & Connected Vehicles
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Autonomous Driving, Robotics & Connected Vehicles
 
 - [Autoware Foundation](https://www.youtube.com/@AutowareFoundation) — Video channel covering automotive engineering, technology, or industry topics.
 - [ROS](https://www.youtube.com/@ros) — Video channel covering automotive engineering, technology, or industry topics.
@@ -2161,7 +2161,7 @@ Sources for more automotive and engineering Instagram accounts:
 - [Comma.ai](https://www.youtube.com/@commaai) — Video channel covering automotive engineering, technology, or industry topics.
 - [Eclipse Foundation](https://www.youtube.com/@EclipseFoundation) — Video channel covering automotive engineering, technology, or industry topics.
 
-### <img src="https://api.iconify.design/lucide:users.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Industry & Professional Organizations
+### <img src="https://api.iconify.design/lucide:users.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Industry & Professional Organizations
 
 - [SAE International](https://www.youtube.com/@SAEInternational) — Video channel covering automotive engineering, technology, or industry topics.
 - [Automotive World](https://www.youtube.com/@AutomotiveWorld) — Video channel covering automotive engineering, technology, or industry topics.
@@ -2175,7 +2175,7 @@ Sources for more automotive and engineering YouTube channels:
 
 </details>
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=spotify&logoColor=white" width="38" height="30" alt="" /> Podcasts
+## <img src="https://api.iconify.design/lucide:mic.svg?color=%232563eb" width="28" height="28" alt="" /> Podcasts
 
 <details>
 <summary><strong>Browse the podcast directory</strong> — expand</summary>
@@ -2183,7 +2183,7 @@ Sources for more automotive and engineering YouTube channels:
 
 > Podcasts related to automobile engineering, automotive technology, vehicle development, motorsport, EVs, automotive industry, and car culture:
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Engineering & Industry
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Engineering & Industry
 
 1. [Autoline Daily](https://www.autoline.tv/daily/) — By John McElroy. Daily news and analysis of the global automotive industry.
 
@@ -2199,7 +2199,7 @@ Sources for more automotive and engineering YouTube channels:
 
 7. [The Autopian Podcast](https://www.theautopian.com/category/podcast/) — Automotive technology, engineering, vehicle design, industry news, and unusual automotive stories.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Technology & Car Culture
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Technology & Car Culture
 
 8. [CarStuff](https://www.carstuffshow.com/podcasts) — By Scott Benjamin and Ben Bowlin. Discussions on cars, automotive history, technology, and car culture.
 
@@ -2235,7 +2235,7 @@ Sources for more automotive and engineering YouTube channels:
 
 25. [Horsepower Heritage](https://www.horsepowerheritage.com/) — Classic muscle cars, automotive history, and interviews with automotive personalities.
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Motorsports & Performance
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Motorsports & Performance
 
 26. [The Smoking Tire Podcast — Video](https://www.youtube.com/user/TheSmokingTire) — Video version of The Smoking Tire podcast featuring automotive professionals, engineers, tuners, and enthusiasts.
 
@@ -2245,7 +2245,7 @@ Sources for more automotive and engineering YouTube channels:
 
 29. [Motorsport.tv](https://www.motorsport.tv/) — Motorsport video and audio content covering racing series, teams, drivers, and technical developments.
 
-### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="22" height="22" alt="" /> EVs, Software & Future Mobility
+### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> EVs, Software & Future Mobility
 
 30. [Electrek Podcast](https://electrek.co/podcast/) — Electric vehicles, batteries, charging infrastructure, autonomous driving, energy, and clean transportation.
 
@@ -2257,7 +2257,7 @@ Sources for more automotive and engineering YouTube channels:
 
 34. [The Automotive Podcast](https://www.automotiveworld.com/) — Automotive industry trends, vehicle technology, mobility, software-defined vehicles, electrification, and manufacturing.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Additional Automotive Podcasts
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Additional Automotive Podcasts
 
 35. [CarStories](https://www.petersen.org/) — Automotive history, vehicles, collectors, designers, and personalities associated with the Petersen Automotive Museum.
 
@@ -2281,7 +2281,7 @@ Sources for more automotive podcasts:
 
 </details>
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=readthedocs&logoColor=white" width="38" height="30" alt="" /> Journals
+## <img src="https://api.iconify.design/lucide:book-marked.svg?color=%232563eb" width="28" height="28" alt="" /> Journals
 
 <details>
 <summary><strong>Browse the journal directory</strong> — expand</summary>
@@ -2289,7 +2289,7 @@ Sources for more automotive podcasts:
 
 > International journals and peer-reviewed publications related to automobile engineering, vehicle technology, transportation, electrification, intelligent vehicles, mobility, and automotive systems:
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Engineering & Vehicle Technology
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Engineering & Vehicle Technology
 
 1. [International Journal of Automotive Technology](https://link.springer.com/journal/12239) — Springer.
 
@@ -2317,7 +2317,7 @@ Sources for more automotive podcasts:
 
 13. [SAE International Journal of Engines](https://saemobilus.sae.org/journals) — SAE International.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Intelligent Transportation & Autonomous Vehicles
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Intelligent Transportation & Autonomous Vehicles
 
 14. [IEEE Transactions on Intelligent Transportation Systems](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6979) — IEEE.
 
@@ -2333,7 +2333,7 @@ Sources for more automotive podcasts:
 
 20. [International Journal of Intelligent Transportation Systems Research](https://link.springer.com/journal/13177) — Springer.
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Transportation, Sustainability & Mobility
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Transportation, Sustainability & Mobility
 
 21. [International Journal of Sustainable Transportation](https://www.tandfonline.com/journals/ujst20) — Taylor & Francis.
 
@@ -2349,7 +2349,7 @@ Sources for more automotive podcasts:
 
 27. [Research in Transportation Economics](https://www.sciencedirect.com/journal/research-in-transportation-economics) — Elsevier.
 
-### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="22" height="22" alt="" /> EVs, Batteries & Energy
+### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> EVs, Batteries & Energy
 
 28. [SAE International Journal of Electrified Vehicles](https://saemobilus.sae.org/journals) — SAE International.
 
@@ -2367,7 +2367,7 @@ Sources for more automotive podcasts:
 
 35. [Energy Storage Materials](https://www.sciencedirect.com/journal/energy-storage-materials) — Elsevier.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Mechanical Systems, NVH & Diagnostics
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Mechanical Systems, NVH & Diagnostics
 
 36. [Mechanical Systems and Signal Processing](https://www.sciencedirect.com/journal/mechanical-systems-and-signal-processing) — Elsevier.
 
@@ -2379,7 +2379,7 @@ Sources for more automotive podcasts:
 
 40. [Mechanical Engineering Research and Developments](https://jmerd.me.buet.ac.bd/) — Bangladesh University of Engineering and Technology.
 
-### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="22" height="22" alt="" /> Connected Vehicles, Cybersecurity & Automotive Software
+### <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="26" height="26" alt="" /> Connected Vehicles, Cybersecurity & Automotive Software
 
 41. [SAE International Journal of Connected and Automated Vehicles](https://saemobilus.sae.org/journals) — SAE International.
 
@@ -2393,7 +2393,7 @@ Sources for more automotive podcasts:
 
 46. [International Journal of Information Security](https://link.springer.com/journal/10207) — Springer.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> General Mechanical & Automotive Research
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> General Mechanical & Automotive Research
 
 47. [Journal of Mechanical Engineering Research and Developments](https://jmerd.me.buet.ac.bd/) — BUET.
 
@@ -2419,7 +2419,7 @@ Sources for more automotive podcasts:
 
 58. [Journal of Manufacturing Processes](https://www.sciencedirect.com/journal/journal-of-manufacturing-processes) — Elsevier.
 
-### <img src="https://api.iconify.design/lucide:book-open.svg?color=%232563eb" width="22" height="22" alt="" /> Additional Journal Discovery Platforms
+### <img src="https://api.iconify.design/lucide:book-open.svg?color=%232563eb" width="26" height="26" alt="" /> Additional Journal Discovery Platforms
 
 - [SAE Mobilus — SAE Journals](https://saemobilus.sae.org/journals) — Searchable directory for scholarly journals and engineering publications.
 - [IEEE Xplore — Journals & Magazines](https://ieeexplore.ieee.org/browse/periodicals/title) — Searchable directory for scholarly journals and engineering publications.
@@ -2429,13 +2429,13 @@ Sources for more automotive podcasts:
 - [SAGE Journals — Engineering](https://journals.sagepub.com/) — Searchable directory for scholarly journals and engineering publications.
 - [Inderscience — Engineering Journals](https://www.inderscience.com/) — Searchable directory for scholarly journals and engineering publications.
 
-### <img src="https://api.iconify.design/lucide:book-open.svg?color=%232563eb" width="22" height="22" alt="" /> What is a Journal?
+### <img src="https://api.iconify.design/lucide:book-open.svg?color=%232563eb" width="26" height="26" alt="" /> What is a Journal?
 
 A journal is a scholarly publication that contains original research papers, review articles, technical studies, and other academic contributions focused on a specific field or discipline. In automobile engineering, journals may cover topics such as vehicle dynamics, powertrain systems, electric vehicles, automotive electronics, autonomous driving, materials, manufacturing, safety, and transportation.
 
 Journals are typically published on a regular schedule (e.g., monthly, quarterly, or annually). Many academic and technical journals use **peer review**, where submitted manuscripts are evaluated by subject-matter experts before publication to assess their technical quality, originality, methodology, and relevance.
 
-### <img src="https://api.iconify.design/lucide:book-open.svg?color=%232563eb" width="22" height="22" alt="" /> How to Write a Journal Article Professionally
+### <img src="https://api.iconify.design/lucide:book-open.svg?color=%232563eb" width="26" height="26" alt="" /> How to Write a Journal Article Professionally
 
 The exact structure varies by journal and research discipline, but a typical engineering research article may include:
 
@@ -2457,7 +2457,7 @@ Use a consistent referencing style and, most importantly, follow the citation an
 
 </details>
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=googlescholar&logoColor=white" width="38" height="30" alt="" /> Research Papers
+## <img src="https://api.iconify.design/lucide:file-search.svg?color=%232563eb" width="28" height="28" alt="" /> Research Papers
 
 <details>
 <summary><strong>Browse research paper sources</strong> — expand</summary>
@@ -2465,7 +2465,7 @@ Use a consistent referencing style and, most importantly, follow the citation an
 
 > Research papers and scholarly articles related to automobile engineering, vehicle technology, electric vehicles, autonomous driving, vehicle dynamics, materials, powertrain, and transportation.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Engineering & Vehicle Systems
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Engineering & Vehicle Systems
 
 1. [Optimization of Electric Vehicle Charging Infrastructure Using a Genetic Algorithm](https://www.mdpi.com/2071-1050/12/14/5785) — Zhao, J., Zhang, Y., Chen, D., & He, Q. (2020).
 
@@ -2487,7 +2487,7 @@ Use a consistent referencing style and, most importantly, follow the citation an
 
 10. [A Review on Recent Advances in Automotive Carbon Fiber Composites](https://iopscience.iop.org/) — Xu, Z., Zhang, R., & Chen, Z. (2019).
 
-### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="22" height="22" alt="" /> Recent EV & Vehicle Research
+### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> Recent EV & Vehicle Research
 
 11. [An effective range estimation and state-of-charge to mitigate range anxiety in electric vehicles](https://pmc.ncbi.nlm.nih.gov/articles/PMC11742854/) — (2024).
 
@@ -2499,7 +2499,7 @@ Use a consistent referencing style and, most importantly, follow the citation an
 
 15. [Analysis of glass fiber-reinforced composite leaf springs in a light commercial vehicle](https://pmc.ncbi.nlm.nih.gov/articles/PMC11362278/) — (2024).
 
-### <img src="https://api.iconify.design/lucide:book-open.svg?color=%232563eb" width="22" height="22" alt="" /> Additional Research Topics & Paper Sources
+### <img src="https://api.iconify.design/lucide:book-open.svg?color=%232563eb" width="26" height="26" alt="" /> Additional Research Topics & Paper Sources
 
 - [SAE Mobilus — Automotive Research](https://saemobilus.sae.org/) — Research discovery platform for technical papers and scholarly literature.
 - [NHTSA Crash Test Database API & Reference Guides](https://nrd.api.nhtsa.dot.gov/) — API documentation and test-reference guides for vehicle, biomechanics, component, and crash-avoidance test data.
@@ -2517,7 +2517,7 @@ Use a consistent referencing style and, most importantly, follow the citation an
 
 </details>
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=wikipedia&logoColor=white" width="38" height="30" alt="" /> Organizations
+## <img src="https://api.iconify.design/lucide:building-2.svg?color=%232563eb" width="28" height="28" alt="" /> Organizations
 
 <details>
 <summary><strong>Browse organizations and standards bodies</strong> — expand</summary>
@@ -2525,7 +2525,7 @@ Use a consistent referencing style and, most importantly, follow the citation an
 
 > Professional organizations, research institutes, regulatory bodies, standards organizations, and industry associations relevant to automobile engineering, mobility, transportation, vehicle safety, electrification, autonomous driving, and automotive technology.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Society of Automotive Engineers (SAE) International
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Society of Automotive Engineers (SAE) International
 
 A global professional organization focused on advancing mobility engineering. SAE develops technical standards and recommended practices, publishes technical literature, and provides education, conferences, and professional development for engineers and mobility professionals.
 
@@ -2539,7 +2539,7 @@ Key activities:
 
 Website: [SAE International](https://www.sae.org/)
 
-### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="22" height="22" alt="" /> Fédération Internationale de l'Automobile (FIA)
+### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="26" height="26" alt="" /> Fédération Internationale de l'Automobile (FIA)
 
 A global federation representing motoring organizations and motor sport participants. FIA works across motor sport and mobility, with a focus on safety, sustainability, accessibility, and international regulations.
 
@@ -2553,7 +2553,7 @@ Key activities:
 
 Website: [FIA](https://www.fia.com/)
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Research Association of India (ARAI)
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Research Association of India (ARAI)
 
 India's premier automotive research, testing, certification, and engineering organization. ARAI works across vehicle engineering, safety, emissions, powertrain, materials, NVH, intelligent vehicles, green mobility, and homologation.
 
@@ -2570,7 +2570,7 @@ Key activities:
 
 Website: [ARAI](https://www.araiindia.com/)
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Institute of Transportation Engineers (ITE)
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Institute of Transportation Engineers (ITE)
 
 An international professional organization for transportation engineers, planners, researchers, educators, technologists, and other transportation professionals.
 
@@ -2585,7 +2585,7 @@ Key activities:
 
 Website: [ITE](https://www.ite.org/)
 
-### <img src="https://api.iconify.design/lucide:users.svg?color=%232563eb" width="22" height="22" alt="" /> International Organization for Standardization (ISO)
+### <img src="https://api.iconify.design/lucide:users.svg?color=%232563eb" width="26" height="26" alt="" /> International Organization for Standardization (ISO)
 
 An international standards organization that develops standards across many industries, including automotive engineering, vehicle safety, functional safety, cybersecurity, quality management, road vehicles, and intelligent transport systems.
 
@@ -2600,7 +2600,7 @@ Relevant automotive standards include:
 
 Website: [ISO](https://www.iso.org/)
 
-### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="22" height="22" alt="" /> National Highway Traffic Safety Administration (NHTSA)
+### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> National Highway Traffic Safety Administration (NHTSA)
 
 A U.S. government agency responsible for vehicle and road-user safety. NHTSA conducts research, develops safety regulations, investigates vehicle safety issues, and provides vehicle and crash-safety information.
 
@@ -2616,7 +2616,7 @@ Key areas:
 
 Website: [NHTSA](https://www.nhtsa.gov/)
 
-### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="22" height="22" alt="" /> United Nations Economic Commission for Europe (UNECE) WP.29
+### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="26" height="26" alt="" /> United Nations Economic Commission for Europe (UNECE) WP.29
 
 The World Forum for Harmonization of Vehicle Regulations (WP.29) is an international regulatory forum responsible for developing and maintaining harmonized technical regulations for vehicles, their systems, and components.
 
@@ -2633,43 +2633,43 @@ Key areas:
 
 Website: [UNECE WP.29 – Vehicle Regulations](https://unece.org/transport/vehicle-regulations)
 
-### <img src="https://api.iconify.design/lucide:users.svg?color=%232563eb" width="22" height="22" alt="" /> International Organization for Motor Vehicle Manufacturers (OICA)
+### <img src="https://api.iconify.design/lucide:users.svg?color=%232563eb" width="26" height="26" alt="" /> International Organization for Motor Vehicle Manufacturers (OICA)
 
 An international association representing vehicle manufacturers and supporting cooperation on automotive industry issues, technical regulations, statistics, and global vehicle production.
 
 Website: [OICA](https://oica.net/)
 
-### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="22" height="22" alt="" /> European Automobile Manufacturers' Association (ACEA)
+### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="26" height="26" alt="" /> European Automobile Manufacturers' Association (ACEA)
 
 Represents major automobile, truck, bus, and van manufacturers in Europe and provides industry information, policy analysis, statistics, and technical perspectives on mobility.
 
 Website: [ACEA](https://www.acea.auto/)
 
-### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="22" height="22" alt="" /> Japan Automobile Manufacturers Association (JAMA)
+### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="26" height="26" alt="" /> Japan Automobile Manufacturers Association (JAMA)
 
 An industry association representing Japanese automobile manufacturers and promoting the development of the automotive industry, mobility, safety, environmental technologies, and international cooperation.
 
 Website: [JAMA](https://www.jama.or.jp/)
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> China Association of Automobile Manufacturers (CAAM)
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> China Association of Automobile Manufacturers (CAAM)
 
 A major Chinese automotive industry association representing vehicle manufacturers, suppliers, and related organizations.
 
 Website: [CAAM](https://en.caam.org.cn/Index/index.html)
 
-### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="22" height="22" alt="" /> Society of Indian Automobile Manufacturers (SIAM)
+### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="26" height="26" alt="" /> Society of Indian Automobile Manufacturers (SIAM)
 
 The principal association representing automobile manufacturers in India. SIAM works on policy, standards, technology, sustainability, safety, mobility, and automotive industry development.
 
 Website: [SIAM](https://www.siam.in/)
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Component Manufacturers Association of India (ACMA)
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Component Manufacturers Association of India (ACMA)
 
 Represents India's automotive component manufacturing industry and supports technology development, quality, exports, innovation, and industry collaboration.
 
 Website: [ACMA](https://www.acma.in/)
 
-### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="22" height="22" alt="" /> International Council on Clean Transportation (ICCT)
+### <img src="https://api.iconify.design/lucide:globe.svg?color=%232563eb" width="26" height="26" alt="" /> International Council on Clean Transportation (ICCT)
 
 An independent research organization focused on reducing emissions and improving the environmental performance of transportation.
 
@@ -2684,7 +2684,7 @@ Key areas:
 
 Website: [ICCT](https://theicct.org/)
 
-### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="22" height="22" alt="" /> Insurance Institute for Highway Safety (IIHS)
+### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> Insurance Institute for Highway Safety (IIHS)
 
 An independent U.S. organization conducting research and testing focused on reducing deaths, injuries, and property damage caused by motor vehicle crashes.
 
@@ -2698,7 +2698,7 @@ Key areas:
 
 Website: [IIHS](https://www.iihs.org/)
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Euro NCAP
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Euro NCAP
 
 A European vehicle safety assessment organization that evaluates the safety performance of new vehicles through independent testing and safety ratings.
 
@@ -2713,25 +2713,25 @@ Key areas:
 
 Website: [Euro NCAP](https://www.euroncap.com/)
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> National Renewable Energy Laboratory (NREL)
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> National Renewable Energy Laboratory (NREL)
 
 A U.S. Department of Energy national laboratory conducting research in renewable energy, transportation, energy systems, batteries, electric vehicles, and advanced mobility technologies.
 
 Website: [NREL](https://www.nrel.gov/)
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Argonne National Laboratory
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Argonne National Laboratory
 
 A U.S. Department of Energy national laboratory with significant research in batteries, electric vehicles, transportation technologies, energy systems, materials, and vehicle modeling.
 
 Website: [Argonne National Laboratory](https://www.anl.gov/)
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> U.S. Department of Energy – Vehicle Technologies Office (VTO)
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> U.S. Department of Energy – Vehicle Technologies Office (VTO)
 
 A U.S. Department of Energy program supporting research and development in advanced vehicle technologies, including batteries, electric motors, power electronics, lightweight materials, and advanced engines.
 
 Website: [DOE Vehicle Technologies Office](https://www.energy.gov/eere/vehicles/vehicle-technologies-office)
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Automotive Open System Architecture (AUTOSAR)
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Open System Architecture (AUTOSAR)
 
 A worldwide development partnership that establishes standardized software architectures and interfaces for automotive electronic control systems.
 
@@ -2747,7 +2747,7 @@ Key areas:
 
 Website: [AUTOSAR](https://www.autosar.org/)
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> CAN in Automation (CiA)
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> CAN in Automation (CiA)
 
 An international users' and manufacturers' group supporting Controller Area Network (CAN) technology and CAN-based communication systems.
 
@@ -2762,7 +2762,7 @@ Key areas:
 
 Website: [CAN in Automation](https://www.can-cia.org/)
 
-### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="22" height="22" alt="" /> Association for Standardization of Automation and Measuring Systems (ASAM)
+### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> Association for Standardization of Automation and Measuring Systems (ASAM)
 
 An international organization developing standards for automotive development, testing, simulation, measurement, calibration, and data exchange.
 
@@ -2781,7 +2781,7 @@ Key areas:
 
 Website: [ASAM](https://www.asam.net/)
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> COVESA
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> COVESA
 
 An open technology alliance focused on connected vehicles, vehicle data, software-defined vehicles, and mobility ecosystems.
 
@@ -2796,7 +2796,7 @@ Key areas:
 
 Website: [COVESA](https://covesa.global/)
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> 5G Automotive Association (5GAA)
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> 5G Automotive Association (5GAA)
 
 A global cross-industry organization working on connected mobility and cellular vehicle-to-everything (C-V2X) technologies.
 
@@ -2810,7 +2810,7 @@ Key areas:
 
 Website: [5GAA](https://5gaa.org/)
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Open Alliance
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Open Alliance
 
 An industry alliance focused on automotive Ethernet interoperability and the development of automotive Ethernet technologies.
 
@@ -2823,7 +2823,7 @@ Key areas:
 
 Website: [OPEN Alliance](https://opensig.org/)
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Eclipse Foundation – Automotive & Mobility
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Eclipse Foundation – Automotive & Mobility
 
 An open-source ecosystem supporting automotive and mobility software, including software-defined vehicles, embedded systems, vehicle connectivity, and cloud-native automotive technologies.
 
@@ -2839,7 +2839,7 @@ Key projects include:
 
 Website: [Eclipse Foundation – Automotive & Mobility](https://www.eclipse.org/topics/automotive-and-mobility/)
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Linux Foundation Automotive
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Linux Foundation Automotive
 
 An open-source ecosystem supporting Linux-based automotive software and collaborative development of automotive technologies.
 
@@ -2854,7 +2854,7 @@ Key areas:
 
 Website: [Linux Foundation Automotive](https://www.automotivelinux.org/)
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> Open Charge Alliance (OCA)
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> Open Charge Alliance (OCA)
 
 An international alliance supporting open standards for electric vehicle charging infrastructure.
 
@@ -2868,7 +2868,7 @@ Key areas:
 
 Website: [Open Charge Alliance](https://www.openchargealliance.org/)
 
-### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="22" height="22" alt="" /> CharIN
+### <img src="https://api.iconify.design/lucide:list.svg?color=%232563eb" width="26" height="26" alt="" /> CharIN
 
 An international association promoting interoperability and standardization of electric vehicle charging systems.
 
@@ -2882,13 +2882,13 @@ Key areas:
 
 Website: [CharIN](https://www.charin.global/)
 
-### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="22" height="22" alt="" /> International Electrotechnical Commission (IEC)
+### <img src="https://api.iconify.design/lucide:battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> International Electrotechnical Commission (IEC)
 
 An international standards organization responsible for standards covering electrical, electronic, and related technologies, including many areas relevant to electric vehicles, charging systems, batteries, and automotive electronics.
 
 Website: [IEC](https://www.iec.ch/)
 
-### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="22" height="22" alt="" /> Other Standards & Industry Bodies
+### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> Other Standards & Industry Bodies
 
 - [AUTOSAR](https://www.autosar.org/) — see [Automotive Electronics & Embedded Systems](#automotive-electronics--embedded-systems)
 - [CAN in Automation (CiA)](https://www.can-cia.org/) — see [Automotive Electronics & Embedded Systems](#automotive-electronics--embedded-systems)
@@ -2902,7 +2902,7 @@ Website: [IEC](https://www.iec.ch/)
 
 </details>
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=fia&logoColor=white" width="38" height="30" alt="" /> Motorsport & Competitions
+## <img src="https://api.iconify.design/lucide:flag.svg?color=%232563eb" width="28" height="28" alt="" /> Motorsport & Competitions
 
 > Student competitions, professional motorsport series, engineering challenges, and communities where automotive and motorsport engineering skills can be applied in practice.
 
@@ -2927,11 +2927,11 @@ Website: [IEC](https://www.iec.ch/)
 - [/r/FSAE](https://www.reddit.com/r/FSAE/) — Community for Formula SAE students, engineers, and teams.
 - [/r/RaceEngineering](https://www.reddit.com/r/RaceEngineering/) — Community focused on race engineering and motorsport technology.
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=linkedin&logoColor=white" width="38" height="30" alt="" /> Jobs & Careers
+## <img src="https://api.iconify.design/lucide:briefcase-business.svg?color=%232563eb" width="28" height="28" alt="" /> Jobs & Careers
 
 > Common career paths in automotive engineering and related mobility industries. Salary ranges vary significantly by country, location, experience, specialization, employer, and industry segment; use current job listings and salary data when evaluating compensation.
 
-### <img src="https://api.iconify.design/lucide:users.svg?color=%232563eb" width="22" height="22" alt="" /> Engineering & Technical Roles
+### <img src="https://api.iconify.design/lucide:users.svg?color=%232563eb" width="26" height="26" alt="" /> Engineering & Technical Roles
 
 01. **Automotive Design Engineer** — Designs automotive components, systems, and subsystems using CAD, engineering analysis, and design-for-manufacturing principles.
 
@@ -2989,7 +2989,7 @@ Website: [IEC](https://www.iec.ch/)
 
 28. **Automotive Homologation Engineer** — Ensures vehicles and components comply with applicable regulatory and type-approval requirements.
 
-### <img src="https://api.iconify.design/lucide:users.svg?color=%232563eb" width="22" height="22" alt="" /> Management, Commercial & Operations Roles
+### <img src="https://api.iconify.design/lucide:users.svg?color=%232563eb" width="26" height="26" alt="" /> Management, Commercial & Operations Roles
 
 29. **Automotive Project Manager** — Plans and manages automotive development projects, budgets, timelines, resources, risks, and deliverables.
 
@@ -3005,7 +3005,7 @@ Website: [IEC](https://www.iec.ch/)
 
 35. **Automotive Sales Manager** — Manages vehicle sales operations, dealerships, sales teams, customer relationships, and commercial targets.
 
-### <img src="https://api.iconify.design/lucide:users.svg?color=%232563eb" width="22" height="22" alt="" /> Motorsport & Specialized Roles
+### <img src="https://api.iconify.design/lucide:users.svg?color=%232563eb" width="26" height="26" alt="" /> Motorsport & Specialized Roles
 
 36. **Race Engineer** — Works with drivers and engineering teams to optimize vehicle setup, performance, strategy, and race data.
 
@@ -3017,7 +3017,7 @@ Website: [IEC](https://www.iec.ch/)
 
 40. **Motorsport Powertrain Engineer** — Develops and optimizes racing engines, electric powertrains, energy systems, and control strategies.
 
-### <img src="https://api.iconify.design/lucide:users.svg?color=%232563eb" width="22" height="22" alt="" /> Resources to Find Jobs in Automotive Engineering
+### <img src="https://api.iconify.design/lucide:users.svg?color=%232563eb" width="26" height="26" alt="" /> Resources to Find Jobs in Automotive Engineering
 
 #### India
 
@@ -3043,7 +3043,7 @@ Website: [IEC](https://www.iec.ch/)
 - [Motorsport Jobs](https://www.motorsportjobs.com/) — Jobs and careers across motorsport and racing.
 - [FIA Careers](https://www.fia.com/) — Career opportunities with the Fédération Internationale de l'Automobile.
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=nasa&logoColor=white" width="38" height="30" alt="" /> Future Scope
+## <img src="https://api.iconify.design/lucide:telescope.svg?color=%232563eb" width="28" height="28" alt="" /> Future Scope
 
 > Automotive engineering is rapidly evolving as vehicles become increasingly electrified, connected, software-defined, automated, and data-driven. Some of the major areas shaping the future of automotive engineering include:
 
@@ -3075,7 +3075,7 @@ Website: [IEC](https://www.iec.ch/)
 
 14. **Digital Engineering & Virtual Validation** — Simulation, digital twins, model-based systems engineering, hardware-in-the-loop, software-in-the-loop, scenario simulation, and virtual testing are reducing development time and enabling increasingly complex vehicle systems to be validated before physical testing.
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Sources to Learn More About the Future of Automotive Engineering
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Sources to Learn More About the Future of Automotive Engineering
 
 - [SAE International](https://www.sae.org/) — Mobility engineering standards, research, publications, events, and technology resources.
 - [IEEE Spectrum – Transportation](https://spectrum.ieee.org/transportation) — Coverage of emerging technologies in transportation and mobility.
@@ -3090,7 +3090,7 @@ Website: [IEC](https://www.iec.ch/)
 
 [⬆️ Back to Top](#awesome-automotive-engineering-resources)
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=github&logoColor=white" width="38" height="30" alt="" /> Contributing
+## <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="28" height="28" alt="" /> Contributing
 
 Contributions are welcome. Help improve this collection by adding useful resources, correcting information, reporting broken links, or suggesting better ways to organize the directory.
 
@@ -3098,11 +3098,11 @@ Contributions are welcome. Help improve this collection by adding useful resourc
 
 [Open an issue](https://github.com/ajay-bhojani/Awesome-Automotive/issues) · [Read the contribution guide](CONTRIBUTING.md) · [Browse pull requests](https://github.com/ajay-bhojani/Awesome-Automotive/pulls)
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=dependabot&logoColor=white" width="38" height="30" alt="" /> Maintenance
+## <img src="https://api.iconify.design/lucide:settings-2.svg?color=%232563eb" width="28" height="28" alt="" /> Maintenance
 
 The collection is maintained through periodic link verification, duplicate checks, resource review, and community feedback. If you find an outdated entry, please [report it](https://github.com/ajay-bhojani/Awesome-Automotive/issues).
 
-## <img src="https://img.shields.io/badge/%20-%20-263445?style=for-the-badge&logo=github&logoColor=white" width="38" height="30" alt="" /> Reporting Issues & Suggesting Resources
+## <img src="https://api.iconify.design/lucide:code.svg?color=%232563eb" width="28" height="28" alt="" /> Reporting Issues & Suggesting Resources
 
 When reporting a problem, include the resource name, URL, relevant category, and a short explanation. Suggestions for tools, datasets, research, standards, and learning material are especially welcome.
 
@@ -3110,9 +3110,9 @@ When reporting a problem, include the resource name, URL, relevant category, and
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ajay-bhojani/Awesome-Automotive/main/Awesome-Automotive.png" alt="Awesome Automotive" width="560" />
 
-### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="22" height="22" alt="" /> Built for the people engineering the future of mobility.
+
+### <img src="https://api.iconify.design/lucide:car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Built for the people engineering the future of mobility.
 
 A community-maintained directory for learning, building, testing, and researching automotive technology.
 
