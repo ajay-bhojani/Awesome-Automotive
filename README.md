@@ -81,20 +81,33 @@ This repository brings together useful resources from across these domains to he
 
 ## <img src="https://api.iconify.design/lucide/map.svg?color=%232563eb" width="28" height="28" alt="" /> Automotive Engineering Roadmap
 
-A rough learning path through the field — not strictly linear, but a useful mental model for where to start and where each specialization builds from:
+A practical learning path from engineering fundamentals to real-world automotive projects. Follow the stages in sequence, then choose a specialization that matches your interests.
 
 <a id="roadmap"></a>
-```mermaid
-flowchart TD
-    A[Engineering Foundations] --> B[Vehicle Systems]
-    B --> C[Electronics · Software · Controls]
-    C --> D[Simulation · Testing · Validation]
-    D --> E{Specialize}
-    E --> F[EV · ADAS · Safety · SDV]
-    F --> G[Research · Projects · Industry]
-```
 
-This roadmap complements — not replaces — the resource lists below.
+| Stage | Focus areas | What to learn or build |
+|:--|:--|:--|
+| **01 · Build the foundations** | Mathematics, physics, mechanics, materials science, thermodynamics, and electrical fundamentals | Strengthen core engineering concepts and learn how forces, energy, heat, and materials affect vehicle design. |
+| **02 · Understand the vehicle** | Engines and powertrains, transmission, chassis, suspension, steering, braking, aerodynamics, and vehicle dynamics | Identify major vehicle systems, understand how they work together, and study the complete vehicle architecture. |
+| **03 · Learn electronics and software** | Sensors, actuators, ECUs, embedded systems, control systems, CAN, automotive networks, and programming | Work with microcontrollers, read sensor data, understand ECU communication, and develop basic control applications. |
+| **04 · Master engineering tools** | CAD, CAE, FEA, CFD, MATLAB/Simulink, modelling, simulation, and data analysis | Create and evaluate component designs, simulate system behaviour, and interpret engineering results. |
+| **05 · Choose a specialization** | Electrification, ADAS, autonomous driving, automotive software, functional safety, motorsport, or manufacturing | Build deeper technical knowledge through focused coursework, technical reading, and hands-on projects. |
+| **06 · Apply and validate** | Prototyping, testing, calibration, validation, research, internships, and industry projects | Develop a portfolio, test your designs, document results, contribute to projects, and gain practical experience. |
+
+### Explore specialization paths
+
+| Specialization | Key areas to explore |
+|:--|:--|
+| **Electric & Hybrid Vehicles** | Battery technology, BMS, electric motors, power electronics, charging, and thermal management |
+| **ADAS & Autonomous Driving** | Sensors, computer vision, perception, sensor fusion, path planning, and vehicle control |
+| **Automotive Electronics & Embedded Systems** | ECUs, microcontrollers, AUTOSAR, RTOS, CAN, LIN, and Automotive Ethernet |
+| **Automotive Software & SDV** | Embedded software, vehicle platforms, middleware, cybersecurity, OTA updates, and software testing |
+| **Vehicle Design & Performance** | Vehicle dynamics, aerodynamics, chassis development, powertrain performance, and simulation |
+| **Manufacturing & Sustainability** | Production systems, robotics, quality engineering, lightweight materials, and sustainable mobility |
+
+**How to use this roadmap:** Build a strong foundation before specializing. Combine theory with practical exercises, simulation, projects, and testing. You do not need to master every specialization—develop depth in one area while maintaining a working understanding of the wider automotive ecosystem.
+
+This roadmap is a learning guide, not a rigid sequence. The resource directories below provide materials for exploring each stage in greater depth.
 
 ## <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%232563eb" width="28" height="28" alt="" /> Fundamentals
 
