@@ -9,6 +9,13 @@ on:
   schedule:
     - cron: "0 6 * * 1"
 
+permissions:
+  contents: read
+
+concurrency:
+  group: link-check-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   link-checker:
     name: Check Markdown Links
@@ -21,9 +28,30 @@ jobs:
       - name: Check links with Lychee
         uses: lycheeverse/lychee-action@v2
         with:
+          # Accept 403/429 because some legitimate sites block automated clients or rate-limit requests.
+          # Keep 404, 5xx, TLS, and network failures blocking so broken resources are not hidden.
+          # Social platforms and book purchase/reference links are listed in .lycheeignore.
           args: >
             --verbose
             --no-progress
+            --max-retries 3
+            --retry-wait-time 2
+            --timeout 30
+            --max-redirects 10
+            --max-concurrency 8
+            --accept '200..=299, 403, 429'
             './**/*.md'
           fail: true
+          failIfEmpty: true
+          format: markdown
+          output: lychee/out.md
           jobSummary: true
+
+      - name: Upload link-check report
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: lychee-link-check-report
+          path: lychee/out.md
+          if-no-files-found: ignore
+          retention-days: 14

@@ -1,4 +1,3 @@
-
 <!-- ================================================== -->
 <!-- AWESOME AUTOMOTIVE — REPOSITORY HEADER             -->
 <!-- ================================================== -->
@@ -9,76 +8,48 @@
      alt="Awesome Automotive — Engineering Resources"
      width="100%" />
 
-# 🚗 Awesome Automotive Engineering Resources
+# <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="28" height="28" alt="" /> Awesome Automotive Engineering Resources
 
-### ENGINEERING · INNOVATION · MOBILITY
+**A practical, community-curated directory for automotive engineering.**  
+Explore vehicle systems, electrification, embedded software, intelligent mobility, tools, research, and hands-on projects.
 
-**The open-source knowledge hub for the world of automotive engineering.**
-
-A carefully curated collection of resources covering automotive fundamentals, vehicle engineering, electrification, embedded systems, automotive software, ADAS, autonomous driving, and emerging mobility technologies.
-
-<br/>
-
-[![GitHub Stars](https://img.shields.io/github/stars/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=181717)](https://github.com/ajay-bhojani/Awesome-Automotive/stargazers)
+[![GitHub Stars](https://img.shields.io/github/stars/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=181717)](https://github.com/ajay-bhojani/Awesome-Automotive)
 [![GitHub Forks](https://img.shields.io/github/forks/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=181717)](https://github.com/ajay-bhojani/Awesome-Automotive/forks)
 [![GitHub Issues](https://img.shields.io/github/issues/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=blue)](https://github.com/ajay-bhojani/Awesome-Automotive/issues)
-[![GitHub License](https://img.shields.io/github/license/ajay-bhojani/Awesome-Automotive?style=for-the-badge)](LICENSE)
+![License](https://img.shields.io/badge/license-not%20specified-lightgrey?style=for-the-badge)
+[![Awesome List](https://img.shields.io/badge/Awesome-List-ff69b4?style=for-the-badge)](https://awesome.re/)
 
 [![Twitter](https://img.shields.io/badge/Twitter-Connect-1DA1F2?style=flat&logo=x&logoColor=white)](https://twitter.com/AjayBhojaniAB)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/AjayBhojaniAB/)
 [![Telegram](https://img.shields.io/badge/Telegram-Connect-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/Ajay_Bhojani)
 [![Website](https://img.shields.io/badge/Website-Visit-111827?style=flat&logo=googlechrome&logoColor=white)](https://ajaybhojaniab.cv/)
 
-<br/>
-
 **Explore. Learn. Build. Contribute.**
 
-*Making automotive engineering knowledge more accessible, one resource at a time.*
+</div>
+
+<div align="center">
+
+<a href="#roadmap"><img src="https://api.iconify.design/lucide/route.svg?color=%232563eb" width="18" height="18" alt="" /> Roadmap</a> · <a href="#core-domains"><img src="https://api.iconify.design/lucide/cpu.svg?color=%232563eb" width="18" height="18" alt="" /> Core Domains</a> · <a href="#tools-data"><img src="https://api.iconify.design/lucide/wrench.svg?color=%232563eb" width="18" height="18" alt="" /> Tools & Data</a> · <a href="#projects"><img src="https://api.iconify.design/lucide/lightbulb.svg?color=%232563eb" width="18" height="18" alt="" /> Projects</a> · <a href="#learning"><img src="https://api.iconify.design/lucide/book-open.svg?color=%232563eb" width="18" height="18" alt="" /> Learning</a> · <a href="#contributing"><img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%232563eb" width="18" height="18" alt="" /> Contribute</a>
 
 </div>
 
 ---
 
-## 📑 Table of Contents
+## <img src="https://api.iconify.design/lucide/map.svg?color=%232563eb" width="28" height="28" alt="" /> Directory
 
-- [Why This List Exists](#-why-this-list-exists) 
-- [📝 Introduction](#-introduction)
-- [🗺️ Automotive Engineering Roadmap](#️-automotive-engineering-roadmap)
-- [🎓 Fundamentals](#-fundamentals)
-  - [Study & Curriculum](#study--curriculum)
-  - [Core Subjects](#core-subjects)
-- [🔧 Mechanical & Vehicle Engineering](#-mechanical--vehicle-engineering)
-- [⚡ Electrification (EV, Batteries & BMS)](#-electrification-ev-batteries--bms)
-- [🔌 Automotive Electronics & Embedded Systems](#-automotive-electronics--embedded-systems)
-- [💻 Automotive Software](#-automotive-software)
-- [🚘 ADAS & Autonomous Driving](#-adas--autonomous-driving)
-- [🌐 Connected Vehicles, V2X & Software-Defined Vehicles](#-connected-vehicles-v2x--software-defined-vehicles)
-- [🛡️ Functional Safety & Cybersecurity](#️-functional-safety--cybersecurity)
-- [🧪 Testing, Simulation & Validation](#-testing-simulation--validation)
-- [🛠️ Tools & Software](#️-tools--software)
-- [📊 Datasets & Open-Source Projects](#-datasets--open-source-projects)
-- [🚧 Practical Project Ideas](#-practical-project-ideas)
-- [📚 Books](#-books)
-- [🎒 Online Courses](#-online-courses)
-- [🌐 Websites](#-websites)
-- [📢 Blogs](#-blogs)
-- [💬 Reddit](#reddit)
-- [❓ Quora](#quora)
-- [📘 Facebook](#facebook)
-- [📸 Instagram](#instagram)
-- [▶️ YouTube Channels](#youtube-channels)
-- [🎤 Podcasts](#-podcasts)
-- [📰 Journals](#-journals)
-- [🔬 Research Papers](#-research-papers)
-- [🏢 Organizations](#-organizations)
-- [🏁 Motorsport & Competitions](#-motorsport--competitions)
-- [👷 Jobs & Careers](#-jobs--careers)
-- [🔭 Future Scope](#-future-scope)
-- [🤝 Contributing](#-contributing)
-- [🧹 Maintenance](#-maintenance)
-- [Conclusion](#conclusion)
+A compact map of the collection. Each pillar links to its main sections; use GitHub's page search (`/`) to find individual tools, standards, datasets, and resources.
 
-## 🎯 Why This List Exists
+| **Foundations & Roadmap** | **Core Engineering Domains** |
+|:--|:--|
+| [Why this list exists](#why-this-list-exists) · [Introduction](#introduction) · [Roadmap](#roadmap) · [Fundamentals](#fundamentals) | [Mechanical](#mechanical--vehicle-engineering) · [EV & BMS](#electrification-ev-batteries--bms) · [Embedded](#automotive-electronics--embedded-systems) · [Software](#automotive-software) · [ADAS](#adas--autonomous-driving) · [V2X & SDV](#connected-vehicles-v2x--software-defined-vehicles) · [Safety & Cybersecurity](#functional-safety--cybersecurity) · [Testing](#testing-simulation--validation) |
+| **Tools, Datasets & Projects** | **Learning & Literature** |
+| [Tools & Software](#tools-data) · [Datasets & Open Source](#datasets--open-source-projects) · [Practical Project Ideas](#projects) | [Books](#books) · [Courses](#online-courses) · [Websites](#websites) · [Blogs](#blogs) · [Journals](#journals) · [Research Papers](#research-papers) |
+| **Community & Media** | **Careers, Organizations & Governance** |
+| [Reddit](#reddit) · [Quora](#quora) · [Facebook](#facebook) · [Instagram](#instagram) · [YouTube](#youtube-channels) · [Podcasts](#podcasts) | [Organizations](#organizations) · [Motorsport](#motorsport--competitions) · [Jobs & Careers](#jobs--careers) · [Future Scope](#future-scope) · [Contribute](#contributing) · [Maintenance](#maintenance)
+---
+
+## <img src="https://api.iconify.design/lucide/target.svg?color=%232563eb" width="28" height="28" alt="" /> Why This List Exists
 
 **[Ajay Bhojani](https://github.com/Ajay-Bhojani)** created this repository with a simple vision: to make automotive engineering knowledge easier to discover, access, and share.
 
@@ -89,7 +60,7 @@ A carefully curated collection of resources covering automotive fundamentals, ve
 
 The goal isn't just to collect links. It's to build a useful, well-organized knowledge hub for the automotive engineering community.
 
-## 📝 Introduction
+## <img src="https://api.iconify.design/lucide/book-open.svg?color=%232563eb" width="28" height="28" alt="" /> Introduction
 
 Automotive engineering is a multidisciplinary branch of engineering focused on the design, development, manufacturing, testing, and maintenance of vehicles. Rooted in mechanical engineering, it brings together disciplines such as electrical and electronics engineering, computer science, materials science, software engineering, and vehicle safety.
 
@@ -110,38 +81,35 @@ This repository brings together useful resources from across these domains to he
 
 **Want to explore the fundamentals?** Read more on [Wikipedia – Automotive Engineering](https://en.wikipedia.org/wiki/Automotive_engineering).
 
-## 🗺️ Automotive Engineering Roadmap
+## <img src="https://api.iconify.design/lucide/map.svg?color=%232563eb" width="28" height="28" alt="" /> Automotive Engineering Roadmap
 
 A rough learning path through the field — not strictly linear, but a useful mental model for where to start and where each specialization builds from:
 
-```
-Fundamentals (Math, Physics, Materials)
-        ↓
-Mechanical Systems (Engine, Transmission, Chassis)
-        ↓
-Vehicle Dynamics & Thermodynamics
-        ↓
-Electrical & Electronic Systems
-        ↓
-Embedded Systems & Vehicle Networks (CAN, AUTOSAR)
-        ↓
-Control Systems & Software
-        ↓
-CAD / CAE / Simulation & Testing
-        ↓
-   ┌────────────┬──────────────┬───────────────┬─────────────┐
-   EV / Battery   ADAS / AD      Functional        Connected /
-   Engineering     & Perception   Safety & Cyber    SDV Software
-   └────────────┴──────────────┴───────────────┴─────────────┘
-        ↓
-Specialization, Research & Industry Projects
+<a id="roadmap"></a>
+```mermaid
+flowchart TD
+    A[Foundations<br/>Math · Physics · Materials] --> B[Mechanical & Vehicle Systems]
+    B --> C[Vehicle Dynamics & Thermodynamics]
+    C --> D[Electrical & Electronic Systems]
+    D --> E[Embedded Systems & Vehicle Networks]
+    E --> F[Control Systems & Automotive Software]
+    F --> G[CAD · CAE · Simulation · Testing]
+    G --> H{Choose a specialization}
+    H --> I[EV & Battery Engineering]
+    H --> J[ADAS & Autonomous Driving]
+    H --> K[Functional Safety & Cybersecurity]
+    H --> L[Connected Vehicles & SDV]
+    I --> M[Specialization · Research · Industry Projects]
+    J --> M
+    K --> M
+    L --> M
 ```
 
 This roadmap complements — not replaces — the resource lists below.
 
-## 🎓 Fundamentals
+## <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%232563eb" width="28" height="28" alt="" /> Fundamentals
 
-### Study & Curriculum
+### <img src="https://api.iconify.design/lucide/book-open.svg?color=%232563eb" width="26" height="26" alt="" /> Study & Curriculum
 
 Automobile engineering requires a strong foundation in engineering, physics, and mathematics. Students interested in the field should aim to complete a bachelor's degree in mechanical or automotive engineering. Some of the [core subjects](#core-subjects) covered in a typical degree program include:
 
@@ -158,70 +126,73 @@ Automobile engineering requires a strong foundation in engineering, physics, and
 
 In addition to classroom instruction, students may gain practical experience through internships, co-op programs, or research projects. Pursuing a master's degree or PhD can provide advanced knowledge in specific sub-fields.
 
-# Resources to find schools and programs in automotive engineering:
+### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> Resources to find schools and programs in automotive engineering:
 
-### Global & International
+### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Global & International
 
-- [EUR-ACE / ENAEE – Accredited Engineering Programmes](https://eurace.enaee.eu/node/163)
-- [Studyportals – Bachelor's Degrees](https://www.bachelorsportal.com/)
-- [Studyportals – Master's Degrees](https://www.mastersportal.com/)
-- [FindAMasters – Engineering Master's Programs](https://www.findamasters.com/)
-- [FindAPhD – Engineering PhD Programs](https://www.findaphd.com/)
+- [EUR-ACE / ENAEE – Accredited Engineering Programmes](https://eurace.enaee.eu/node/163) — Official or searchable portal for engineering education, programme discovery, or accreditation.
+- [Studyportals – Bachelor's Degrees](https://www.bachelorsportal.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
+- [Studyportals – Master's Degrees](https://www.mastersportal.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
+- [FindAMasters – Engineering Master's Programs](https://www.findamasters.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
+- [FindAPhD – Engineering PhD Programs](https://www.findaphd.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### United States
+### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> United States
 
-- [ABET – Accredited Program Search](https://www.abet.org/accreditation/find-programs/)
-- [College Navigator – National Center for Education Statistics](https://nces.ed.gov/collegenavigator/)
+- [ABET – Accredited Program Search](https://www.abet.org/accreditation/find-programs/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
+- [College Navigator – National Center for Education Statistics](https://nces.ed.gov/collegenavigator/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### United Kingdom
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> United Kingdom
 
-- [UCAS – Undergraduate Course Search](https://www.ucas.com/)
-- [Engineering Council – Accredited Course Search](https://www.engc.org.uk/education-and-skills/find-your-course)
+- [UCAS – Undergraduate Course Search](https://www.ucas.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
+- [Engineering Council – Accredited Course Search](https://www.engc.org.uk/education-and-skills/find-your-course) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### Germany
+### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Germany
 
-- [DAAD – International Degree Programmes](https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/)
-- [DAAD – International Automotive Engineering Programs](https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/)
+- [DAAD – International Degree Programmes](https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
+- [DAAD – International Automotive Engineering Programs](https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### Europe
+### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Europe
 
-- [EUR-ACE – Accredited Engineering Programmes](https://eurace.enaee.eu/node/163)
-- [European Engineering Education Database](https://www.enaee.eu/)
+- [EUR-ACE – Accredited Engineering Programmes](https://eurace.enaee.eu/node/163) — Official or searchable portal for engineering education, programme discovery, or accreditation.
+- [European Engineering Education Database](https://www.enaee.eu/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### India
+### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> India
 
-- [AICTE – Approved Institutions & Programs](https://www.aicte-india.org/)
-- [JoSAA – Engineering Admissions](https://josaa.nic.in/)
-- [NIRF – India Rankings](https://www.nirfindia.org/)
+- [AICTE – Approved Institutions & Programs](https://www.aicte-india.org/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
+- [JoSAA – Engineering Admissions](https://josaa.nic.in/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
+- [NIRF – India Rankings](https://www.nirfindia.org/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### Australia & New Zealand
+### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Australia & New Zealand
 
-- [Study Australia – Course Search](https://www.studyaustralia.gov.au/)
-- [Engineers Australia – Accredited Programs](https://www.engineersaustralia.org.au/publications/engineers-australia-accredited-programs)
+- [Study Australia – Course Search](https://www.studyaustralia.gov.au/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
+- [Engineers Australia – Accredited Programs](https://www.engineersaustralia.org.au/publications/engineers-australia-accredited-programs) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### Canada
+### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Canada
 
-- [Engineers Canada – Accredited Engineering Programs](https://engineerscanada.ca/accreditation/accredited-programs)
-- [EduCanada – Study Program Search](https://www.educanada.ca/)
+- [Engineers Canada – Accredited Engineering Programs](https://engineerscanada.ca/accreditation/accredited-programs) — Official or searchable portal for engineering education, programme discovery, or accreditation.
+- [EduCanada – Study Program Search](https://www.educanada.ca/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### Japan
+### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Japan
 
-- [JASSO – Study in Japan](https://www.studyinjapan.go.jp/en/)
-- [Japan Accreditation Board for Engineering Education (JABEE)](https://www.jabee.org/en/)
+- [JASSO – Study in Japan](https://www.studyinjapan.go.jp/en/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
+- [Japan Accreditation Board for Engineering Education (JABEE)](https://www.jabee.org/en/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### South Korea
+### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> South Korea
 
-- [Study in Korea – University & Program Search](https://www.studyinkorea.go.kr/)
-- [ABEEK – Accredited Engineering Programs](https://www.abeek.or.kr/)
+- [Study in Korea – University & Program Search](https://www.studyinkorea.go.kr/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
+- [ABEEK – Accredited Engineering Programs](https://www.abeek.or.kr/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-### Worldwide University Discovery
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Worldwide University Discovery
 
-- [Wikiversity – Automotive Engineering](https://en.wikiversity.org/wiki/Automotive_engineering)
-- [Wikipedia – Automotive Engineering](https://en.wikipedia.org/wiki/Automotive_engineering)
+- [Wikiversity – Automotive Engineering](https://en.wikiversity.org/wiki/Automotive_engineering) — Official or searchable portal for engineering education, programme discovery, or accreditation.
+- [Wikipedia – Automotive Engineering](https://en.wikipedia.org/wiki/Automotive_engineering) — Official or searchable portal for engineering education, programme discovery, or accreditation.
 
-Internships, co-ops, and student organizations such as [SAE International](https://www.sae.org/) (including [Formula SAE](#-motorsport--competitions)) are valuable for networking and hands-on experience.
+Internships, co-ops, and student organizations such as [SAE International](https://www.sae.org/) (including [Formula SAE](#motorsport--competitions)) are valuable for networking and hands-on experience.
 
-### Core Subjects
+<details>
+<summary><strong>50 Core Subjects</strong> — expand the complete curriculum reference</summary>
+
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Core Subjects
 
 Subjects studied in automobile engineering, along with why each matters:
 
@@ -325,11 +296,18 @@ Subjects studied in automobile engineering, along with why each matters:
 
 50. **Sustainable Automotive Engineering** — Life-cycle assessment, sustainable materials, energy efficiency, low-carbon manufacturing, circular economy, and environmental design. *Importance: Reduces the environmental footprint of vehicles throughout their entire lifecycle.*
 
-## 🔧 Mechanical & Vehicle Engineering
+</details>
+
+<a id="core-domains"></a>
+
+## <img src="https://api.iconify.design/lucide/wrench.svg?color=%232563eb" width="28" height="28" alt="" /> Mechanical & Vehicle Engineering
+
+
+
 
 Classical mechanical engineering disciplines that remain the backbone of vehicle design, spanning **powertrain**, **chassis, suspension & steering**, **braking systems**, **vehicle dynamics**, **materials & manufacturing**, **aerodynamics**, **thermal management**, **NVH**, **durability & reliability**, **vehicle testing**, and **vehicle systems engineering**.
 
-- [Fundamentals of Vehicle Dynamics](https://www.sae.org/publications/books/content/r-114/) — SAE reference by Thomas D. Gillespie; a foundational vehicle dynamics text covering vehicle motion, tire forces, handling, ride, and stability (see also [Books](#-books)).
+- [Fundamentals of Vehicle Dynamics](https://www.sae.org/publications/books/content/r-114/) — SAE reference by Thomas D. Gillespie; a foundational vehicle dynamics text covering vehicle motion, tire forces, handling, ride, and stability (see also [Books](#books)).
 - [Vehicle Dynamics and Control](https://link.springer.com/book/10.1007/978-1-4614-1433-9) by Rajesh Rajamani — widely used graduate-level reference covering longitudinal, lateral, and ride dynamics with control theory applications.
 - [NHTSA Vehicle Safety Research](https://www.nhtsa.gov/research-data) — vehicle safety research, crashworthiness, occupant protection, vehicle testing, and structural safety data.
 - [SAE Mobilus](https://saemobilus.sae.org/) — searchable database of SAE technical papers, standards, reports, and books covering powertrain, chassis, vehicle dynamics, NVH, manufacturing, and related engineering disciplines.
@@ -348,17 +326,18 @@ Classical mechanical engineering disciplines that remain the backbone of vehicle
 - [AVL](https://www.avl.com/) — automotive engineering and simulation resources covering powertrain development, vehicle systems, testing, simulation, and electrification.
 - [HORIBA Automotive](https://www.horiba.com/int/automotive/) — automotive measurement and testing technologies covering emissions, powertrain, batteries, electric vehicles, and vehicle performance.
 
-> **NVH (Noise, Vibration & Harshness), aerodynamics, thermal management, durability & reliability, simulation, testing, and materials engineering** are treated as integral sub-disciplines of vehicle engineering. See the [Books](#-books), [Research Papers](#-research-papers), and related technical sections for deeper, citable material on each.
+> **NVH (Noise, Vibration & Harshness), aerodynamics, thermal management, durability & reliability, simulation, testing, and materials engineering** are treated as integral sub-disciplines of vehicle engineering. See the [Books](#books), [Research Papers](#research-papers), and related technical sections for deeper, citable material on each.
 
-## ⚡ Electrification (EV, Batteries & BMS)
+## <img src="https://api.iconify.design/lucide/battery-charging.svg?color=%232563eb" width="28" height="28" alt="" /> Electrification (EV, Batteries & BMS)
 
 Covers **electric and hybrid vehicles**, **battery technology**, **battery management systems (BMS)**, **electric motors**, **power electronics**, **charging infrastructure**, **vehicle-to-grid (V2G)**, **battery thermal management**, **energy management**, and **vehicle electrification architectures**.
 
 - [U.S. Department of Energy — Vehicle Technologies Office](https://www.energy.gov/eere/vehicles/vehicle-technologies-office) — EV, battery, power electronics, electric-drive, and charging technology research and development resources.
 
-- [Advanced Electric Drive Vehicles](https://www.amazon.com/Advanced-Electric-Drive-Vehicles-Electrification/dp/1466581459) by Ali Emadi — comprehensive reference covering electric and hybrid vehicle architectures, electric machines, power electronics, energy storage, and vehicle electrification (see [Books](#-books)).
+- [Advanced Electric Drive Vehicles](https://electrification.mcmaster.ca/publications/) by Ali Emadi — comprehensive reference covering electric and hybrid vehicle architectures, electric machines, power electronics, energy storage, and vehicle electrification (see [Books](#books)).
 
 - [Battery University](https://batteryuniversity.com/) — practical, vendor-neutral explanations of battery chemistry, charging, battery management, safety, performance, and lifecycle considerations.
+- [U.S. Department of Energy — Battery Research](https://www.energy.gov/cmei/vehicles/batteries) — research on advanced battery materials, electrochemical performance, durability, safety, and next-generation vehicle energy storage.
 
 - [NREL Battery Research](https://www.nrel.gov/transportation/battery-research.html) — National Renewable Energy Laboratory research covering battery performance, degradation, safety, materials, manufacturing, and energy-storage technologies.
 
@@ -366,7 +345,7 @@ Covers **electric and hybrid vehicles**, **battery technology**, **battery manag
 
 - [U.S. Department of Energy — Alternative Fuels Data Center](https://afdc.energy.gov/) — comprehensive resources and data on electric vehicles, charging infrastructure, alternative fuels, vehicle technologies, and transportation energy.
 
-- [Electric Vehicle Charging Infrastructure (Coursera)](https://www.coursera.org/learn/plug-into-the-future-ev-charging-essentials) — course covering EV charging infrastructure, charging technologies, standards, and network considerations (see [Online Courses](#-online-courses)).
+- [Electric Vehicle Charging Infrastructure (Coursera)](https://www.coursera.org/learn/plug-into-the-future-ev-charging-essentials) — course covering EV charging infrastructure, charging technologies, standards, and network considerations (see [Online Courses](#online-courses)).
 
 - [SAE J1772 — SAE International](https://www.sae.org/standards/content/j1772_202401/) — SAE standard covering conductive charging couplers for electric vehicles and the associated charging interface.
 
@@ -395,7 +374,7 @@ Covers **electric and hybrid vehicles**, **battery technology**, **battery manag
 **Suggested sub-topics for future contributions:**
 
 <details>
-<summary><strong>⚡ Explore advanced EV & battery topics</strong></summary>
+<summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/zap.svg" width="16" height="16" alt="" /> Explore advanced EV & battery topics</strong></summary>
 
 - **Battery Thermal Management** — cooling and heating strategies for cells, modules, and packs.
 - **Battery State Estimation** — state of charge (SOC), state of health (SOH), state of power (SOP), and remaining useful life (RUL).
@@ -421,7 +400,7 @@ Covers **electric and hybrid vehicles**, **battery technology**, **battery manag
 
 </details>
 
-## 🔌 Automotive Electronics & Embedded Systems
+## <img src="https://api.iconify.design/lucide/cpu.svg?color=%232563eb" width="28" height="28" alt="" /> Automotive Electronics & Embedded Systems
 
 Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers**, **in-vehicle networking**, **automotive communication protocols**, **diagnostics**, **ECU calibration**, **automotive software architectures**, and **software-defined vehicle (SDV)** technologies, including CAN/CAN FD/CAN XL, LIN, FlexRay, Automotive Ethernet, UDS, DoIP, OBD-II, XCP, and related standards.
 
@@ -470,7 +449,7 @@ Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers
 
 - [Eclipse Software Defined Vehicle Landscape](https://projects.eclipse.org/projects/automotive.sdv-landscape) — continuously maintained overview of Eclipse Foundation projects related to software-defined vehicles, including tooling, middleware, RTOS, AI, digital twins, and orchestration.
 
-- [Eclipse Foundation — Automotive and Mobility](https://www.eclipse.org/collaborations/working-groups/automotive/) — open-source automotive software ecosystem covering SDV technologies, tooling, middleware, vehicle platforms, and development frameworks.
+- [Eclipse Foundation — Automotive and Mobility](https://www.eclipse.org/topics/automotive-and-mobility/) — open-source automotive software ecosystem covering SDV technologies, tooling, middleware, vehicle platforms, and development frameworks.
 
 - [Eclipse Kuksa](https://www.eclipse.org/kuksa/) — open-source software ecosystem for connected and software-defined vehicles, including vehicle data access, services, and cloud/edge integration.
 
@@ -500,7 +479,7 @@ Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers
 
 - [Elektrobit](https://www.elektrobit.com/) — automotive embedded software technologies covering AUTOSAR, ECU software, operating systems, cybersecurity, and software-defined vehicle development.
 
-- [NXP Automotive](https://www.nxp.com/applications/automotive/) — semiconductor and embedded-system resources covering automotive microcontrollers, processors, networking, radar, electrification, and vehicle architectures.
+- [NXP Automotive](https://www.nxp.com/applications/automotive/connected-vehicle%3AAUTOMOTIVE-CONNECTIVITY) — semiconductor and embedded-system resources covering automotive microcontrollers, processors, networking, radar, electrification, and vehicle architectures.
 
 - [STMicroelectronics Automotive](https://www.st.com/content/st_com/en/solutions/automotive.html) — automotive microcontrollers, sensors, connectivity, power management, embedded processing, and vehicle electronics resources.
 
@@ -522,16 +501,16 @@ Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers
 
 - [Wireshark](https://www.wireshark.org/) — open-source network protocol analyzer with support useful for analyzing automotive Ethernet and related network traffic.
 
-- [Introduction to Automotive Embedded Systems (Udemy)](https://www.udemy.com/course/introduction-to-automotive-embedded-systems/) — practical introduction to automotive embedded concepts (see [Online Courses](#-online-courses)).
+- [Introduction to Automotive Embedded Systems (Udemy)](https://www.udemy.com/course/introduction-to-automotive-embedded-systems/) — practical introduction to automotive embedded concepts (see [Online Courses](#online-courses)).
 
-- [Automotive Mechatronics: Automotive Networking, Driving Stability Systems, Electronics](https://link.springer.com/book/10.1007/978-3-658-03975-2) by Konrad Reif — reference covering automotive electronics, networking, mechatronics, and vehicle control systems (see [Books](#-books)).
+- [Automotive Mechatronics: Automotive Networking, Driving Stability Systems, Electronics](https://link.springer.com/book/10.1007/978-3-658-03975-2) by Konrad Reif — reference covering automotive electronics, networking, mechatronics, and vehicle control systems (see [Books](#books)).
 
-- [Automotive Electronics Design Fundamentals](https://www.amazon.com/Automotive-Electronics-Design-Fundamentals-Zaman/dp/1119977193) by Najamuz Zaman — reference covering automotive electronic system design and engineering fundamentals (see [Books](#-books)).
+- [Automotive Electronics Design Fundamentals](https://link.springer.com/book/10.1007/978-3-319-17584-3) by Najamuz Zaman — reference covering automotive electronic system design and engineering fundamentals (see [Books](#books)).
 
-### Key Topics
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Key Topics
 
 <details>
-<summary><strong>🔍 Key Topics</strong></summary>
+<summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics</strong></summary>
 
 - **Electronic Control Units (ECUs)** — microcontrollers, processors, sensors, actuators, memory, communication interfaces, and ECU architectures.
 - **Microcontrollers & Automotive SoCs** — MCU/MPU architectures, peripherals, timers, ADCs, communication interfaces, memory, and automotive-grade processors.
@@ -555,11 +534,11 @@ Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers
 
 </details>
 
-## 💻 Automotive Software
+## <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="28" height="28" alt="" /> Automotive Software
 
 Covers automotive software engineering practices including **embedded software development**, **model-based development**, **AUTOSAR**, **RTOS**, **automotive Linux**, **middleware**, **software architecture**, **DevOps and CI/CD**, **software testing**, **simulation**, **virtualization**, **over-the-air (OTA) updates**, and **software-defined vehicle (SDV)** development.
 
-- [Automotive Software Engineering: Principles, Processes, Methods, and Tools](https://www.amazon.com/Automotive-Software-Engineering-Principles-Processes/dp/0768078641) by Jörg Schäuffele — reference covering automotive software engineering processes, methods, tools, and development practices (see [Books](#-books)).
+- [Automotive Software Engineering: Principles, Processes, Methods, and Tools](https://books.google.com/books?q=Automotive+Software+Engineering+Principles+Processes+Methods+Tools+Schauffele) by Jörg Schäuffele — reference covering automotive software engineering processes, methods, tools, and development practices (see [Books](#books)).
 
 - [MathWorks — Automotive](https://www.mathworks.com/solutions/automotive.html) — MATLAB and Simulink workflows for model-based design, control development, simulation, code generation, testing, and verification.
 
@@ -569,7 +548,7 @@ Covers automotive software engineering practices including **embedded software d
 
 - [Eclipse Software Defined Vehicle](https://sdv.eclipse.org/) — open-source ecosystem focused on software-defined vehicle technologies, including vehicle software platforms, middleware, tooling, and cloud-native development.
 
-- [Eclipse Foundation — Automotive and Mobility](https://www.eclipse.org/collaborations/working-groups/automotive/) — open-source automotive ecosystem covering SDV technologies, vehicle software, tooling, middleware, and connected mobility.
+- [Eclipse Foundation — Automotive and Mobility](https://www.eclipse.org/topics/automotive-and-mobility/) — open-source automotive ecosystem covering SDV technologies, vehicle software, tooling, middleware, and connected mobility.
 
 - [Eclipse Kuksa](https://www.eclipse.org/kuksa/) — open-source software ecosystem for connected and software-defined vehicles, including vehicle data access, services, and cloud/edge integration.
 
@@ -651,10 +630,10 @@ Covers automotive software engineering practices including **embedded software d
 
 - [AUTOMOTIVE SPICE — VDA QMC](https://vda-qmc.de/en/automotive-spice/) — resources and publications related to Automotive SPICE process assessment and automotive software development quality.
 
-### Key Topics
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Key Topics
 
 <details>
-<summary><strong>🔍 Key Topics</strong></summary>
+<summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics</strong></summary>
 
 - **Embedded C/C++** — core programming languages for automotive ECUs, microcontrollers, and real-time systems.
 - **Real-Time Operating Systems (RTOS)** — task scheduling, interrupts, synchronization, timing, and deterministic execution.
@@ -684,11 +663,11 @@ Covers automotive software engineering practices including **embedded software d
 
 </details>
 
-## 🚘 ADAS & Autonomous Driving
+## <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="28" height="28" alt="" /> ADAS & Autonomous Driving
 
 Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vision, localization, prediction, planning, decision-making, simulation, verification & validation, and vehicle control for ADAS and autonomous driving.
 
-### Open-Source Autonomous Driving Platforms
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Open-Source Autonomous Driving Platforms
 
 - [Apollo (Baidu)](https://github.com/ApolloAuto/apollo) — open autonomous driving platform covering perception, localization, prediction, planning, control, simulation, and vehicle integration.
 - [Autoware Foundation](https://autoware.org/) — open-source autonomous driving ecosystem built around ROS 2, with tooling and software for perception, localization, planning, control, and simulation.
@@ -696,7 +675,7 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 - [openpilot (comma.ai)](https://github.com/commaai/openpilot) — open-source driver-assistance system used as a practical reference for production-vehicle ADAS software.
 - [ROS 2](https://docs.ros.org/en/rolling/) — middleware and robotics framework widely used for autonomous vehicle research, prototyping, sensor integration, and robotics software development.
 
-### Simulation & Virtual Testing
+### <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Simulation & Virtual Testing
 
 - [CARLA Simulator](https://carla.org/) — open-source simulator designed for autonomous driving research, including configurable sensors, vehicles, traffic, environments, and weather.
 - [Eclipse SUMO](https://eclipse.dev/sumo/) — open-source microscopic traffic simulator useful for traffic-flow simulation, scenario generation, routing, and autonomous-driving research.
@@ -706,7 +685,7 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 - [ASAM OpenCRG](https://www.asam.net/standards/detail/opencrg/) — standardized description of road-surface profiles for vehicle and driving simulation.
 - [ASAM OpenLABEL](https://www.asam.net/standards/detail/openlabel/) — standard for describing and exchanging annotations and labels used in perception and autonomous-driving datasets.
 
-### Datasets & Benchmarks
+### <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Datasets & Benchmarks
 
 - [nuScenes](https://www.nuscenes.org/) — multimodal autonomous-driving dataset containing camera, LiDAR, radar, maps, and annotations for perception and prediction research.
 - [Waymo Open Dataset](https://waymo.com/open/) — large-scale autonomous-driving dataset containing camera and LiDAR data for machine perception and autonomous-driving research.
@@ -716,7 +695,7 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 - [BDD100K](https://www.vis.xyz/bdd100k/) — large-scale driving video dataset supporting tasks such as object detection, lane detection, drivable-area detection, and domain understanding.
 - [Waymo Open Motion Dataset](https://waymo.com/open/data/motion/) — dataset and benchmarks focused on motion forecasting and prediction for autonomous driving.
 
-### Perception, Sensor Fusion & Computer Vision
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Perception, Sensor Fusion & Computer Vision
 
 - [Open3D](https://www.open3d.org/) — open-source library for 3D data processing, point clouds, 3D reconstruction, registration, and visualization.
 - [MMDetection3D](https://github.com/open-mmlab/mmdetection3d) — open-source toolbox for 3D object detection and perception research supporting autonomous-driving datasets and models.
@@ -725,21 +704,21 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 - [TensorRT](https://developer.nvidia.com/tensorrt) — NVIDIA inference optimization SDK commonly used to deploy deep-learning perception models on automotive and edge platforms.
 - [ONNX](https://onnx.ai/) — open model format and ecosystem supporting interoperability between machine-learning frameworks and inference runtimes.
 
-### Mapping & Localization
+### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Mapping & Localization
 
 - [Lanelet2](https://github.com/fzi-forschungszentrum-informatik/Lanelet2) — open-source map format and library for highly detailed road-network representations used in autonomous-driving applications.
 - [OpenStreetMap](https://www.openstreetmap.org/) — open geographic database useful as a source for road-network and map data in research and prototyping.
 - [ROS Navigation / Nav2](https://navigation.ros.org/) — ROS 2 navigation framework providing localization, planning, control, and navigation components applicable to autonomous systems.
 
-### Planning, Prediction & Vehicle Control
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Planning, Prediction & Vehicle Control
 
 - [CommonRoad](https://commonroad.in.tum.de/) — open ecosystem for motion planning research, scenario representation, benchmarking, and autonomous-driving algorithms.
 - [CommonRoad-CriMe](https://github.com/CommonRoad/commonroad-crime) — framework for analyzing and evaluating criticality and safety of motion-planning trajectories.
 - [CommonRoad Motion Planning](https://commonroad.in.tum.de/) — research ecosystem providing standardized scenarios and tools for evaluating autonomous-vehicle motion-planning algorithms.
 - [Apollo Planning](https://github.com/ApolloAuto/apollo/tree/master/modules/planning) — planning modules within Apollo covering behavior and trajectory planning for autonomous vehicles.
-- [Autoware Planning](https://docs.autoware.org/main/design/autoware-architecture/planning/) — planning architecture and components within the Autoware autonomous-driving stack.
+- [Autoware Planning](https://docs.autoware.org/main/design/autoware-architecture-v1/components/planning/) — planning architecture and components within the Autoware autonomous-driving stack.
 
-### Safety, Regulation & Automation Levels
+### <img src="https://api.iconify.design/lucide/battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> Safety, Regulation & Automation Levels
 
 - [NHTSA — Automated Vehicle Safety](https://www.nhtsa.gov/vehicle-safety/automated-vehicle-safety) — U.S. government resources covering automated-driving safety, testing, deployment, regulatory activity, and driver-assistance technologies.
 - [SAE J3016 — Taxonomy and Definitions for Driving Automation](https://saemobilus.sae.org/topics/electrical-electronics-and-avionics/automation/driving-automation) — SAE reference for defining driving-automation levels from Level 0 through Level 5. The current SAE listing is J3016_202609.
@@ -747,7 +726,7 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 - [ISO 21448 — Safety of the Intended Functionality (SOTIF)](https://www.iso.org/standard/77490.html) — safety framework addressing hazards arising from functional insufficiencies and foreseeable misuse in road-vehicle functions.
 - [ISO 26262](https://www.iso.org/standard/68383.html) — functional-safety standard for electrical and electronic systems in road vehicles.
 
-### Scenario-Based Testing & Verification
+### <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Scenario-Based Testing & Verification
 
 - [ASAM OpenX](https://www.asam.net/standards/) — family of open automotive standards supporting interoperable simulation, scenario description, road-network representation, labeling, and testing.
 - [ASAM OpenDRIVE](https://www.asam.net/standards/detail/opendrive/) — road-network representation for simulation and virtual validation.
@@ -755,7 +734,7 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 - [ASAM OpenLABEL](https://www.asam.net/standards/detail/openlabel/) — standardized representation of labels and annotations for automotive perception data.
 - [CARLA ScenarioRunner](https://github.com/carla-simulator/scenario_runner) — scenario-based testing framework for CARLA used to evaluate autonomous-driving systems under predefined driving situations.
 
-### Research & Learning
+### <img src="https://api.iconify.design/lucide/book-open.svg?color=%232563eb" width="26" height="26" alt="" /> Research & Learning
 
 - [Stanford AI Lab — Autonomous Driving](https://ai.stanford.edu/) — research resources covering computer vision, robotics, machine learning, and autonomous systems.
 - [Berkeley DeepDrive](https://bdd.berkeley.edu/) — research community and dataset ecosystem focused on computer vision and autonomous driving.
@@ -763,10 +742,10 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 - [NVIDIA Autonomous Vehicles](https://www.nvidia.com/en-us/self-driving-cars/) — resources covering autonomous-driving compute platforms, AI perception, simulation, and vehicle software.
 - [MIT OpenCourseWare](https://ocw.mit.edu/) — open course materials covering robotics, computer vision, machine learning, controls, and related foundations useful for autonomous-driving research.
 
-### Key Topics
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Key Topics
 
 <details>
-<summary><strong>🔍 Key Topics</strong></summary>
+<summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics</strong></summary>
 
 - ADAS architectures
 - Autonomous driving stacks
@@ -817,31 +796,31 @@ Covers sensors and perception (camera, radar, LiDAR), sensor fusion, computer vi
 
 </details>
 
-## 🌐 Connected Vehicles, V2X & Software-Defined Vehicles
+## <img src="https://api.iconify.design/lucide/network.svg?color=%232563eb" width="28" height="28" alt="" /> Connected Vehicles, V2X & Software-Defined Vehicles
 
 Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle platforms, cloud connectivity, vehicle data APIs, over-the-air (OTA) updates, cybersecurity, and the transition toward zonal and centralized software-defined vehicle architectures.
 
-### V2X & Connected Mobility
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> V2X & Connected Mobility
 
 - [5G Automotive Association (5GAA)](https://5gaa.org/) — global cross-industry organization developing connected-mobility and C-V2X/5G-V2X solutions, use cases, technical reports, and deployment guidance.
 - [ETSI Intelligent Transport Systems (ITS)](https://www.etsi.org/technical-groups/its/) — European standards and specifications covering cooperative ITS, V2X communications, applications, and conformance testing.
-- [3GPP — V2X](https://www.3gpp.org/technologies/v2x) — cellular V2X specifications and standards covering LTE-V2X, 5G NR-V2X, and related communications technologies.
+- [3GPP — V2X](https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=3180) — cellular V2X specifications and standards covering LTE-V2X, 5G NR-V2X, and related communications technologies.
 - [CAR 2 CAR Communication Consortium](https://www.car-2-car.org/) — industry consortium focused on cooperative intelligent transport systems and vehicle-to-vehicle/infrastructure communication in Europe.
 - [C-V2X](https://www.5gaa.org/c-v2x/) — resources covering cellular vehicle-to-everything communication and its role in connected and automated driving.
 - [IEEE 802.11bd](https://www.ieee802.org/11/Reports/tgbd_update.htm) — IEEE work related to next-generation vehicular communications and enhanced V2X capabilities.
 - [SAE J2735](https://www.sae.org/standards/content/j2735_202409/) — SAE standard defining message sets used for connected-vehicle and V2X communications.
 - [SAE J2945](https://www.sae.org/standards/) — SAE standards and recommended practices supporting connected-vehicle communications and performance requirements.
 
-### Vehicle Data & Open Automotive APIs
+### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Data & Open Automotive APIs
 
 - [COVESA (Connected Vehicle Systems Alliance)](https://covesa.global/) — open industry ecosystem developing technologies, specifications, and APIs for connected and software-defined vehicles.
 - [COVESA Vehicle Signal Specification (VSS)](https://covesa.global/project/vehicle-signal-specification/) — open, technology-agnostic data model that standardizes the meaning and structure of vehicle signals such as speed, tire pressure, lights, and vehicle state.
 - [COVESA Vehicle Information Service Specification (VISS)](https://covesa.global/project/vehicle-information-service-specification/) — API specification for accessing vehicle data represented using VSS.
 - [COVESA VSS Tools](https://github.com/COVESA/vss-tools) — tools for working with Vehicle Signal Specification models and transforming vehicle data representations.
-- [W3C Automotive](https://www.w3.org/ecosystems/automotive-transportation/) — web technologies and standards work related to vehicle data, APIs, and automotive applications.
+- [W3C Automotive Working Group archive](https://www.w3.org/groups/wg/auto/) — archived specifications and working-group resources for in-vehicle services and vehicle-data APIs; the group closed in February 2024, with ongoing VISS development continuing through COVESA.
 - [Eclipse Kuksa](https://eclipse.dev/kuksa/) — open-source software and tooling for vehicle data access, VSS-based vehicle abstraction, and connected-vehicle applications.
 
-### Software-Defined Vehicle Platforms
+### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> Software-Defined Vehicle Platforms
 
 - [Eclipse Software Defined Vehicle Working Group](https://www.eclipse.org/collaborations/working-groups/sdv/) — open collaboration ecosystem for scalable, modular, extensible software-defined vehicle platforms.
 - [Eclipse SDV Projects](https://projects.eclipse.org/working-group/eclipse-software-defined-vehicle) — collection of open-source SDV projects covering vehicle software platforms, diagnostics, middleware, tooling, and cloud/edge integration.
@@ -851,14 +830,14 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 - [Eclipse Velocitas](https://eclipse.dev/velocitas/) — development framework for building cloud-connected applications for software-defined vehicles.
 - [Eclipse SDV Landscape](https://eclipse.dev/sdv/) — overview of projects and technologies within the Eclipse SDV ecosystem.
 
-### Cloud-Native Automotive Architecture
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Cloud-Native Automotive Architecture
 
 - [SOAFEE](https://www.soafee.io/) — industry-led architecture initiative bringing cloud-native development paradigms, virtualization, and hardware abstraction to automotive software-defined vehicles.
 - [SOAFEE Specifications](https://www.soafee.io/) — specifications and architectural guidance for cloud-native automotive workloads spanning development, deployment, and vehicle-edge environments.
 - [CoreAVI / CoreCollective](https://www.corecollective.io/) — open collaboration ecosystem associated with the evolution of SOAFEE and cloud-native embedded-edge technologies.
 - [Eclipse Foundation Automotive & Mobility](https://automotive.eclipse.org/) — open-source automotive ecosystem covering SDV, vehicle middleware, tooling, simulation, and connected mobility.
 
-### OTA Updates & Vehicle Software Lifecycle
+### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> OTA Updates & Vehicle Software Lifecycle
 
 - [Uptane](https://uptane.org/) — secure software-update framework designed specifically for connected vehicles and automotive OTA update systems.
 - [The Update Framework (TUF)](https://theupdateframework.io/) — secure framework for software-update systems and a foundational technology related to Uptane.
@@ -866,7 +845,7 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 - [Eclipse Oniro](https://eclipse-oniro.org/) — open-source operating-system ecosystem for secure, distributed, connected devices and edge computing.
 - [SOTA — Software Over-the-Air](https://www.eclipse.org/) — ecosystem of technologies and frameworks supporting remote vehicle software deployment and lifecycle management.
 
-### Automotive Cybersecurity & Connected-Vehicle Security
+### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Cybersecurity & Connected-Vehicle Security
 
 - [ISO/SAE 21434](https://www.iso.org/standard/70918.html) — international standard for cybersecurity engineering throughout the lifecycle of road-vehicle electrical and electronic systems.
 - [UNECE WP.29](https://unece.org/transport/vehicle-regulations-wp29) — international vehicle-regulation framework covering cybersecurity and software-update requirements.
@@ -874,7 +853,7 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 - [UNECE R156 — Software Updates](https://unece.org/transport/documents/2021/03/standards/un-regulation-no-156-software-update-and-software-updates-management-system) — regulation addressing vehicle software updates and Software Update Management Systems.
 - [Uptane](https://uptane.org/) — secure update architecture protecting automotive OTA systems against compromised repositories, update servers, and vehicle networks.
 
-### Vehicle Connectivity & Telematics
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Connectivity & Telematics
 
 - [MQTT](https://mqtt.org/) — lightweight publish/subscribe messaging protocol widely used in IoT, telematics, fleet-management, and vehicle-to-cloud applications.
 - [Eclipse Mosquitto](https://mosquitto.org/) — open-source MQTT broker suitable for connected-device and automotive cloud prototypes.
@@ -882,7 +861,7 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 - [Kuksa.val](https://github.com/eclipse-kuksa) — open-source vehicle abstraction and data-access platform based on the COVESA VSS model.
 - [Eclipse Hono](https://eclipse.dev/hono/) — scalable IoT messaging and device-connectivity framework that can be used as part of vehicle-to-cloud architectures.
 
-### Vehicle Networking & Middleware
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Networking & Middleware
 
 - [COVESA Vehicle Signal Specification](https://covesa.global/project/vehicle-signal-specification/) — common semantic model for vehicle data and signals.
 - [AUTOSAR Adaptive Platform](https://www.autosar.org/standards/adaptive-platform/) — service-oriented automotive software platform targeting high-performance computing and connected/automated vehicle applications.
@@ -891,14 +870,14 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 - [DDS — Object Management Group](https://www.omg.org/dds/) — data-distribution middleware standard used in distributed real-time systems and robotics.
 - [ROS 2](https://docs.ros.org/en/rolling/) — robotics middleware ecosystem widely used for autonomous vehicles, connected systems, prototyping, and distributed vehicle applications.
 
-### Automotive Ethernet & High-Speed Connectivity
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Ethernet & High-Speed Connectivity
 
 - [OPEN Alliance](https://opensig.org/) — industry alliance developing standards and interoperability specifications for automotive Ethernet technologies.
 - [IEEE 802.1](https://www.ieee802.org/1/) — standards family covering Ethernet networking technologies including time-sensitive networking (TSN).
 - [IEEE Time-Sensitive Networking (TSN)](https://1.ieee802.org/tsn/) — Ethernet networking technologies supporting deterministic and time-sensitive communication.
 - [Automotive Ethernet Congress](https://www.automotive-ethernet-congress.com/) — technical resource and industry event focused on automotive Ethernet technologies and applications.
 
-### Software-Defined Vehicle Architecture
+### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> Software-Defined Vehicle Architecture
 
 - [Eclipse SDV Working Group](https://www.eclipse.org/collaborations/working-groups/sdv/) — open-source ecosystem for modular and scalable SDV platforms.
 - [COVESA](https://covesa.global/) — open ecosystem for connected-vehicle data, APIs, services, and SDV technologies.
@@ -907,10 +886,10 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 - [Eclipse Kanto](https://eclipse.dev/kanto/) — open-source edge platform for managing connected devices and applications.
 - [Eclipse Zenoh](https://zenoh.io/) — data-centric communication technology connecting distributed applications across vehicle, edge, and cloud environments.
 
-### Key Topics
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Key Topics
 
 <details>
-<summary><strong>🔍 Key Topics</strong></summary>
+<summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics</strong></summary>
 
 - Connected vehicles
 - Vehicle-to-Vehicle (V2V)
@@ -961,11 +940,11 @@ Covers telematics, vehicle-to-everything (V2X) communication, connected-vehicle 
 
 </details>
 
-## 🛡️ Functional Safety & Cybersecurity
+## <img src="https://api.iconify.design/lucide/shield-check.svg?color=%232563eb" width="28" height="28" alt="" /> Functional Safety & Cybersecurity
 
 Covers functional safety, safety of the intended functionality (SOTIF), automotive cybersecurity engineering, safety and security lifecycle processes, hazard analysis, risk assessment, ASIL, TARA, secure development, and international vehicle regulations.
 
-### Functional Safety
+### <img src="https://api.iconify.design/lucide/shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> Functional Safety
 
 - [ISO 26262 — Road Vehicles: Functional Safety](https://www.iso.org/publication/PUB200262.html) — the primary functional-safety standard for electrical and electronic systems in series-production road vehicles, covering management, concept, system, hardware, software, production, operation, supporting processes, and safety analyses.
 - [ISO 26262-2 — Management of Functional Safety](https://www.iso.org/standard/68384.html) — covers management of functional safety throughout the automotive safety lifecycle.
@@ -976,13 +955,13 @@ Covers functional safety, safety of the intended functionality (SOTIF), automoti
 - [ISO/DIS 26262-9](https://www.iso.org/standard/90028.html) — next-generation revision of ISO 26262-9 currently under development.
 - [ISO/DIS 26262-10](https://www.iso.org/standard/90029.html) — next-generation revision of ISO 26262-10 currently under development.
 
-### SOTIF — Safety of the Intended Functionality
+### <img src="https://api.iconify.design/lucide/shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> SOTIF — Safety of the Intended Functionality
 
 - [ISO 21448 — SOTIF](https://www.iso.org/standard/77490.html) — addresses unreasonable risk arising from functional insufficiencies rather than random or systematic faults, particularly for systems relying on complex sensors and algorithms.
 - [ISO 21448 — SOTIF Overview](https://www.iso.org/standard/77490.html) — includes design, verification, validation, and operational activities needed to achieve and maintain SOTIF.
 - [SOTIF and ADAS/AD](https://www.iso.org/standard/77490.html) — particularly relevant to perception-dependent systems such as emergency intervention systems and automated-driving functions.
 
-### Safety Analysis & Engineering
+### <img src="https://api.iconify.design/lucide/shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> Safety Analysis & Engineering
 
 - [Hazard Analysis and Risk Assessment (HARA)](https://www.iso.org/standard/68386.html) — fundamental ISO 26262 activity for identifying hazards and determining Automotive Safety Integrity Levels (ASILs).
 - [ASIL — Automotive Safety Integrity Levels](https://www.iso.org/standard/68383.html) — ISO 26262 classification from QM through ASIL A–D based on safety risk.
@@ -991,9 +970,10 @@ Covers functional safety, safety of the intended functionality (SOTIF), automoti
 - [Dependent Failure Analysis (DFA)](https://www.iso.org/standard/68391.html) — analysis of dependent failures that can violate safety assumptions or safety goals.
 - [Safety Case Engineering](https://www.iso.org/standard/77490.html) — structured safety arguments and evidence supporting the safety of complex automotive functions.
 
-### Automotive Cybersecurity
+### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Cybersecurity
 
 - [ISO/SAE 21434 — Road Vehicles: Cybersecurity Engineering](https://www.iso.org/standard/70918.html) — international framework for cybersecurity risk management across the lifecycle of automotive electrical and electronic systems.
+- [NHTSA — Vehicle Cybersecurity](https://www.nhtsa.gov/research/vehicle-cybersecurity) — U.S. research on vehicle cybersecurity, firmware and OTA update security, intrusion detection, and connected-vehicle risks.
 - [ISO/SAE 21434](https://www.iso.org/standard/70918.html) — covers cybersecurity governance, concept, product development, post-development, incident response, and cybersecurity assurance.
 - [ISO/SAE 21434 Revision](https://www.iso.org/standard/70918.html) — the 2021 edition is currently being revised; use the ISO page to track the latest status.
 - [ISO/SAE TR 8477 — Cybersecurity Verification and Validation](https://www.iso.org/standard/83188.html) — technical report addressing planning and execution of cybersecurity verification and validation in the context of ISO/SAE 21434.
@@ -1003,10 +983,10 @@ Covers functional safety, safety of the intended functionality (SOTIF), automoti
 - [ISO 24089 — Road Vehicles: Software Update Engineering](https://www.iso.org/standard/77796.html) — engineering guidance for vehicle software-update processes and update packages.
 - [ISO 21434 / UNECE R155 Relationship](https://www.iso.org/standard/70918.html) — ISO/SAE 21434 provides the engineering framework while UNECE R155 establishes regulatory requirements for vehicle cybersecurity management.
 
-### Cybersecurity Engineering Topics
+### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> Cybersecurity Engineering Topics
 
 <details>
-<summary><strong>🔐 Cybersecurity Engineering Topics</strong></summary>
+<summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/shield-check.svg" width="16" height="16" alt="" /> Cybersecurity Engineering Topics</strong></summary>
 
 - Threat Analysis and Risk Assessment (TARA)
 - Cybersecurity goals
@@ -1042,7 +1022,7 @@ Covers functional safety, safety of the intended functionality (SOTIF), automoti
 
 </details>
 
-### Functional Safety & Cybersecurity Process Frameworks
+### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> Functional Safety & Cybersecurity Process Frameworks
 
 - [Automotive SPICE (ASPICE)](https://vda-qmc.de/en/automotive-spice/) — process assessment framework widely used to evaluate automotive software and systems-development processes.
 - [VDA QMC](https://vda-qmc.de/) — Quality Management Center of the German Association of the Automotive Industry and home of Automotive SPICE process-assessment resources.
@@ -1051,10 +1031,10 @@ Covers functional safety, safety of the intended functionality (SOTIF), automoti
 - [MISRA C++](https://misra.org.uk/misra-cpp/) — guidelines for developing safer and more reliable C++ software.
 - [AUTOSAR](https://www.autosar.org/) — standardized automotive software architecture supporting safety, security, interoperability, and scalable ECU development.
 
-### Key Safety Standards
+### <img src="https://api.iconify.design/lucide/shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> Key Safety Standards
 
 <details>
-<summary><strong>📋 Key Safety Standards</strong></summary>
+<summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/clipboard-check.svg" width="16" height="16" alt="" /> Key Safety Standards</strong></summary>
 
 - ISO 26262 — Functional Safety
 - ISO 21448 — SOTIF
@@ -1074,11 +1054,11 @@ Covers functional safety, safety of the intended functionality (SOTIF), automoti
 
 </details>
 
-## 🧪 Testing, Simulation & Validation
+## <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%232563eb" width="28" height="28" alt="" /> Testing, Simulation & Validation
 
 Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, model-based development, MIL/SIL/PIL/HIL/VIL testing, real-time simulation, test automation, scenario-based validation, and physical vehicle testing.
 
-### X-in-the-Loop Testing
+### <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> X-in-the-Loop Testing
 
 - [MIL — Model-in-the-Loop](https://www.mathworks.com/help/simulink/mdl-in-the-loop-testing.html) — validates control algorithms and system models before implementation on production hardware.
 - [SIL — Software-in-the-Loop](https://www.mathworks.com/help/sldv/ug/software-in-the-loop-testing.html) — executes generated or production software against simulated plant models.
@@ -1087,18 +1067,18 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 - [VIL — Vehicle-in-the-Loop](https://www.dspace.com/en/inc/home/news/engineers-insights/blog-vehicle-in-the-loop-sim.cfm) — combines physical vehicle hardware with simulated environments for advanced vehicle-function validation.
 - [XiL — X-in-the-Loop](https://www.asam.net/standards/detail/xil/) — standardized approach for connecting different test environments and test automation systems.
 
-### HIL & Real-Time Simulation
+### <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> HIL & Real-Time Simulation
 
 - [dSPACE](https://www.dspace.com/) — automotive development and validation platform covering rapid control prototyping, HIL testing, simulation, ECU testing, and autonomous-driving validation.
 - [Speedgoat](https://www.speedgoat.com/) — real-time simulation and HIL testing platforms integrated with MATLAB and Simulink.
-- [NI Automotive Test](https://www.ni.com/en/solutions/automotive-test.html) — hardware and software platforms for HIL, ECU validation, battery testing, power electronics, and automotive test automation.
+- [NI Automotive Test](https://www.ni.com/en/solutions/transportation.html) — hardware and software platforms for HIL, ECU validation, battery testing, power electronics, and automotive test automation.
 - [Vector](https://www.vector.com/) — automotive development and testing ecosystem covering CAN, LIN, Ethernet, diagnostics, ECU calibration, simulation, and test automation.
 - [ETAS](https://www.etas.com/) — automotive software engineering, testing, measurement, calibration, and cybersecurity solutions.
 - [AVL](https://www.avl.com/) — simulation, testing, powertrain development, vehicle dynamics, ADAS, and electrification engineering solutions.
 - [IPG Automotive](https://ipg-automotive.com/) — virtual vehicle development and real-time simulation platform for ADAS, autonomous driving, powertrain, and vehicle dynamics.
 - [dSPACE HIL for Autonomous Driving](https://www.dspace.com/en/ltd/home/learning-center/recordings/learningconnections/video_lc_hil-sensorsimulation.cfm) — HIL validation using physics-based sensor simulation, vehicle-network simulation, and fault injection.
 
-### CAE, FEA & Structural Simulation
+### <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> CAE, FEA & Structural Simulation
 
 - [Ansys Automotive](https://www.ansys.com/industries/automotive) — simulation tools for structural mechanics, crash, fluids, thermal systems, electromagnetics, batteries, electronics, and vehicle systems.
 - [Ansys](https://www.ansys.com/en-in/products) — broad engineering simulation ecosystem covering structural, thermal, CFD, electromagnetic, battery, electric-motor, and electronics-reliability analysis.
@@ -1108,14 +1088,14 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 - [CalculiX](https://www.calculix.de/) — free and open-source finite-element analysis software for structural and thermal simulation.
 - [OpenFOAM](https://www.openfoam.com/) — open-source computational fluid dynamics platform widely used for aerodynamics, thermal management, and fluid-flow simulation.
 
-### CFD & Aerodynamics
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> CFD & Aerodynamics
 
 - [OpenFOAM](https://www.openfoam.com/) — open-source CFD platform for aerodynamic, thermal, multiphase, and fluid-flow analysis.
 - [NASA Glenn Research Center](https://www.grc.nasa.gov/www/k-12/airplane/) — educational aerodynamics resources covering fundamental aerodynamic principles.
 - [SimScale](https://www.simscale.com/) — cloud-based engineering simulation platform supporting CFD, FEA, and thermal analysis.
 - [Ansys Fluent](https://www.ansys.com/products/fluids/ansys-fluent) — CFD platform for external aerodynamics, thermal management, fluids, and multiphysics applications.
 
-### Vehicle Dynamics & Powertrain Simulation
+### <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Dynamics & Powertrain Simulation
 
 - [CarSim](https://www.carsim.com/) — vehicle-dynamics simulation environment for handling, ride, braking, steering, and ADAS development.
 - [TruckSim](https://www.carsim.com/products/trucksim/) — vehicle-dynamics simulation environment for trucks and commercial vehicles.
@@ -1123,7 +1103,7 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 - [AVL CRUISE M](https://www.avl.com/en-in/simulation-solutions) — vehicle and powertrain simulation environment for conventional, hybrid, and electric vehicles.
 - [Eclipse SUMO](https://eclipse.dev/sumo/) — open-source traffic simulation platform useful for traffic, routing, connected vehicles, and autonomous-driving research.
 
-### Autonomous Driving Simulation & Validation
+### <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Autonomous Driving Simulation & Validation
 
 - [CARLA](https://carla.org/) — open-source autonomous-driving simulator supporting configurable environments, sensors, vehicles, traffic, and weather.
 - [CARLA ScenarioRunner](https://github.com/carla-simulator/scenario_runner) — scenario-based testing framework for evaluating autonomous-driving systems.
@@ -1133,42 +1113,44 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 - [ASAM OpenSCENARIO](https://www.asam.net/standards/detail/openscenario-xml/) — standardized representation of dynamic driving scenarios for ADAS and autonomous-driving validation.
 - [ASAM OpenLABEL](https://www.asam.net/standards/detail/openlabel/) — standardized format for representing labels and annotations used in automotive perception datasets.
 
-### Automotive Test Standards & APIs
+### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Test Standards & APIs
 
 - [ASAM](https://www.asam.net/) — international standards organization developing open standards for automotive testing, measurement, simulation, data exchange, and tool interoperability.
 - [ASAM XIL](https://www.asam.net/standards/detail/xil/) — standardized API for connecting test automation systems with simulation and test benches.
+- [ASAM ODS](https://www.asam.net/standards/detail/ods/) — open data services standard for storing, retrieving, and analyzing measurement, fleet-test, simulation, and vehicle-test data.
 - [ASAM OTX](https://www.asam.net/standards/) — standardized language for describing diagnostic and test sequences.
 - [ASAM MDF](https://www.asam.net/standards/detail/mdf/) — standardized measurement-data format widely used for automotive test and calibration data.
 - [ASAM ODS](https://www.asam.net/standards/detail/ods/) — standard for storing and managing test and measurement data.
 - [ASAM OpenSCENARIO](https://www.asam.net/standards/detail/openscenario-xml/) — scenario description standard for automated-driving simulation and validation.
 
-### Test Automation & ECU Validation
+### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> Test Automation & ECU Validation
 
 - [Vector CANoe](https://www.vector.com/int/en/products/products-a-z/software/canoe/) — development and test environment for automotive networks, ECUs, diagnostics, simulation, and automated testing.
 - [Vector CANalyzer](https://www.vector.com/int/en/products/products-a-z/software/canalyzer/) — analysis and measurement tool for automotive communication networks.
-- [ETAS INCA](https://www.etas.com/ww/en/products/) — measurement, calibration, diagnostics, and ECU-development environment.
+- [ETAS INCA](https://www.etas.com/en/products-services/) — measurement, calibration, diagnostics, and ECU-development environment.
 - [dSPACE AutomationDesk](https://www.dspace.com/) — test automation environment for HIL and embedded-system testing.
 - [TPT — Piketec](https://www.piketec.com/) — test automation platform supporting model-based testing, ECU testing, HIL, regression testing, and requirements traceability.
 - [Speedgoat HIL](https://www.speedgoat.com/knowledge-center/whitepapers-and-technical-articles/whitepaper-hardware-in-the-loop-with-matlab-simulink) — real-time HIL testing with MATLAB/Simulink and Speedgoat target machines.
 
-### Crash & Safety Testing
+### <img src="https://api.iconify.design/lucide/shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> Crash & Safety Testing
 
-- [Automotive Crash Mechanics — Coursera](https://www.coursera.org/courses?query=automotive%20crash%20mechanics) — course covering crash mechanics, crashworthiness, and automotive crash analysis.
-- [NHTSA Vehicle Safety Research](https://www.nhtsa.gov/research-data) — U.S. vehicle-safety research, testing, crash data, and safety-performance resources.
+- [Automotive Crash Mechanics — Coursera](https://www.coursera.org/search?query=automotive%20crash%20mechanics) — course covering crash mechanics, crashworthiness, and automotive crash analysis.
+- [NHTSA Vehicle Research & Testing](https://www.nhtsa.gov/research-data/vehicle-research-testing) — official research and laboratory testing covering crash avoidance, crashworthiness, biomechanics, defects analysis, and vehicle safety.
+- [NHTSA Vehicle Crash Test Database](https://data.transportation.gov/Automobiles/Vehicle-Crash-Test-Database-Query-by-vehicle-param/fkwe-2c3r) — searchable engineering crash-test data from research, NCAP, and compliance testing.
 - [Euro NCAP](https://www.euroncap.com/) — independent vehicle-safety assessment organization providing crash-test protocols, ratings, and safety research.
 - [IIHS — Insurance Institute for Highway Safety](https://www.iihs.org/) — independent vehicle-safety research and crash-testing organization.
 
-### Model-Based Engineering
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Model-Based Engineering
 
 - [MathWorks Automotive](https://www.mathworks.com/solutions/automotive.html) — MATLAB and Simulink ecosystem for model-based design, simulation, code generation, testing, and automotive controls.
 - [Simulink Test](https://www.mathworks.com/products/simulink-test.html) — test authoring and automated testing for model-based systems.
 - [Simulink Design Verifier](https://www.mathworks.com/products/simulink-design-verifier.html) — formal-methods-based analysis for detecting design errors and proving properties of Simulink models.
 - [Polyspace](https://www.mathworks.com/products/polyspace.html) — static-analysis tools for detecting runtime errors and verifying C/C++ code used in embedded systems.
 
-### Key Topics
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Key Topics
 
 <details>
-<summary><strong>🔍 Key Topics</strong></summary>
+<summary><strong><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/list-checks.svg" width="16" height="16" alt="" /> Key Topics</strong></summary>
 
 - Model-in-the-Loop (MIL)
 - Software-in-the-Loop (SIL)
@@ -1231,11 +1213,15 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 
 </details>
 
-## 🛠️ Tools & Software
+<a id="tools-data"></a>
+
+[⬆️ Back to Top](#awesome-automotive-engineering-resources)
+
+## <img src="https://api.iconify.design/lucide/wrench.svg?color=%232563eb" width="28" height="28" alt="" /> Tools & Software
 
 A collection of engineering, simulation, CAD/CAE, automotive networking, embedded, diagnostics, testing, and data-analysis tools used across vehicle development.
 
-### Model-Based Design & Control
+### <img src="https://api.iconify.design/lucide/wrench.svg?color=%232563eb" width="26" height="26" alt="" /> Model-Based Design & Control
 
 - [MATLAB / Simulink](https://www.mathworks.com/products/simulink.html) — model-based design, multidomain simulation, automatic code generation, and verification for automotive control systems.
 - [Stateflow](https://www.mathworks.com/products/stateflow.html) — state-machine and flow-chart modeling for control logic and embedded software.
@@ -1244,7 +1230,7 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 - [OpenModelica](https://openmodelica.org/) — open-source Modelica-based modeling and simulation environment for multidomain engineering systems.
 - [Modelica](https://modelica.org/) — open, equation-based modeling language for complex physical systems.
 
-### CAD, CAE & Vehicle Engineering
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> CAD, CAE & Vehicle Engineering
 
 - [CATIA](https://www.3ds.com/products/catia) — CAD/CAE platform widely used for automotive product design, engineering, surfacing, assemblies, and manufacturing development.
 - [SOLIDWORKS](https://www.solidworks.com/) — mechanical CAD and product-development platform used for components, assemblies, and engineering design.
@@ -1257,7 +1243,7 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 - [OpenFOAM](https://www.openfoam.com/) — open-source computational fluid dynamics platform widely used for aerodynamics and thermal-fluid simulation.
 - [CalculiX](https://www.calculix.de/) — free and open-source finite-element analysis software for structural and thermal analysis.
 
-### Vehicle Dynamics & Virtual Vehicle Simulation
+### <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Dynamics & Virtual Vehicle Simulation
 
 - [CarSim](https://www.carsim.com/) — vehicle-dynamics simulation environment for handling, ride, braking, steering, and ADAS development.
 - [TruckSim](https://www.carsim.com/products/trucksim/) — vehicle-dynamics simulation environment for commercial vehicles.
@@ -1265,12 +1251,12 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 - [AVL](https://www.avl.com/) — engineering and simulation solutions covering powertrain, electrification, vehicle dynamics, ADAS, testing, and development.
 - [SimScale](https://www.simscale.com/) — cloud-based engineering simulation platform supporting CFD, FEA, and thermal analysis.
 
-### Automotive Networks, Diagnostics & ECU Development
+### <img src="https://api.iconify.design/lucide/battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Networks, Diagnostics & ECU Development
 
 - [Vector CANoe](https://www.vector.com/int/en/products/products-a-z/software/canoe/) — development, simulation, diagnostics, analysis, and automated testing environment for automotive networks and ECUs.
 - [Vector CANalyzer](https://www.vector.com/int/en/products/products-a-z/software/canalyzer/) — analysis and measurement tool for CAN, LIN, FlexRay, Automotive Ethernet, and related vehicle networks.
 - [Vector CANape](https://www.vector.com/int/en/products/products-a-z/software/canape/) — ECU measurement, calibration, diagnostics, and data-analysis environment.
-- [ETAS INCA](https://www.etas.com/ww/en/products/) — ECU measurement, calibration, diagnostics, and development environment.
+- [ETAS INCA](https://www.etas.com/en/products-services/) — ECU measurement, calibration, diagnostics, and development environment.
 - [Kvaser](https://kvaser.com/) — CAN/CAN FD hardware and software ecosystem with tools and educational resources for vehicle-network development.
 - [SocketCAN](https://www.kernel.org/doc/html/latest/networking/can.html) — Linux CAN networking implementation providing native CAN support.
 - [Wireshark](https://www.wireshark.org/) — network protocol analyzer useful for Automotive Ethernet and supported CAN-related workflows.
@@ -1281,7 +1267,7 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 - [DBC Editor](https://www.csselectronics.com/pages/dbc-editor-can-bus-database) — free online DBC editor (incl. J1939, OBD2 and multiplexing) that runs locally in the browser.
 - [J1939 PGN Converter](https://www.csselectronics.com/pages/j1939-pgn-conversion-tool) — free online tool to convert 29-bit CAN IDs to J1939 PGNs and back.
 
-### Robotics & Autonomous Driving
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Robotics & Autonomous Driving
 
 - [ROS 2](https://www.ros.org/) — robotics middleware ecosystem widely used for autonomous vehicles, robotics, sensor integration, simulation, and distributed systems.
 - [Autoware](https://autoware.org/) — open-source autonomous-driving software stack built around ROS 2.
@@ -1291,7 +1277,7 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 - [OpenCV](https://opencv.org/) — computer-vision library widely used for automotive perception and image-processing pipelines.
 - [PCL — Point Cloud Library](https://pointclouds.org/) — open-source library for 3D point-cloud processing and perception.
 
-### Automotive Embedded Software
+### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Embedded Software
 
 - [AUTOSAR](https://www.autosar.org/) — standardized automotive software architecture for ECU development.
 - [Automotive Grade Linux](https://www.automotivelinux.org/) — Linux Foundation project providing an open software platform for automotive applications.
@@ -1300,32 +1286,32 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 - [Eclipse Kuksa](https://eclipse.dev/kuksa/) — open-source ecosystem for vehicle data access and software-defined vehicle applications.
 - [Eclipse Velocitas](https://eclipse.dev/velocitas/) — framework for developing cloud-connected applications for software-defined vehicles.
 
-### Automotive Testing & HIL
+### <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Testing & HIL
 
 - [dSPACE](https://www.dspace.com/) — development and validation platform covering rapid control prototyping, HIL testing, ECU validation, and autonomous-driving simulation.
 - [Speedgoat](https://www.speedgoat.com/) — real-time simulation and HIL platforms integrated with MATLAB and Simulink.
-- [NI Automotive](https://www.ni.com/en/solutions/automotive-test.html) — hardware and software solutions for ECU, HIL, battery, power-electronics, and automotive test systems.
+- [NI Automotive](https://www.ni.com/en/solutions/transportation.html) — hardware and software solutions for ECU, HIL, battery, power-electronics, and automotive test systems.
 - [IPG Automotive](https://ipg-automotive.com/) — virtual vehicle development and real-time simulation tools for automotive testing.
 - [ASAM](https://www.asam.net/) — open automotive standards for testing, simulation, measurement, data exchange, and tool interoperability.
 - [ASAM XIL](https://www.asam.net/standards/detail/xil/) — standardized API for connecting test automation systems with simulation and test benches.
 
-### Automotive Data & Hardware Testing
+### <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Data & Hardware Testing
 
 - [Zelos](https://zeloscloud.io/) — data platform for hardware systems that supports real-time and recorded telemetry, testing, analysis, visualization, and hardware integrations.
 - [Zelos Documentation](https://docs.zeloscloud.io/latest/) — documentation covering the Zelos application, SDK, agent, extensions, notebooks, and hardware-data workflows.
 - [BoltPatternHQ](https://boltpatternhq.com/) — automotive wheel-fitment database and lookup platform covering bolt pattern, PCD, center bore, thread size, offset, and related fitment information.
 - [BoltPatternHQ MCP Server](https://github.com/double2dev/boltpatternhq-mcp) — open-source Model Context Protocol server providing AI assistants with access to BoltPatternHQ wheel-fitment reference data.
-- [ANKUSI Wheel Fitment Dataset](https://github.com/david025445) — open CC BY 4.0 dataset of factory wheel specifications including bolt pattern, center bore, lug count, and OE wheel sizes.
+- [ANKUSI Wheel Fitment Dataset](https://ankusiwheels.com/wheel-fitment-dataset/) — open CC BY 4.0 dataset of factory wheel specifications including bolt pattern, center bore, lug count, and OE wheel sizes.
 - [Dirt Bike Plastics Fitment Dataset](https://github.com/dirt-bike-graphics/dirt-bike-graphics.github.io): Open MIT dataset mapping shared bodywork plastics across 175 model years (76 models, 11 motocross and enduro brands) in JSON, Go, and PHP.
 - [Motorcycle Helmet Shell Styles Catalog](https://github.com/dirt-bike-graphics/custom-motorcycle-helmet): Open MIT reference catalog of 33 motorcycle helmet shell silhouettes, paintable 3D surface zones, and finish specifications in JSON, Go, and PHP.
 
 ---
 
-## 📊 Datasets & Open-Source Projects
+## <img src="https://api.iconify.design/lucide/database.svg?color=%232563eb" width="28" height="28" alt="" /> Datasets & Open-Source Projects
 
 A collection of automotive datasets, benchmarks, open-source vehicle platforms, simulation projects, and reusable research resources.
 
-### Autonomous Driving Datasets
+### <img src="https://api.iconify.design/lucide/database.svg?color=%232563eb" width="26" height="26" alt="" /> Autonomous Driving Datasets
 
 - [nuScenes](https://www.nuscenes.org/) — large-scale multimodal autonomous-driving dataset containing camera, LiDAR, radar, maps, and annotations.
 - [Waymo Open Dataset](https://waymo.com/open/) — large-scale autonomous-driving dataset covering perception, motion, interaction prediction, scenario generation, and related research tasks.
@@ -1336,7 +1322,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - [Mapillary](https://www.mapillary.com/) — crowdsourced street-level imagery platform useful for mapping and computer-vision research.
 - [OpenStreetMap](https://www.openstreetmap.org/) — open geographic database providing road and map data useful for automotive research, navigation, and simulation.
 
-### Automotive Open-Source Platforms
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Open-Source Platforms
 
 - [Apollo](https://github.com/ApolloAuto/apollo) — open autonomous-driving platform covering perception, localization, planning, prediction, control, and vehicle integration.
 - [Autoware](https://github.com/autowarefoundation/autoware) — open-source autonomous-driving stack built around ROS 2.
@@ -1348,7 +1334,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - [Eclipse Velocitas](https://eclipse.dev/velocitas/) — open-source framework for cloud-connected vehicle applications.
 - [COVESA](https://covesa.global/) — open ecosystem for connected-vehicle technologies, vehicle data models, APIs, and software-defined vehicles.
 
-### Perception & Computer Vision Projects
+### <img src="https://api.iconify.design/lucide/lightbulb.svg?color=%232563eb" width="26" height="26" alt="" /> Perception & Computer Vision Projects
 
 - [OpenCV](https://github.com/opencv/opencv) — open-source computer-vision library.
 - [Open3D](https://github.com/isl-org/Open3D) — open-source 3D data-processing library.
@@ -1356,7 +1342,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - [MMDetection3D](https://github.com/open-mmlab/mmdetection3d) — open-source toolbox for 3D object detection and perception research.
 - [OpenMMLab](https://github.com/open-mmlab) — collection of open-source computer-vision and machine-learning projects, including perception tools relevant to autonomous driving.
 
-### Vehicle Simulation & Testing
+### <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Simulation & Testing
 
 - [CARLA](https://github.com/carla-simulator/carla) — open-source simulator for autonomous-driving research.
 - [ScenarioRunner](https://github.com/carla-simulator/scenario_runner) — scenario-based testing framework for CARLA.
@@ -1366,7 +1352,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - [ASAM OpenSCENARIO](https://www.asam.net/standards/detail/openscenario-xml/) — standardized dynamic driving-scenario format.
 - [ASAM OpenLABEL](https://www.asam.net/standards/detail/openlabel/) — standardized format for automotive perception annotations and labels.
 
-### Automotive Networking & Diagnostics
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Networking & Diagnostics
 
 - [SocketCAN](https://www.kernel.org/doc/html/latest/networking/can.html) — Linux implementation of CAN networking.
 - [python-can](https://github.com/hardbyte/python-can) — Python library for CAN-bus communication.
@@ -1377,31 +1363,36 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - [CAN Bus Reverse Engineering Skills](https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills) — open-source Claude Code skills for reverse engineering CAN signals into DBC files with python-can.
 - [Caruspex](https://github.com/SenseiIssei/Caruspex) — open-source (MIT) car diagnostics desktop app in Rust for reading and clearing fault codes and live data from every control unit over OBD-II, UDS and K-Line, with ELM327, J2534, SocketCAN, KKL, BMW ENET and DoIP adapters.
 
-### Wheel & Fitment Data
+### <img src="https://api.iconify.design/lucide/database.svg?color=%232563eb" width="26" height="26" alt="" /> Wheel & Fitment Data
 
-- [ANKUSI Wheel Fitment Dataset](https://github.com/david025445) — open CC BY 4.0 dataset containing factory wheel specifications for thousands of vehicle variants.
+- [ANKUSI Wheel Fitment Dataset](https://ankusiwheels.com/wheel-fitment-dataset/) — open CC BY 4.0 dataset containing factory wheel specifications for thousands of vehicle variants.
 - [BoltPatternHQ](https://boltpatternhq.com/) — searchable automotive wheel-fitment and fastener database.
 - [BoltPatternHQ MCP Server](https://github.com/double2dev/boltpatternhq-mcp) — MCP integration for retrieving BoltPatternHQ automotive fitment data from AI development environments.
 - [OEM Wheel and Tire Specs from Owner's Manuals](https://rimsandtires.net/wheel-specs/dataset/) — open CC BY 4.0 dataset (DOI [10.5281/zenodo.23717588](https://doi.org/10.5281/zenodo.23717588)) of factory tire size, cold tire pressure, wheel size, lug nut torque and TPMS type, each value quoted with its owner's-manual page.
 
-### Vehicle Reliability & Inspection Data
+### <img src="https://api.iconify.design/lucide/database.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Reliability & Inspection Data
 
 - [DVSA Anonymised MOT Tests and Results](https://www.data.gov.uk/dataset/e3939ef8-30c7-4ca8-9c7c-ad9475cc9b2f/anonymised-mot-tests-and-results) — every MOT roadworthiness test in Great Britain since 2005, with make, model, mileage, result and failure items, under the Open Government Licence.
 - [UK MOT Reliability Index](https://getfreecarcheck.co.uk/data) — first-time MOT fail rates for 553 car and van models from 105 million DVSA tests (2022 to 2024), compared with vehicles of the same age and mileage, as CSV under the Open Government Licence.
 - [UK MOT Failures by Car Model](https://getfreecarcheck.co.uk/research/mot-failures-by-model) — the component areas (brakes, suspension, lights, tyres and more) and top fail reasons for each model against the national rate, as CSV with a Zenodo DOI.
 - [UK First MOT Fail Rates by Car Model](https://getfreecarcheck.co.uk/research/first-mot-fail-rates) — how often each model fails its first MOT at three years old, from 7.4 million tests, with the full CSV and a Zenodo DOI.
 
-### Other Useful Open Automotive Resources
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Other Useful Open Automotive Resources
 
 - [Awesome Automotive](https://github.com/ajay-bhojani/Awesome-Automotive) — this repository: a curated collection of automotive engineering resources, tools, datasets, standards, courses, books, and open-source projects.
 - [Awesome ROS](https://github.com/ahundt/awesome-robotics) — curated robotics resources relevant to ROS and autonomous-system development.
 - [Awesome Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision) — curated computer-vision resources useful for automotive perception research.
 
-## 🚧 Practical Project Ideas
+<a id="projects"></a>
+
+## <img src="https://api.iconify.design/lucide/lightbulb.svg?color=%232563eb" width="28" height="28" alt="" /> Practical Project Ideas
 
 > These are **suggested project ideas**, not existing repository projects — a good way to apply the resources above hands-on. Start with bench setups, simulators, development boards, or legally authorized vehicles before interacting with production vehicle networks.
 
-### 🔌 Diagnostics, CAN & Automotive Networks
+<details>
+<summary><strong>Diagnostics, CAN & Automotive Networks</strong></summary>
+
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Diagnostics, CAN & Automotive Networks
 
 - **OBD-II Reader** — build a basic scan tool using an OBD-II interface to read supported live parameters, diagnostic information, vehicle identification data, and emissions-related data. See [SAE J1979](https://saemobilus.sae.org/standards/j1979_202505-e-e-diagnostic-test-modes) and [SAE OBD Resources](https://saemobilus.sae.org/topics/electrical-electronics-and-avionics/on-board-diagnostics-obd).
 - **OBD-II Data Logger** — continuously record supported OBD-II parameters such as vehicle speed, engine speed, coolant temperature, load, and fuel-related measurements and visualize them over time.
@@ -1414,7 +1405,13 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - **Automotive Ethernet Monitor** — capture and analyze automotive Ethernet traffic and investigate SOME/IP or other automotive communication protocols.
 - **LIN Network Monitor** — build a simple LIN master/slave test setup and monitor frames, schedules, and diagnostic communication.
 
-### 🧰 ECU Diagnostics & UDS
+
+</details>
+
+<details>
+<summary><strong>ECU Diagnostics & UDS</strong></summary>
+
+### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> ECU Diagnostics & UDS
 
 - **ECU Diagnostic Simulator** — implement a basic UDS client/server pair supporting services such as Diagnostic Session Control, Read Data By Identifier, and Read/Reset Diagnostic Information.
 - **UDS Client** — build a Python-based diagnostic client capable of communicating with a simulated ECU over CAN.
@@ -1427,7 +1424,13 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 
 > **Reference:** [ISO 14229-1:2026 — Unified Diagnostic Services](https://www.iso.org/standard/87962.html) is the current published Part 1 standard. It covers diagnostic services including reading vehicle information, sensor data, diagnostic information, actuator control, and routines. [UDSonCAN — ISO 14229-3](https://www.iso.org/standard/77323.html) defines the CAN implementation profile.
 
-### 📡 Vehicle Telemetry & Data
+
+</details>
+
+<details>
+<summary><strong>Vehicle Telemetry & Data</strong></summary>
+
+### <img src="https://api.iconify.design/lucide/database.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Telemetry & Data
 
 - **Vehicle Telemetry Logger** — combine GPS, IMU, and CAN data into a synchronized driving-data logger.
 - **Driving Behavior Analyzer** — analyze acceleration, braking, cornering, speed, and other signals to identify driving patterns.
@@ -1438,7 +1441,13 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - **Vehicle Digital Twin** — create a software representation of a vehicle whose state is continuously updated from simulated or recorded telemetry.
 - **Predictive Maintenance Dashboard** — use vehicle telemetry to detect abnormal operating patterns and generate maintenance indicators.
 
-### 🔋 EV & Battery Projects
+
+</details>
+
+<details>
+<summary><strong>EV & Battery Projects</strong></summary>
+
+### <img src="https://api.iconify.design/lucide/battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> EV & Battery Projects
 
 - **EV Battery Monitor** — prototype a battery-monitoring system that tracks cell voltage, temperature, pack voltage, current, and estimated state of charge.
 - **Mini BMS Prototype** — build a low-voltage battery-management prototype using safe laboratory cells and monitor individual cell measurements.
@@ -1453,7 +1462,13 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - **EV Charging Monitor** — build a dashboard that records charging sessions, energy delivered, charging time, and estimated cost.
 - **V2G/V2H Energy Scheduler** — simulate vehicle-to-grid or vehicle-to-home charging/discharging strategies.
 
-### ⚙️ Vehicle Dynamics & Controls
+
+</details>
+
+<details>
+<summary><strong>Vehicle Dynamics & Controls</strong></summary>
+
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Vehicle Dynamics & Controls
 
 - **Bicycle Model Simulator** — implement a linear bicycle model and simulate lateral vehicle behavior during steering maneuvers.
 - **Nonlinear Vehicle Dynamics Model** — extend the bicycle model with nonlinear tire behavior and vehicle-load effects.
@@ -1468,7 +1483,13 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - **Suspension Model** — implement a quarter-car suspension model and study ride response to different road inputs.
 - **Vehicle Parameter Estimator** — estimate vehicle mass, drag coefficient, or rolling resistance from measured/simulated driving data.
 
-### 👁️ ADAS & Computer Vision
+
+</details>
+
+<details>
+<summary><strong>ADAS & Computer Vision</strong></summary>
+
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> ADAS & Computer Vision
 
 - **Lane Detection Prototype** — implement classical lane detection using OpenCV.
 - **Lane Departure Warning** — detect lane boundaries and generate warnings when the vehicle approaches a lane boundary.
@@ -1484,7 +1505,13 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - **Occupancy Grid Mapping** — generate a 2D occupancy map from simulated LiDAR or radar measurements.
 - **ADAS Sensor Dashboard** — visualize camera detections, radar targets, LiDAR objects, lanes, and vehicle state in real time.
 
-### 🤖 Autonomous Driving
+
+</details>
+
+<details>
+<summary><strong>Autonomous Driving</strong></summary>
+
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Autonomous Driving
 
 - **Autonomous Parking Simulator** — implement parking-space detection, path planning, and low-speed vehicle control in simulation.
 - **Path Planning Algorithm** — implement A*, RRT, RRT*, or another planning algorithm for a simulated vehicle.
@@ -1498,7 +1525,13 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - **CARLA ADAS Project** — connect an ADAS algorithm to CARLA and evaluate it across repeatable scenarios.
 - **Autoware Simulation Project** — run a small autonomous-driving workflow in simulation and investigate perception, localization, planning, and control modules.
 
-### 🧪 HIL, SIL & Simulation
+
+</details>
+
+<details>
+<summary><strong>HIL, SIL & Simulation</strong></summary>
+
+### <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%232563eb" width="26" height="26" alt="" /> HIL, SIL & Simulation
 
 - **MIL Vehicle Controller** — test a control algorithm entirely within a vehicle model before generating embedded code.
 - **SIL ECU Test Bench** — execute production-like control software against a simulated vehicle plant.
@@ -1511,7 +1544,13 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - **Sensor Simulation Pipeline** — generate synthetic camera, LiDAR, radar, and IMU data for perception testing.
 - **Digital-Twin Test Environment** — connect a simulated vehicle model to a telemetry dashboard and test control algorithms against the digital representation.
 
-### 🔐 Automotive Cybersecurity
+
+</details>
+
+<details>
+<summary><strong>Automotive Cybersecurity</strong></summary>
+
+### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Cybersecurity
 
 > Perform cybersecurity experiments only on systems you own or are explicitly authorized to test.
 
@@ -1524,7 +1563,13 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - **Automotive PKI Prototype** — simulate vehicle identities, certificates, authentication, and certificate rotation.
 - **Vehicle Network IDS Dashboard** — visualize security events and classify suspicious network activity.
 
-### 🌐 Connected Vehicles & SDV
+
+</details>
+
+<details>
+<summary><strong>Connected Vehicles & SDV</strong></summary>
+
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Connected Vehicles & SDV
 
 - **CAN-to-Cloud Gateway** — collect simulated CAN signals and expose them through a cloud API.
 - **Vehicle Signal API** — model vehicle signals using COVESA VSS and expose them through a simple API.
@@ -1536,7 +1581,13 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - **Vehicle-to-Cloud Event Pipeline** — stream vehicle events into a message broker, processing service, database, and dashboard.
 - **Connected-Car Digital Twin** — combine VSS-style vehicle data, cloud connectivity, telemetry, and a virtual vehicle model.
 
-### 📊 Data Science & Machine Learning
+
+</details>
+
+<details>
+<summary><strong>Data Science & Machine Learning</strong></summary>
+
+### <img src="https://api.iconify.design/lucide/book-open.svg?color=%232563eb" width="26" height="26" alt="" /> Data Science & Machine Learning
 
 - **Predictive Maintenance Model** — train a model to identify abnormal vehicle or component behavior from historical telemetry.
 - **Battery Remaining Useful Life Prediction** — estimate battery degradation or remaining useful life from cycle and temperature data.
@@ -1547,7 +1598,13 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - **Traffic Prediction Model** — use historical traffic data to predict congestion and travel times.
 - **Sensor-Fusion ML Model** — combine multiple simulated sensor inputs into a learned object-detection or tracking system.
 
-### 🛠️ Manufacturing & Engineering
+
+</details>
+
+<details>
+<summary><strong>Manufacturing & Engineering</strong></summary>
+
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Manufacturing & Engineering
 
 - **Digital Workstation Dashboard** — create a production dashboard showing assembly-line status, cycle time, defects, and machine data.
 - **Predictive Maintenance for Manufacturing Equipment** — analyze vibration, temperature, current, or cycle data to predict equipment failures.
@@ -1556,7 +1613,13 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - **Automotive Inventory Optimizer** — simulate demand, inventory levels, lead times, and safety-stock requirements.
 - **Supplier Quality Analytics** — build a dashboard comparing supplier defect rates, delivery performance, and corrective actions.
 
-### 🎓 Capstone-Level Projects
+
+</details>
+
+<details>
+<summary><strong>Capstone-Level Projects</strong></summary>
+
+### <img src="https://api.iconify.design/lucide/battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> Capstone-Level Projects
 
 - **Mini Autonomous Vehicle** — combine perception, localization, planning, control, and telemetry into a small autonomous platform.
 - **Open-Source ADAS Stack** — build an end-to-end simulated ADAS pipeline from sensor input to vehicle control.
@@ -1568,70 +1631,81 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - **ADAS Validation Platform** — combine CARLA, scenario generation, automated test execution, perception metrics, and regression reporting.
 - **Vehicle Cybersecurity Test Lab** — create an isolated automotive network containing simulated ECUs, diagnostics, CAN traffic, intrusion detection, and security monitoring.
 
-## 📚 Books
+<a id="learning"></a>
 
-> 30 books on automotive engineering that you may find helpful:
 
-01. Automotive Engineering Fundamentals by Richard Stone — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Engineering-Fundamentals-Richard-Stone/dp/0768009875)
-02. Vehicle Dynamics: Theory and Application by Reza N. Jazar — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Vehicle-Dynamics-Theory-Reza-Jazar/dp/1441911298)
-03. Automotive Electrical and Engine Performance by James D. Halderman — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Electrical-Engine-Performance-6th/dp/0134073641)
-04. Automotive Engineering: Lightweight, Functional, and Novel Materials by Brian Cantor — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Engineering-Lightweight-Functional-Materials/dp/1466587473)
-05. Automotive Suspension and Steering Systems by Don Knowles — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Suspension-Steering-Systems-Don/dp/1428311491)
-06. Modern Engine Tuning by A. Graham Bell — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Modern-Engine-Tuning-A-Graham-Bell/dp/1859606169)
-07. Automotive Air Conditioning and Climate Control Systems by Steven Daly — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Conditioning-Climate-Control-Systems/dp/1859606193)
-08. Automotive Bodywork and Rust Repair by Matt Joseph — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Bodywork-Rust-Repair-Joseph/dp/1932494976)
-09. Automotive Technology: Principles, Diagnosis, and Service by James D. Halderman — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Technology-Principles-Diagnosis-Service/dp/0135224804)
-10. Automotive Mechatronics: Automotive Networking, Driving Stability Systems, Electronics by Konrad Reif — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://link.springer.com/book/10.1007/978-3-658-03975-2)
-11. Advanced Electric Drive Vehicles by Ali Emadi — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Advanced-Electric-Drive-Vehicles-Electrification/dp/1466581459)
-12. Automotive User Interfaces: Creating Interactive Experiences in the Car by Gerrit Meixner — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-User-Interfaces-Interactive-Experiences/dp/1118976377)
-13. Automotive NVH Technology by Gang Sheng — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Technology-Mechanical-Engineering-English/dp/9811028915)
-14. Automotive Systems Engineering by Mohammad Elahinia — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Systems-Engineering-Mohammad-Elahinia/dp/0128094754)
-15. Automotive Electronics Design Fundamentals by Najamuz Zaman — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Electronics-Design-Fundamentals-Zaman/dp/1119977193)
-16. Fundamentals of Vehicle Dynamics by Thomas D. Gillespie — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Fundamentals-Vehicle-Dynamics-Thomas-Gillespie/dp/1560911999)
-17. Vehicle Handling Dynamics: Theory and Application by Masato Abe — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Vehicle-Handling-Dynamics-Application-Masato/dp/0081003909)
-18. Automotive Computer Controlled Systems by Allan Bonnick — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://shop.elsevier.com/books/automotive-computer-controlled-systems/bonnick/978-0-7506-5089-2)
-19. Automotive Engineering: Powertrain, Chassis System and Vehicle Body by David Crolla — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Engineering-Powertrain-Chassis-Vehicle/dp/1466596744)
-20. Automotive Software Engineering: Principles, Processes, Methods, and Tools by Jörg Schäuffele — [![Amazon](https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Software-Engineering-Principles-Processes/dp/0768078641)
+</details>
 
-21. Electric Vehicle Technology Explained by James Larminie & John Lowry — [![Wiley](https://img.shields.io/badge/Wiley-Book-800000?logo=bookstack&logoColor=white)](https://onlinelibrary.wiley.com/doi/book/10.1002/9781118361146)
+[⬆️ Back to Top](#awesome-automotive-engineering-resources)
 
-22. Battery Management Systems, Volume 1: Battery Modeling by Gregory L. Plett — [![Artech House](https://img.shields.io/badge/Artech_House-Book-333333?logo=bookstack&logoColor=white)](https://us.artechhouse.com/Battery-Management-Systems-Volume-1-P1629.aspx)
+## <img src="https://api.iconify.design/lucide/book-open.svg?color=%232563eb" width="28" height="28" alt="" /> Books
 
-23. Battery Management Systems, Volume 2: Equivalent-Circuit Methods by Gregory L. Plett — [![Artech House](https://img.shields.io/badge/Artech_House-Book-333333?logo=bookstack&logoColor=white)](https://us.artechhouse.com/Battery-Management-Systems-Volume-II-Equivalent-Circuit-Methods-P1775.aspx)
+> A curated reading list spanning vehicle fundamentals, dynamics, powertrain, electrification, electronics, software, and intelligent mobility. Publisher pages are preferred; discovery links are used where a stable publisher listing is unavailable.
 
-24. Vehicle Dynamics and Control by Rajesh Rajamani — [![Springer](https://img.shields.io/badge/Springer-Book-0071A1?logo=springer&logoColor=white)](https://link.springer.com/book/10.1007/978-1-4614-1433-9)
+01. Automotive Engineering Fundamentals by Richard Stone — [![SAE](https://img.shields.io/badge/SAE-Book-00529B?style=flat-square&logo=book-open&logoColor=white)](https://saemobilus.sae.org/books/automotive-engineering-fundamentals-r-199)
+02. Vehicle Dynamics: Theory and Application by Reza N. Jazar — [![Springer](https://img.shields.io/badge/Springer-Book-0071A1?style=flat-square&logo=bookstack&logoColor=white)](https://link.springer.com/book/10.1007/978-3-031-74458-7)
+03. Automotive Electrical and Engine Performance by James D. Halderman — [![Pearson](https://img.shields.io/badge/Pearson-Book-005A9C?style=flat-square&logo=book-open&logoColor=white)](https://www.pearson.com/en-us/subject-catalog/p/Halderman-Automotive-Electrical-and-Engine-Performance-8th-Edition/P200000001168)
+04. Automotive Engineering: Lightweight, Functional, and Novel Materials by Brian Cantor — [![Google Books](https://img.shields.io/badge/Google_Books-Book-4285F4?style=flat-square&logo=google&logoColor=white)](https://books.google.com/books?q=Automotive+Engineering+Lightweight+Functional+Novel+Materials+Brian+Cantor)
+05. Automotive Suspension and Steering Systems by Don Knowles — [![Amazon](https://img.shields.io/badge/Amazon-Book-FF9900?style=flat-square&logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Suspension-Steering-Systems-Don/dp/1428311491)
+06. Modern Engine Tuning by A. Graham Bell — [![Google Books](https://img.shields.io/badge/Google_Books-Book-4285F4?style=flat-square&logo=google&logoColor=white)](https://books.google.com/books?q=Modern+Engine+Tuning+A+Graham+Bell)
+07. Automotive Air Conditioning and Climate Control Systems by Steven Daly — [![Elsevier](https://img.shields.io/badge/Elsevier-Book-FF6C00?style=flat-square&logo=book-open&logoColor=white)](https://www.sciencedirect.com/book/9780750669559/automotive-air-conditioning-and-climate-control-systems)
+08. Automotive Bodywork and Rust Repair by Matt Joseph — [![CarTech](https://img.shields.io/badge/CarTech-Book-333333?style=flat-square&logo=book-open&logoColor=white)](https://www.cartechbooks.com/products/automotive-bodywork-rust-repair)
+09. Automotive Technology: Principles, Diagnosis, and Service by James D. Halderman — [![Pearson](https://img.shields.io/badge/Pearson-Book-005A9C?style=flat-square&logo=book-open&logoColor=white)](https://www.pearson.com/en-us/subject-catalog/p/automotive-technology-principles-diagnosis-and-service/P200000009691)
+10. Automotive Mechatronics: Automotive Networking, Driving Stability Systems, Electronics by Konrad Reif — [![Springer](https://img.shields.io/badge/Springer-Book-0071A1?style=flat-square&logo=bookstack&logoColor=white)](https://link.springer.com/book/10.1007/978-3-658-03975-2)
+11. Advanced Electric Drive Vehicles by Ali Emadi — [![Publisher](https://img.shields.io/badge/Publisher-Book-444444?style=flat-square&logo=book-open&logoColor=white)](https://electrification.mcmaster.ca/publications/)
+12. Automotive User Interfaces: Creating Interactive Experiences in the Car by Gerrit Meixner — [![Google Books](https://img.shields.io/badge/Google_Books-Book-4285F4?style=flat-square&logo=google&logoColor=white)](https://books.google.com/books?q=Automotive+User+Interfaces+Creating+Interactive+Experiences+in+the+Car)
+13. Automotive NVH Technology by Gang Sheng — [![Amazon](https://img.shields.io/badge/Amazon-Book-FF9900?style=flat-square&logo=amazon&logoColor=white)](https://www.amazon.com/Automotive-Technology-Mechanical-Engineering-English/dp/9811028915)
+14. Automotive Systems Engineering by Mohammad Elahinia — [![Google Books](https://img.shields.io/badge/Google_Books-Book-4285F4?style=flat-square&logo=google&logoColor=white)](https://books.google.com/books?q=Automotive+Systems+Engineering+Mohammad+Elahinia)
+15. Automotive Electronics Design Fundamentals by Najamuz Zaman — [![Springer](https://img.shields.io/badge/Springer-Book-0071A1?style=flat-square&logo=bookstack&logoColor=white)](https://link.springer.com/book/10.1007/978-3-319-17584-3)
+16. Fundamentals of Vehicle Dynamics by Thomas D. Gillespie — [![Amazon](https://img.shields.io/badge/Amazon-Book-FF9900?style=flat-square&logo=amazon&logoColor=white)](https://www.amazon.com/Fundamentals-Vehicle-Dynamics-Thomas-Gillespie/dp/1560911999)
+17. Vehicle Handling Dynamics: Theory and Application by Masato Abe — [![Publisher](https://img.shields.io/badge/Publisher-Book-444444?style=flat-square&logo=book-open&logoColor=white)](https://shop.elsevier.com/books/vehicle-handling-dynamics/abe/978-0-08-100390-9)
+18. Automotive Computer Controlled Systems by Allan Bonnick — [![Publisher](https://img.shields.io/badge/Publisher-Book-444444?style=flat-square&logo=book-open&logoColor=white)](https://shop.elsevier.com/books/automotive-computer-controlled-systems/bonnick/978-0-7506-5089-2)
+19. Automotive Engineering: Powertrain, Chassis System and Vehicle Body by David Crolla — [![Google Books](https://img.shields.io/badge/Google_Books-Book-4285F4?style=flat-square&logo=google&logoColor=white)](https://books.google.com/books?q=Automotive+Engineering+Powertrain+Chassis+System+Vehicle+Body+David+Crolla)
+20. Automotive Software Engineering: Principles, Processes, Methods, and Tools by Jörg Schäuffele — [![Google Books](https://img.shields.io/badge/Google_Books-Book-4285F4?style=flat-square&logo=google&logoColor=white)](https://books.google.com/books?q=Automotive+Software+Engineering+Principles+Processes+Methods+Tools+Schauffele)
 
-25. Automotive Control Systems: For Engine, Driveline, and Vehicle by Uwe Kiencke & Lars Nielsen — [![Springer](https://img.shields.io/badge/Springer-Book-0071A1?logo=springer&logoColor=white)](https://books.google.com/books?q=Automotive+Control+Systems+Kiencke+Nielsen)
+21. Electric Vehicle Technology Explained by James Larminie & John Lowry — [![Wiley](https://img.shields.io/badge/Wiley-Book-800000?style=flat-square&logo=bookstack&logoColor=white)](https://onlinelibrary.wiley.com/doi/book/10.1002/9781118361146)
 
-26. Autonomous Driving: Technical, Legal and Social Aspects by Markus Maurer, J. Christian Gerdes, Barbara Lenz & Hermann Winner — [![Springer](https://img.shields.io/badge/Springer-Book-0071A1?logo=springer&logoColor=white)](https://link.springer.com/book/10.1007/978-3-662-48847-8)
+22. Battery Management Systems, Volume 1: Battery Modeling by Gregory L. Plett — [![Artech House](https://img.shields.io/badge/Artech_House-Book-333333?style=flat-square&logo=book-open&logoColor=white)](https://us.artechhouse.com/Battery-Management-Systems-Volume-1-P1629.aspx)
 
-27. Handbook of Driver Assistance Systems by Hermann Winner, Stephan Hakuli, Felix Lotz & Christoph Singer — [![Springer](https://img.shields.io/badge/Springer-Book-0071A1?logo=springer&logoColor=white)](https://books.google.com/books?q=Handbook+of+Driver+Assistance+Systems)
+23. Battery Management Systems, Volume 2: Equivalent-Circuit Methods by Gregory L. Plett — [![Artech House](https://img.shields.io/badge/Artech_House-Book-333333?style=flat-square&logo=book-open&logoColor=white)](https://us.artechhouse.com/Battery-Management-Systems-Volume-II-Equivalent-Circuit-Methods-P1775.aspx)
 
-28. Automotive Cyber Security: Engineering Principles and Practices by David Ward & Paul Stoker — [![CRC Press](https://img.shields.io/badge/CRC_Press-Book-005A9C?logo=bookstack&logoColor=white)](https://www.routledge.com/)
+24. Vehicle Dynamics and Control by Rajesh Rajamani — [![Springer](https://img.shields.io/badge/Springer-Book-0071A1?style=flat-square&logo=bookstack&logoColor=white)](https://link.springer.com/book/10.1007/978-1-4614-1433-9)
 
-29. Automotive Ethernet: The Definitive Guide by Daniel J. Durand, Robert Bosch, and related contributors — [![Springer](https://img.shields.io/badge/Springer-Book-0071A1?logo=springer&logoColor=white)](https://link.springer.com/search?query=Automotive+Ethernet)
+25. Automotive Control Systems: For Engine, Driveline, and Vehicle by Uwe Kiencke & Lars Nielsen — [![Google Books](https://img.shields.io/badge/Google_Books-Book-4285F4?style=flat-square&logo=google&logoColor=white)](https://books.google.com/books?q=Automotive+Control+Systems+Kiencke+Nielsen)
 
-30. Automotive Embedded Systems Handbook by Nicolas Navet & Françoise Simonot-Lion — [![CRC Press](https://img.shields.io/badge/CRC_Press-Book-005A9C?logo=bookstack&logoColor=white)](https://www.routledge.com/)
+26. Autonomous Driving: Technical, Legal and Social Aspects by Markus Maurer, J. Christian Gerdes, Barbara Lenz & Hermann Winner — [![Springer](https://img.shields.io/badge/Springer-Book-0071A1?style=flat-square&logo=bookstack&logoColor=white)](https://link.springer.com/book/10.1007/978-3-662-48847-8)
 
-## 🎒 Online Courses
+27. Handbook of Driver Assistance Systems by Hermann Winner, Stephan Hakuli, Felix Lotz & Christoph Singer — [![Google Books](https://img.shields.io/badge/Google_Books-Book-4285F4?style=flat-square&logo=google&logoColor=white)](https://books.google.com/books?q=Handbook+of+Driver+Assistance+Systems)
+
+28. Automotive Cyber Security: Engineering Principles and Practices by David Ward & Paul Stoker — [![Google Books](https://img.shields.io/badge/Google_Books-Book-4285F4?style=flat-square&logo=google&logoColor=white)](https://books.google.com/books?q=automotive+engineering+books+publisher+catalog)
+
+29. Automotive Ethernet: The Definitive Guide by Daniel J. Durand, Robert Bosch, and related contributors — [![Springer](https://img.shields.io/badge/Springer-Book-0071A1?style=flat-square&logo=bookstack&logoColor=white)](https://link.springer.com/search?query=Automotive+Ethernet)
+
+30. Automotive Embedded Systems Handbook by Nicolas Navet & Françoise Simonot-Lion — [![Google Books](https://img.shields.io/badge/Google_Books-Book-4285F4?style=flat-square&logo=google&logoColor=white)](https://books.google.com/books?q=automotive+engineering+books+publisher+catalog)
+
+31. **Automotive Handbook, 11th Edition** by Robert Bosch GmbH — [![Wiley](https://img.shields.io/badge/Wiley-Book-800000?style=flat-square&logo=bookstack&logoColor=white)](https://www.wiley.com/en-in/shop/general-introductory-mechanical-engineering/automotive-handbook-11th-edition-p-9781119911906)
+32. **Internal Combustion Engine Fundamentals, 2nd Edition** by John B. Heywood — [![McGraw Hill](https://img.shields.io/badge/McGraw_Hill-Book-D71920?style=flat-square&logo=book-open&logoColor=white)](https://www.mheducation.com/highered/mhp/product/internal-combustion-engine-fundamentals-2e.html?viewOption=student)
+33. **Race Car Vehicle Dynamics** by William F. Milliken & Douglas L. Milliken — [![Milliken Research](https://img.shields.io/badge/Milliken_Research-Book-444444?style=flat-square&logo=book-open&logoColor=white)](https://www.millikenresearch.com/rcvd.html)
+
+## <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%232563eb" width="28" height="28" alt="" /> Online Courses
 
 > Online courses in automobile engineering worth considering:
 
 01. [Automotive Engineering: Powertrain, Chassis System and Vehicle Body](https://www.coursera.org/courses?query=automobile%20engineering) — Coursera
 02. [Introduction to Automotive Engineering](https://www.edx.org/learn/engineering/chalmers-university-of-technology-electric-and-conventional-vehicles) — edX
-03. [Automotive Systems Engineering](https://ocw.mit.edu/courses/2-993j-automotive-systems-engineering-spring-2013/) — MIT OpenCourseWare
+03. [Automotive Systems Engineering](https://ocw.mit.edu/search/?q=automotive%20systems%20engineering) — MIT OpenCourseWare
 04. [Automotive Engineering: High-Performance Cars](https://www.futurelearn.com/courses/automotive-industrial-technology) — FutureLearn
 05. [Vehicle Dynamics](https://www.udacity.com/course/intro-to-self-driving-cars--nd113) — Udacity
 06. [Electric Cars: Business, Engineering, and Policy](https://www.edx.org/certificates/professional-certificate/delftx-electric-cars) — edX
 07. [Electric Vehicle Charging Infrastructure](https://www.coursera.org/learn/plug-into-the-future-ev-charging-essentials) — Coursera
 08. [Introduction to Automotive Engineering and Design](https://www.udemy.com/course/introduction-to-automotive-engineering-and-design/) — Udemy
-09. [Mechanics of Materials I: Fundamentals of Stress & Strain and Axial Loading](https://ocw.mit.edu/courses/3-11-mechanics-of-materials-i-fall-1999/) — MIT OpenCourseWare
-10. [Fundamentals of Combustion](https://ocw.mit.edu/courses/2-51-fundamentals-of-combustion-fall-2010/) — MIT OpenCourseWare
+09. [Mechanics of Materials I: Fundamentals of Stress & Strain and Axial Loading](https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/) — MIT OpenCourseWare
+10. [Fundamentals of Combustion](https://ocw.mit.edu/search/?q=fundamentals%20of%20combustion) — MIT OpenCourseWare
 11. [Vehicle Engineering](https://www.edx.org/school/chalmersx) — University of Liverpool Online
 12. [Introduction to Automotive Embedded Systems](https://www.udemy.com/course/introduction-to-automotive-embedded-systems/) — Udemy
 13. [Automotive Engineering and Design](https://www.edx.org/school/delftx) — edX
 14. [Vehicle Technology: Chassis and Transmission Design](https://www.futurelearn.com/courses/automotive-industrial-technology) — FutureLearn
-15. [Automotive Crash Mechanics](https://www.coursera.org/courses?query=automotive%20crash%20mechanics) — Coursera
+15. [Automotive Crash Mechanics](https://www.coursera.org/search?query=automotive%20crash%20mechanics) — Coursera
 
 16. [Introduction to Automotive Embedded Systems](https://www.coursera.org/learn/introduction-to-automotive-embedded-systems) — Coursera
 17. [Plug Into The Future: EV Charging Essentials](https://www.coursera.org/learn/plug-into-the-future-ev-charging-essentials) — Coursera
@@ -1650,7 +1724,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 30. [Automotive Software Engineering](https://www.coursera.org/search?query=automotive%20software%20engineering) — Coursera
 31. [Autonomous Driving](https://www.coursera.org/search?query=autonomous%20driving) — Coursera
 32. [Electric Vehicle Systems and Technologies](https://www.coursera.org/search?query=electric%20vehicle%20systems%20and%20technologies) — Coursera
-33. [Automotive Engineering Courses](https://www.nptel.ac.in/courses) — NPTEL
+33. [Automotive Engineering Courses](https://nptel.ac.in/courses) — NPTEL
 34. [Automotive Engineering](https://onlinecourses.nptel.ac.in/) — NPTEL / SWAYAM
 35. [Electric Vehicle Technology](https://www.edx.org/school/delftx) — edX
 36. [Autonomous Vehicles](https://www.edx.org/learn/decision-making/chalmers-university-of-technology-decision-making-for-autonomous-systems) — edX
@@ -1661,19 +1735,19 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 
 Sources to find more online courses in automobile engineering:
 
-- [Coursera](https://www.coursera.org/courses?query=automobile+engineering)
-- [edX](https://www.edx.org/school/delftx)
-- [MIT OpenCourseWare](https://ocw.mit.edu/search/?q=automotive)
-- [Udacity](https://www.udacity.com/course-collection/localization-and-control-systems)
-- [Udemy](https://www.udemy.com/topic/automotive-engineering/)
-- [NPTEL](https://nptel.ac.in/courses)
-- [SWAYAM](https://swayam.gov.in/)
-- [FutureLearn](https://www.futurelearn.com/search?q=automotive)
-- [Alison](https://alison.com/tag/automotive-engineering)
-- [Class Central](https://www.classcentral.com/search?q=automotive%20engineering)
-- [OpenLearn](https://www.open.edu/openlearn/)
+- [Coursera](https://www.coursera.org/courses?query=automobile+engineering) — Course catalog or learning platform with engineering and automotive study options.
+- [edX](https://www.edx.org/school/delftx) — Course catalog or learning platform with engineering and automotive study options.
+- [MIT OpenCourseWare](https://ocw.mit.edu/search/?q=automotive) — Course catalog or learning platform with engineering and automotive study options.
+- [Udacity](https://www.udacity.com/course-collection/localization-and-control-systems) — Course catalog or learning platform with engineering and automotive study options.
+- [Udemy](https://www.udemy.com/topic/automotive-engineering/) — Course catalog or learning platform with engineering and automotive study options.
+- [NPTEL](https://nptel.ac.in/courses) — Course catalog or learning platform with engineering and automotive study options.
+- [SWAYAM](https://swayam.gov.in/) — Course catalog or learning platform with engineering and automotive study options.
+- [FutureLearn](https://www.futurelearn.com/search?q=automotive) — Course catalog or learning platform with engineering and automotive study options.
+- [Alison](https://alison.com/tag/automotive-engineering) — Course catalog or learning platform with engineering and automotive study options.
+- [Class Central](https://www.classcentral.com/search?q=automotive%20engineering) — Course catalog or learning platform with engineering and automotive study options.
+- [OpenLearn](https://www.open.edu/openlearn/) — Course catalog or learning platform with engineering and automotive study options.
 
-## 🌐 Websites
+## <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="28" height="28" alt="" /> Websites
 
 01. [SAE International](https://www.sae.org/) — Society of Automotive Engineers and a major source for automotive standards, technical papers, publications, and engineering resources
 02. [Automotive Engineering](https://saemobilus.sae.org/periodicals/automotive-engineering-june-2026-26autp06) — Current SAE International automotive engineering publication
@@ -1718,7 +1792,7 @@ Sources to find more online courses in automobile engineering:
 42. [MIT OpenCourseWare](https://ocw.mit.edu/) — Free university-level engineering course materials, including mechanics, thermodynamics, controls, materials, and transportation topics
 43. [Eclipse SDV](https://sdv.eclipse.org/) — Open-source software-defined vehicle projects and ecosystem
 44. [Eclipse Foundation Automotive & Mobility](https://www.eclipse.org/automotive/) — Open-source automotive software, connected mobility, embedded systems, and SDV projects
-45. [Linux Foundation Automotive](https://www.automotivelinux.org/-grade-linux) — Open-source platform and ecosystem for automotive infotainment, connected vehicles, and software-defined vehicles
+45. [Linux Foundation Automotive](https://www.automotivelinux.org/) — Open-source platform and ecosystem for automotive infotainment, connected vehicles, and software-defined vehicles
 46. [Uptane](https://uptane.github.io/) — Secure software-update framework for connected and automated vehicles
 47. [CARLA](https://carla.org/) — Open-source simulator for autonomous driving research and development
 48. [Autoware Foundation](https://www.autoware.org/) — Open-source autonomous-driving software ecosystem
@@ -1738,25 +1812,25 @@ Sources to find more online courses in automobile engineering:
 62. [EVLease.net](https://evlease.net/) — Electric car lease, UK salary sacrifice and EV loan comparison across 14 countries by effective monthly cost, with each country's EV company-car tax rule and an open CC BY 4.0 dataset
 63. [TireHow](https://www.tirehow.com/) — Free tire-size and wheel-offset calculators for comparing nominal dimensions and estimating wheel-position and backspacing changes.
 
-## 📢 Blogs
+## <img src="https://api.iconify.design/lucide/newspaper.svg?color=%232563eb" width="28" height="28" alt="" /> Blogs
 
 > 25 automotive engineering, technology, industry, and enthusiast blogs worth following:
 
-01. [Car and Driver](https://www.caranddriver.com/)
-02. [Motor Trend](https://www.motortrend.com/)
-03. [Road & Track](https://www.roadandtrack.com/)
-04. [Autoblog](https://www.autoblog.com/)
-05. [Jalopnik](https://jalopnik.com/)
-06. [Top Gear](https://www.topgear.com/)
-07. [Engineering Explained](https://www.engineeringexplained.com/)
-08. [Green Car Reports](https://www.greencarreports.com/)
-09. [The Truth About Cars](https://www.thetruthaboutcars.com/)
-10. [Car Throttle](https://www.carthrottle.com/)
-11. [Hemmings Daily](https://www.hemmings.com/blog/)
-12. [Motor1](https://www.motor1.com/)
-13. [Automotive News](https://www.autonews.com/)
-14. [Auto Express](https://www.autoexpress.co.uk/)
-15. [CarBuzz](https://carbuzz.com/)
+- [Car and Driver](https://www.caranddriver.com/) — Automotive news, reviews, technology coverage, and industry commentary.
+- [Motor Trend](https://www.motortrend.com/) — Automotive news, reviews, technology coverage, and industry commentary.
+- [Road & Track](https://www.roadandtrack.com/) — Automotive news, reviews, technology coverage, and industry commentary.
+- [Autoblog](https://www.autoblog.com/) — Automotive news, reviews, technology coverage, and industry commentary.
+- [Jalopnik](https://jalopnik.com/) — Automotive news, reviews, technology coverage, and industry commentary.
+- [Top Gear](https://www.topgear.com/) — Automotive news, reviews, technology coverage, and industry commentary.
+- [Engineering Explained](https://www.engineeringexplained.com/) — Automotive news, reviews, technology coverage, and industry commentary.
+- [Green Car Reports](https://www.greencarreports.com/) — Automotive news, reviews, technology coverage, and industry commentary.
+- [The Truth About Cars](https://www.thetruthaboutcars.com/) — Automotive news, reviews, technology coverage, and industry commentary.
+- [Car Throttle](https://www.carthrottle.com/) — Automotive news, reviews, technology coverage, and industry commentary.
+- [Hemmings Daily](https://www.hemmings.com/blog/) — Automotive news, reviews, technology coverage, and industry commentary.
+- [Motor1](https://www.motor1.com/) — Automotive news, reviews, technology coverage, and industry commentary.
+- [Automotive News](https://www.autonews.com/) — Automotive news, reviews, technology coverage, and industry commentary.
+- [Auto Express](https://www.autoexpress.co.uk/) — Automotive news, reviews, technology coverage, and industry commentary.
+- [CarBuzz](https://carbuzz.com/) — Automotive news, reviews, technology coverage, and industry commentary.
 16. [Automotive World](https://www.automotiveworld.com/) — Automotive industry analysis, technology, manufacturing, electrification, software-defined vehicles, and mobility
 17. [SAE International](https://www.sae.org/) — Automotive engineering standards, technical research, publications, and industry developments
 18. [SAE Automotive Engineering](https://saemobilus.sae.org/periodicals/automotive-engineering-june-2026-26autp06) — Automotive engineering news and technical features covering ADAS, EVs, software, cybersecurity, powertrains, and vehicle technologies
@@ -1770,194 +1844,215 @@ Sources to find more online courses in automobile engineering:
 
 Sources for more automotive blogs:
 
-- [Feedspot — Automotive Blogs](https://blog.feedspot.com/automotive_blogs/)
-- [Feedspot — Green Car Blogs](https://blog.feedspot.com/green_car_blogs/)
-- [Blogarama — Automobile Engineering Blogs](https://www.blogarama.com/tag/automobile-engineering)
+- [Feedspot — Automotive Blogs](https://blog.feedspot.com/automotive_blogs/) — Automotive news, reviews, technology coverage, and industry commentary.
+- [Feedspot — Green Car Blogs](https://blog.feedspot.com/green_car_blogs/) — Automotive news, reviews, technology coverage, and industry commentary.
+- [Blogarama — Automobile Engineering Blogs](https://www.blogarama.com/tag/automobile-engineering) — Automotive news, reviews, technology coverage, and industry commentary.
+
+<details>
+<summary><strong>Reddit</strong> — open directory</summary>
 
 ## Reddit
 
 > 30 subreddits related to automobile engineering, automotive technology, vehicle development, motorsports, and car engineering:
 
-01. [/r/AskEngineers](https://www.reddit.com/r/AskEngineers/)
-02. [/r/AutoDIY](https://www.reddit.com/r/AutoDIY/)
-03. [/r/AutomotiveEngineering](https://www.reddit.com/r/AutomotiveEngineering/)
-04. [/r/CarModification](https://www.reddit.com/r/CarModification/)
-05. [/r/Cars](https://www.reddit.com/r/Cars/)
-06. [/r/Diesel](https://www.reddit.com/r/Diesel/)
-07. [/r/EngineBuilding](https://www.reddit.com/r/EngineBuilding/)
-08. [/r/Engineers](https://www.reddit.com/r/Engineers/)
-09. [/r/EngineeringStudents](https://www.reddit.com/r/EngineeringStudents/)
-10. [/r/FSAE](https://www.reddit.com/r/FSAE/)
-11. [/r/MechanicalEngineering](https://www.reddit.com/r/MechanicalEngineering/)
-12. [/r/Motorsports](https://www.reddit.com/r/Motorsports/)
-13. [/r/RaceEngineering](https://www.reddit.com/r/RaceEngineering/)
-14. [/r/Formula1Technical](https://www.reddit.com/r/Formula1Technical/)
-15. [/r/SelfDrivingCars](https://www.reddit.com/r/SelfDrivingCars/)
-16. [/r/TeslaMotors](https://www.reddit.com/r/TeslaMotors/)
-17. [/r/Tools](https://www.reddit.com/r/Tools/)
-18. [/r/Trucks](https://www.reddit.com/r/Trucks/)
-19. [/r/ProjectCar](https://www.reddit.com/r/ProjectCar/)
-20. [/r/Welding](https://www.reddit.com/r/Welding/)
-21. [/r/electricvehicles](https://www.reddit.com/r/electricvehicles/)
-22. [/r/EVEngineering](https://www.reddit.com/r/EVEngineering/)
-23. [/r/CarHacking](https://www.reddit.com/r/CarHacking/)
-24. [/r/Embedded](https://www.reddit.com/r/embedded/)
-25. [/r/AskElectronics](https://www.reddit.com/r/AskElectronics/)
-26. [/r/CAD](https://www.reddit.com/r/CAD/)
-27. [/r/3Dprinting](https://www.reddit.com/r/3Dprinting/)
-28. [/r/AutonomousVehicles](https://www.reddit.com/r/AutonomousVehicles/)
-29. [/r/SimRacing](https://www.reddit.com/r/simracing/)
-30. [/r/Formula1](https://www.reddit.com/r/formula1/)
+- [/r/AskEngineers](https://www.reddit.com/r/AskEngineers/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/AutoDIY](https://www.reddit.com/r/AutoDIY/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/AutomotiveEngineering](https://www.reddit.com/r/AutomotiveEngineering/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/CarModification](https://www.reddit.com/r/CarModification/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/Cars](https://www.reddit.com/r/Cars/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/Diesel](https://www.reddit.com/r/Diesel/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/EngineBuilding](https://www.reddit.com/r/EngineBuilding/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/Engineers](https://www.reddit.com/r/Engineers/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/EngineeringStudents](https://www.reddit.com/r/EngineeringStudents/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/FSAE](https://www.reddit.com/r/FSAE/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/MechanicalEngineering](https://www.reddit.com/r/MechanicalEngineering/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/Motorsports](https://www.reddit.com/r/Motorsports/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/RaceEngineering](https://www.reddit.com/r/RaceEngineering/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/Formula1Technical](https://www.reddit.com/r/Formula1Technical/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/SelfDrivingCars](https://www.reddit.com/r/SelfDrivingCars/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/TeslaMotors](https://www.reddit.com/r/TeslaMotors/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/Tools](https://www.reddit.com/r/Tools/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/Trucks](https://www.reddit.com/r/Trucks/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/ProjectCar](https://www.reddit.com/r/ProjectCar/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/Welding](https://www.reddit.com/r/Welding/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/electricvehicles](https://www.reddit.com/r/electricvehicles/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/EVEngineering](https://www.reddit.com/r/EVEngineering/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/CarHacking](https://www.reddit.com/r/CarHacking/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/Embedded](https://www.reddit.com/r/embedded/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/AskElectronics](https://www.reddit.com/r/AskElectronics/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/CAD](https://www.reddit.com/r/CAD/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/3Dprinting](https://www.reddit.com/r/3Dprinting/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/AutonomousVehicles](https://www.reddit.com/r/AutonomousVehicles/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/SimRacing](https://www.reddit.com/r/simracing/) — Community for peer discussion, questions, and shared knowledge.
+- [/r/Formula1](https://www.reddit.com/r/formula1/) — Community for peer discussion, questions, and shared knowledge.
 
 Sources for more automotive and engineering subreddits:
 
-- [Reddit — Automotive Communities](https://www.reddit.com/t/automotive/)
-- [Reddit — Engineering Communities](https://www.reddit.com/t/engineering/)
-- [Reddit — Electric Vehicle Communities](https://www.reddit.com/t/electric_vehicle/)
+- [Reddit — Automotive Communities](https://www.reddit.com/t/automotive/) — Community for peer discussion, questions, and shared knowledge.
+- [Reddit — Engineering Communities](https://www.reddit.com/t/engineering/) — Community for peer discussion, questions, and shared knowledge.
+- [Reddit — Electric Vehicle Communities](https://www.reddit.com/t/electric_vehicle/) — Community for peer discussion, questions, and shared knowledge.
+
+
+</details>
+
+<details>
+<summary><strong>Quora</strong> — open directory</summary>
 
 ## Quora
 
 > 20 Quora topics related to automobile engineering:
 
-01. [Automotive Engineering](https://www.quora.com/topic/Automotive-Engineering)
-02. [Mechanical Engineering](https://www.quora.com/topic/Mechanical-Engineering)
-03. [Automobiles](https://www.quora.com/topic/Automobiles)
-04. [Cars and Automobiles](https://www.quora.com/topic/Cars-and-Automobiles)
-05. [Vehicle Engineering](https://www.quora.com/topic/Vehicle-Engineering)
-06. [Engineers and Engineering](https://www.quora.com/topic/Engineers-and-Engineering)
-07. [Motor Vehicles](https://www.quora.com/topic/Motor-Vehicles)
-08. [Auto Industry](https://www.quora.com/topic/Auto-Industry)
-09. [Electric Vehicles](https://www.quora.com/topic/Electric-Vehicles)
-10. [Mechanical Design](https://www.quora.com/topic/Mechanical-Design)
-11. [Transportation Engineering](https://www.quora.com/topic/Transportation-Engineering)
-12. [Automotive Design](https://www.quora.com/topic/Automotive-Design)
-13. [Hybrid Vehicles](https://www.quora.com/topic/Hybrid-Vehicles)
-14. [Automotive Industry](https://www.quora.com/topic/Automotive-Industry)
-15. [Mechanical Engineering Design](https://www.quora.com/topic/Mechanical-Engineering-Design)
-16. [Vehicle Design](https://www.quora.com/topic/Vehicle-Design)
-17. [Autonomous Vehicles](https://www.quora.com/topic/Autonomous-Vehicles)
-18. [Race Engineering](https://www.quora.com/topic/Race-Engineering)
-19. [Engine Design](https://www.quora.com/topic/Engine-Design)
-20. [Vehicle Safety](https://www.quora.com/topic/Vehicle-Safety)
+- [Automotive Engineering](https://www.quora.com/topic/Automotive-Engineering) — Topic hub for questions, answers, and knowledge sharing.
+- [Mechanical Engineering](https://www.quora.com/topic/Mechanical-Engineering) — Topic hub for questions, answers, and knowledge sharing.
+- [Automobiles](https://www.quora.com/topic/Automobiles) — Topic hub for questions, answers, and knowledge sharing.
+- [Cars and Automobiles](https://www.quora.com/topic/Cars-and-Automobiles) — Topic hub for questions, answers, and knowledge sharing.
+- [Vehicle Engineering](https://www.quora.com/topic/Vehicle-Engineering) — Topic hub for questions, answers, and knowledge sharing.
+- [Engineers and Engineering](https://www.quora.com/topic/Engineers-and-Engineering) — Topic hub for questions, answers, and knowledge sharing.
+- [Motor Vehicles](https://www.quora.com/topic/Motor-Vehicles) — Topic hub for questions, answers, and knowledge sharing.
+- [Auto Industry](https://www.quora.com/topic/Auto-Industry) — Topic hub for questions, answers, and knowledge sharing.
+- [Electric Vehicles](https://www.quora.com/topic/Electric-Vehicles) — Topic hub for questions, answers, and knowledge sharing.
+- [Mechanical Design](https://www.quora.com/topic/Mechanical-Design) — Topic hub for questions, answers, and knowledge sharing.
+- [Transportation Engineering](https://www.quora.com/topic/Transportation-Engineering) — Topic hub for questions, answers, and knowledge sharing.
+- [Automotive Design](https://www.quora.com/topic/Automotive-Design) — Topic hub for questions, answers, and knowledge sharing.
+- [Hybrid Vehicles](https://www.quora.com/topic/Hybrid-Vehicles) — Topic hub for questions, answers, and knowledge sharing.
+- [Automotive Industry](https://www.quora.com/topic/Automotive-Industry) — Topic hub for questions, answers, and knowledge sharing.
+- [Mechanical Engineering Design](https://www.quora.com/topic/Mechanical-Engineering-Design) — Topic hub for questions, answers, and knowledge sharing.
+- [Vehicle Design](https://www.quora.com/topic/Vehicle-Design) — Topic hub for questions, answers, and knowledge sharing.
+- [Autonomous Vehicles](https://www.quora.com/topic/Autonomous-Vehicles) — Topic hub for questions, answers, and knowledge sharing.
+- [Race Engineering](https://www.quora.com/topic/Race-Engineering) — Topic hub for questions, answers, and knowledge sharing.
+- [Engine Design](https://www.quora.com/topic/Engine-Design) — Topic hub for questions, answers, and knowledge sharing.
+- [Vehicle Safety](https://www.quora.com/topic/Vehicle-Safety) — Topic hub for questions, answers, and knowledge sharing.
 
 Sources for more Quora topics:
 
-- [Quora — Automotive Engineering](https://www.quora.com/topic/Automotive-Engineering)
-- [Quora — Mechanical Engineering](https://www.quora.com/topic/Mechanical-Engineering)
-- [Quora — Electric Vehicles](https://www.quora.com/topic/Electric-Vehicles)
-- [Quora — Autonomous Vehicles](https://www.quora.com/topic/Autonomous-Vehicles)
-- [Quora — Automotive Design](https://www.quora.com/topic/Automotive-Design)
+- [Quora — Automotive Engineering](https://www.quora.com/topic/Automotive-Engineering) — Topic hub for questions, answers, and knowledge sharing.
+- [Quora — Mechanical Engineering](https://www.quora.com/topic/Mechanical-Engineering) — Topic hub for questions, answers, and knowledge sharing.
+- [Quora — Electric Vehicles](https://www.quora.com/topic/Electric-Vehicles) — Topic hub for questions, answers, and knowledge sharing.
+- [Quora — Autonomous Vehicles](https://www.quora.com/topic/Autonomous-Vehicles) — Topic hub for questions, answers, and knowledge sharing.
+- [Quora — Automotive Design](https://www.quora.com/topic/Automotive-Design) — Topic hub for questions, answers, and knowledge sharing.
+
+
+</details>
+
+<details>
+<summary><strong>Facebook</strong> — open directory</summary>
 
 ## Facebook
 
 > 30 Facebook pages and groups related to automobile engineering:
 
-### Pages
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Pages
 
-01. [Automobile Engineering](https://www.facebook.com/Automobile-Engineering-137984357564083/)
-02. [Mechanical Engineering World](https://www.facebook.com/MechanicalEngineeringWorld/)
-03. [Automotive Engineering](https://www.facebook.com/Automotive.Engineering.AE/)
-04. [Automotive Engineering News](https://www.facebook.com/Automotive-Engineering-News-216691742089/)
-05. [Auto Engineering](https://www.facebook.com/autoengineeringblog/)
-06. [Automobile Engineering Updates](https://www.facebook.com/automobileengineeringupdates/)
-07. [EngineLabs](https://www.facebook.com/EngineLabs/)
-08. [Automotive News](https://www.facebook.com/AutomotiveNews/)
-09. [Race Engine Technology](https://www.facebook.com/RaceEngineTechnology/)
-10. [Motorsport Engineering](https://www.facebook.com/MotorsportEngineeringMagazine/)
-11. [Automobile Engineering Videos](https://www.facebook.com/Automobile-Engineering-Videos-151255246542194/)
-12. [Formula SAE](https://www.facebook.com/FormulaSAE/)
-13. [Electric Vehicle Engineering](https://www.facebook.com/ElectricVehicleEngineering/)
-14. [Automotive Engineering Exposition](https://www.facebook.com/Automotive-Engineering-Exposition-280308342164051/)
-15. [Vehicle Dynamics International](https://www.facebook.com/vehicledynamicsinternational/)
+- [Automobile Engineering](https://www.facebook.com/Automobile-Engineering-137984357564083/) — Facebook page sharing automotive, engineering, or mobility updates.
+- [Mechanical Engineering World](https://www.facebook.com/MechanicalEngineeringWorld/) — Facebook page sharing automotive, engineering, or mobility updates.
+- [Automotive Engineering](https://www.facebook.com/Automotive.Engineering.AE/) — Facebook page sharing automotive, engineering, or mobility updates.
+- [Automotive Engineering News](https://www.facebook.com/Automotive-Engineering-News-216691742089/) — Facebook page sharing automotive, engineering, or mobility updates.
+- [Auto Engineering](https://www.facebook.com/autoengineeringblog/) — Facebook page sharing automotive, engineering, or mobility updates.
+- [Automobile Engineering Updates](https://www.facebook.com/automobileengineeringupdates/) — Facebook page sharing automotive, engineering, or mobility updates.
+- [EngineLabs](https://www.facebook.com/EngineLabs/) — Facebook page sharing automotive, engineering, or mobility updates.
+- [Automotive News](https://www.facebook.com/AutomotiveNews/) — Facebook page sharing automotive, engineering, or mobility updates.
+- [Race Engine Technology](https://www.facebook.com/RaceEngineTechnology/) — Facebook page sharing automotive, engineering, or mobility updates.
+- [Motorsport Engineering](https://www.facebook.com/MotorsportEngineeringMagazine/) — Facebook page sharing automotive, engineering, or mobility updates.
+- [Automobile Engineering Videos](https://www.facebook.com/Automobile-Engineering-Videos-151255246542194/) — Facebook page sharing automotive, engineering, or mobility updates.
+- [Formula SAE](https://www.facebook.com/FormulaSAE/) — Facebook page sharing automotive, engineering, or mobility updates.
+- [Electric Vehicle Engineering](https://www.facebook.com/ElectricVehicleEngineering/) — Facebook page sharing automotive, engineering, or mobility updates.
+- [Automotive Engineering Exposition](https://www.facebook.com/Automotive-Engineering-Exposition-280308342164051/) — Facebook page sharing automotive, engineering, or mobility updates.
+- [Vehicle Dynamics International](https://www.facebook.com/vehicledynamicsinternational/) — Facebook page sharing automotive, engineering, or mobility updates.
 
-### Groups
+### <img src="https://api.iconify.design/lucide/users.svg?color=%232563eb" width="26" height="26" alt="" /> Groups
 
-01. [Automobile Engineering Club](https://www.facebook.com/groups/122663761086037/)
-02. [Mechanical Engineering](https://www.facebook.com/groups/118251719513/)
-03. [Automotive Engineering](https://www.facebook.com/groups/AutomotiveEngineering/)
-04. [Automotive Engineers Network](https://www.facebook.com/groups/249670831829841/)
-05. [Race Engine Technology Group](https://www.facebook.com/groups/raceengine/)
-06. [Electric Vehicles and Sustainable Engineering](https://www.facebook.com/groups/37080358051/)
-07. [Automotive Engineering and Design](https://www.facebook.com/groups/automotiveengineeringanddesign/)
-08. [Hybrid & Electric Vehicle Engineering](https://www.facebook.com/groups/HybridElectricVehicleEngineering/)
-09. [Automotive and Mechanical Engineers](https://www.facebook.com/groups/AMEngineers/)
-10. [Engineers' Garage](https://www.facebook.com/groups/199578450791737/)
-11. [Mechanical Engineering Tutorials](https://www.facebook.com/groups/516425345119125/)
-12. [Formula Student / Formula SAE Discussion](https://www.facebook.com/groups/formulastudentdiscussion/)
-13. [Formula SAE / Formula Student](https://www.facebook.com/groups/formulastudentworldwide/)
-14. [Automotive Industry News](https://www.facebook.com/groups/AutomotiveIndustryNews/)
-15. [Automotive and Aerospace Engineering](https://www.facebook.com/groups/automotiveandaerospaceengineering/)
+- [Automobile Engineering Club](https://www.facebook.com/groups/122663761086037/) — Facebook community group for automotive and engineering discussion.
+- [Mechanical Engineering](https://www.facebook.com/groups/118251719513/) — Facebook community group for automotive and engineering discussion.
+- [Automotive Engineering](https://www.facebook.com/groups/AutomotiveEngineering/) — Facebook community group for automotive and engineering discussion.
+- [Automotive Engineers Network](https://www.facebook.com/groups/249670831829841/) — Facebook community group for automotive and engineering discussion.
+- [Race Engine Technology Group](https://www.facebook.com/groups/raceengine/) — Facebook community group for automotive and engineering discussion.
+- [Electric Vehicles and Sustainable Engineering](https://www.facebook.com/groups/37080358051/) — Facebook community group for automotive and engineering discussion.
+- [Automotive Engineering and Design](https://www.facebook.com/groups/automotiveengineeringanddesign/) — Facebook community group for automotive and engineering discussion.
+- [Hybrid & Electric Vehicle Engineering](https://www.facebook.com/groups/HybridElectricVehicleEngineering/) — Facebook community group for automotive and engineering discussion.
+- [Automotive and Mechanical Engineers](https://www.facebook.com/groups/AMEngineers/) — Facebook community group for automotive and engineering discussion.
+- [Engineers' Garage](https://www.facebook.com/groups/199578450791737/) — Facebook community group for automotive and engineering discussion.
+- [Mechanical Engineering Tutorials](https://www.facebook.com/groups/516425345119125/) — Facebook community group for automotive and engineering discussion.
+- [Formula Student / Formula SAE Discussion](https://www.facebook.com/groups/formulastudentdiscussion/) — Facebook community group for automotive and engineering discussion.
+- [Formula SAE / Formula Student](https://www.facebook.com/groups/formulastudentworldwide/) — Facebook community group for automotive and engineering discussion.
+- [Automotive Industry News](https://www.facebook.com/groups/AutomotiveIndustryNews/) — Facebook community group for automotive and engineering discussion.
+- [Automotive and Aerospace Engineering](https://www.facebook.com/groups/automotiveandaerospaceengineering/) — Facebook community group for automotive and engineering discussion.
 
 Sources for more Facebook pages and groups:
 
-- [Facebook — Automotive](https://www.facebook.com/automotive/)
+- [Facebook — Automotive](https://www.facebook.com/automotive/) — Facebook community group for automotive and engineering discussion.
+
+
+</details>
+
+<details>
+<summary><strong>Instagram</strong> — open directory</summary>
 
 ## Instagram
 
 > 85 Instagram accounts related to automobile engineering:
 
-01. [@theautomotivetimes.at](https://www.instagram.com/theautomotivetimes.at/)
-02. [@zed1_automotive_](https://www.instagram.com/zed1_automotive_/)
-03. [@motormind_automotive](https://www.instagram.com/motormind_automotive/)
-04. [@ultraviolette_automotive](https://www.instagram.com/ultraviolette_automotive/)
-05. [@automotivenews](https://www.instagram.com/automotivenews/)
-06. [@theautomotive.expert](https://www.instagram.com/theautomotive.expert/)
-07. [@djs_automotive](https://www.instagram.com/djs_automotive/)
-08. [@automotivedesignplanet](https://www.instagram.com/automotivedesignplanet/)
-09. [@automobile_engineers_bro_](https://www.instagram.com/automobile_engineers_bro_/)
-10. [@auto_mech_bro](https://www.instagram.com/auto_mech_bro/)
-11. [@automobile__engineering](https://www.instagram.com/automobile__engineering/)
-12. [@autonews_india](https://www.instagram.com/autonews_india/)
-13. [@automobiles_hub](https://www.instagram.com/automobiles_hub/)
-14. [@automobilecompany](https://www.instagram.com/automobilecompany/)
-15. [@mechanics.kingdom](https://www.instagram.com/mechanics.kingdom/)
-16. [@learn.mechanical.engineering](https://www.instagram.com/learn.mechanical.engineering/)
-17. [@mechanical](https://www.instagram.com/mechanical/)
-18. [@mechanical_engineering._](https://www.instagram.com/mechanical_engineering._/)
-19. [@mechanic_tube](https://www.instagram.com/mechanic_tube/)
-20. [@mechanicalengineeering](https://www.instagram.com/mechanicalengineeering/)
-21. [@mechanicaleducation](https://www.instagram.com/mechanicaleducation/)
-22. [@mechanicalviral](https://www.instagram.com/mechanicalviral/)
-23. [@automobiles_world_](https://www.instagram.com/automobiles_world_/)
-24. [@mechanicpro_official](https://www.instagram.com/mechanicpro_official/)
-25. [@automobileszone](https://www.instagram.com/automobileszone/)
-26. [@mechanicalgarage](https://www.instagram.com/mechanicalgarage/)
-27. [@mechanical_engineering_community](https://www.instagram.com/mechanical_engineering_community/)
-28. [@automotiveengineering](https://www.instagram.com/automotiveengineering/)
-29. [@mechanic_life_](https://www.instagram.com/mechanic_life_/)
-30. [@automotive_engineer_](https://www.instagram.com/automotive_engineer_/)
-31. [@automotive_mechanix](https://www.instagram.com/automotive_mechanix/)
-32. [@automotivemeetings](https://www.instagram.com/automotivemeetings/)
-33. [@topautomotive](https://www.instagram.com/topautomotive/)
-34. [@motorsportengineering](https://www.instagram.com/motorsportengineering/)
-35. [@mechtech_innovations](https://www.instagram.com/mechtech_innovations/)
-36. [@automotive.designs](https://www.instagram.com/automotive.designs/)
-37. [@auto.engineering](https://www.instagram.com/auto.engineering/)
-38. [@automotive.engineering.101](https://www.instagram.com/automotive.engineering.101/)
-39. [@automotivedesigner](https://www.instagram.com/automotivedesigner/)
-40. [@mechanical_eagle](https://www.instagram.com/mechanical_eagle/)
-41. [@autodose](https://www.instagram.com/autodose/)
-42. [@engineeringexplained](https://www.instagram.com/engineeringexplained/)
-43. [@engineering_vibes](https://www.instagram.com/engineering_vibes/)
-44. [@speedacademy](https://www.instagram.com/speedacademy/)
-45. [@automotive_technology_](https://www.instagram.com/automotive_technology_/)
-46. [@carfanatics_nl](https://www.instagram.com/carfanatics_nl/)
-47. [@enginebuildermag](https://www.instagram.com/enginebuildermag/)
-48. [@garage__house](https://www.instagram.com/garage__house/)
-49. [@automotive__zone](https://www.instagram.com/automotive__zone/)
-50. [@carworldglobal](https://www.instagram.com/carworldglobal/)
-51. [@throttlebias](https://www.instagram.com/throttlebias/)
-52. [@engineering_new](https://www.instagram.com/engineering_new/)
-53. [@engineering_lovers](https://www.instagram.com/engineering_lovers/)
-54. [@automotive_solutions_worldwide](https://www.instagram.com/automotive_solutions_worldwide/)
-55. [@autodeets](https://www.instagram.com/autodeets/)
-56. [@boosted.auto](https://www.instagram.com/boosted.auto/)
-57. [@automobilee_design](https://www.instagram.com/automobilee_design/)
-58. [@automotivedailynews](https://www.instagram.com/automotivedailynews/)
-59. [@car.build](https://www.instagram.com/car.build/)
-60. [@enginemasters](https://www.instagram.com/enginemasters/)
+- [@theautomotivetimes.at](https://www.instagram.com/theautomotivetimes.at/) — Account sharing automotive, engineering, or mobility content.
+- [@zed1_automotive_](https://www.instagram.com/zed1_automotive_/) — Account sharing automotive, engineering, or mobility content.
+- [@motormind_automotive](https://www.instagram.com/motormind_automotive/) — Account sharing automotive, engineering, or mobility content.
+- [@ultraviolette_automotive](https://www.instagram.com/ultraviolette_automotive/) — Account sharing automotive, engineering, or mobility content.
+- [@automotivenews](https://www.instagram.com/automotivenews/) — Account sharing automotive, engineering, or mobility content.
+- [@theautomotive.expert](https://www.instagram.com/theautomotive.expert/) — Account sharing automotive, engineering, or mobility content.
+- [@djs_automotive](https://www.instagram.com/djs_automotive/) — Account sharing automotive, engineering, or mobility content.
+- [@automotivedesignplanet](https://www.instagram.com/automotivedesignplanet/) — Account sharing automotive, engineering, or mobility content.
+- [@automobile_engineers_bro_](https://www.instagram.com/automobile_engineers_bro_/) — Account sharing automotive, engineering, or mobility content.
+- [@auto_mech_bro](https://www.instagram.com/auto_mech_bro/) — Account sharing automotive, engineering, or mobility content.
+- [@automobile__engineering](https://www.instagram.com/automobile__engineering/) — Account sharing automotive, engineering, or mobility content.
+- [@autonews_india](https://www.instagram.com/autonews_india/) — Account sharing automotive, engineering, or mobility content.
+- [@automobiles_hub](https://www.instagram.com/automobiles_hub/) — Account sharing automotive, engineering, or mobility content.
+- [@automobilecompany](https://www.instagram.com/automobilecompany/) — Account sharing automotive, engineering, or mobility content.
+- [@mechanics.kingdom](https://www.instagram.com/mechanics.kingdom/) — Account sharing automotive, engineering, or mobility content.
+- [@learn.mechanical.engineering](https://www.instagram.com/learn.mechanical.engineering/) — Account sharing automotive, engineering, or mobility content.
+- [@mechanical](https://www.instagram.com/mechanical/) — Account sharing automotive, engineering, or mobility content.
+- [@mechanical_engineering._](https://www.instagram.com/mechanical_engineering._/) — Account sharing automotive, engineering, or mobility content.
+- [@mechanic_tube](https://www.instagram.com/mechanic_tube/) — Account sharing automotive, engineering, or mobility content.
+- [@mechanicalengineeering](https://www.instagram.com/mechanicalengineeering/) — Account sharing automotive, engineering, or mobility content.
+- [@mechanicaleducation](https://www.instagram.com/mechanicaleducation/) — Account sharing automotive, engineering, or mobility content.
+- [@mechanicalviral](https://www.instagram.com/mechanicalviral/) — Account sharing automotive, engineering, or mobility content.
+- [@automobiles_world_](https://www.instagram.com/automobiles_world_/) — Account sharing automotive, engineering, or mobility content.
+- [@mechanicpro_official](https://www.instagram.com/mechanicpro_official/) — Account sharing automotive, engineering, or mobility content.
+- [@automobileszone](https://www.instagram.com/automobileszone/) — Account sharing automotive, engineering, or mobility content.
+- [@mechanicalgarage](https://www.instagram.com/mechanicalgarage/) — Account sharing automotive, engineering, or mobility content.
+- [@mechanical_engineering_community](https://www.instagram.com/mechanical_engineering_community/) — Account sharing automotive, engineering, or mobility content.
+- [@automotiveengineering](https://www.instagram.com/automotiveengineering/) — Account sharing automotive, engineering, or mobility content.
+- [@mechanic_life_](https://www.instagram.com/mechanic_life_/) — Account sharing automotive, engineering, or mobility content.
+- [@automotive_engineer_](https://www.instagram.com/automotive_engineer_/) — Account sharing automotive, engineering, or mobility content.
+- [@automotive_mechanix](https://www.instagram.com/automotive_mechanix/) — Account sharing automotive, engineering, or mobility content.
+- [@automotivemeetings](https://www.instagram.com/automotivemeetings/) — Account sharing automotive, engineering, or mobility content.
+- [@topautomotive](https://www.instagram.com/topautomotive/) — Account sharing automotive, engineering, or mobility content.
+- [@motorsportengineering](https://www.instagram.com/motorsportengineering/) — Account sharing automotive, engineering, or mobility content.
+- [@mechtech_innovations](https://www.instagram.com/mechtech_innovations/) — Account sharing automotive, engineering, or mobility content.
+- [@automotive.designs](https://www.instagram.com/automotive.designs/) — Account sharing automotive, engineering, or mobility content.
+- [@auto.engineering](https://www.instagram.com/auto.engineering/) — Account sharing automotive, engineering, or mobility content.
+- [@automotive.engineering.101](https://www.instagram.com/automotive.engineering.101/) — Account sharing automotive, engineering, or mobility content.
+- [@automotivedesigner](https://www.instagram.com/automotivedesigner/) — Account sharing automotive, engineering, or mobility content.
+- [@mechanical_eagle](https://www.instagram.com/mechanical_eagle/) — Account sharing automotive, engineering, or mobility content.
+- [@autodose](https://www.instagram.com/autodose/) — Account sharing automotive, engineering, or mobility content.
+- [@engineeringexplained](https://www.instagram.com/engineeringexplained/) — Account sharing automotive, engineering, or mobility content.
+- [@engineering_vibes](https://www.instagram.com/engineering_vibes/) — Account sharing automotive, engineering, or mobility content.
+- [@speedacademy](https://www.instagram.com/speedacademy/) — Account sharing automotive, engineering, or mobility content.
+- [@automotive_technology_](https://www.instagram.com/automotive_technology_/) — Account sharing automotive, engineering, or mobility content.
+- [@carfanatics_nl](https://www.instagram.com/carfanatics_nl/) — Account sharing automotive, engineering, or mobility content.
+- [@enginebuildermag](https://www.instagram.com/enginebuildermag/) — Account sharing automotive, engineering, or mobility content.
+- [@garage__house](https://www.instagram.com/garage__house/) — Account sharing automotive, engineering, or mobility content.
+- [@automotive__zone](https://www.instagram.com/automotive__zone/) — Account sharing automotive, engineering, or mobility content.
+- [@carworldglobal](https://www.instagram.com/carworldglobal/) — Account sharing automotive, engineering, or mobility content.
+- [@throttlebias](https://www.instagram.com/throttlebias/) — Account sharing automotive, engineering, or mobility content.
+- [@engineering_new](https://www.instagram.com/engineering_new/) — Account sharing automotive, engineering, or mobility content.
+- [@engineering_lovers](https://www.instagram.com/engineering_lovers/) — Account sharing automotive, engineering, or mobility content.
+- [@automotive_solutions_worldwide](https://www.instagram.com/automotive_solutions_worldwide/) — Account sharing automotive, engineering, or mobility content.
+- [@autodeets](https://www.instagram.com/autodeets/) — Account sharing automotive, engineering, or mobility content.
+- [@boosted.auto](https://www.instagram.com/boosted.auto/) — Account sharing automotive, engineering, or mobility content.
+- [@automobilee_design](https://www.instagram.com/automobilee_design/) — Account sharing automotive, engineering, or mobility content.
+- [@automotivedailynews](https://www.instagram.com/automotivedailynews/) — Account sharing automotive, engineering, or mobility content.
+- [@car.build](https://www.instagram.com/car.build/) — Account sharing automotive, engineering, or mobility content.
+- [@enginemasters](https://www.instagram.com/enginemasters/) — Account sharing automotive, engineering, or mobility content.
 
-### Additional Automotive & Engineering Accounts
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Additional Automotive & Engineering Accounts
 
 61. [@saeintl](https://www.instagram.com/saeintl/) — SAE International
 62. [@autocarindia](https://www.instagram.com/autocarindia/) — Autocar India
@@ -1986,96 +2081,109 @@ Sources for more Facebook pages and groups:
 
 Sources for more automotive and engineering Instagram accounts:
 
-- [Interesting Engineering — Engineering Instagram Accounts](https://interestingengineering.com/)
-- [Engineering Insider — Engineering Instagram Accounts](https://engineeringinsider.org/top-10-engineering-instagram-accounts)
-- [SAE International](https://www.sae.org/)
-- [Automotive World](https://www.automotiveworld.com/)
+- [Interesting Engineering — Engineering Instagram Accounts](https://interestingengineering.com/) — Account sharing automotive, engineering, or mobility content.
+- [Engineering Insider — Engineering Instagram Accounts](https://engineeringinsider.org/top-10-engineering-instagram-accounts) — Account sharing automotive, engineering, or mobility content.
+- [SAE International](https://www.sae.org/) — Account sharing automotive, engineering, or mobility content.
+- [Automotive World](https://www.automotiveworld.com/) — Account sharing automotive, engineering, or mobility content.
 
-## YouTube Channels
+
+</details>
+
+## <img src="https://api.iconify.design/lucide/youtube.svg?color=%232563eb" width="28" height="28" alt="" /> YouTube Channels
+
+<details>
+<summary><strong>Browse the YouTube channel directory</strong> — expand</summary>
+
 
 > YouTube channels related to automobile engineering, automotive technology, vehicle dynamics, EVs, motorsport, manufacturing, and engineering education:
 
-### Automotive Engineering & Engineering Education
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Engineering & Engineering Education
 
-01. [Engineering Explained](https://www.youtube.com/@EngineeringExplained)
-05. [Engineering Mindset](https://www.youtube.com/c/TheEngineeringMindset)
-07. [Engineering Academy](https://www.youtube.com/c/EngineeringAcademy)
-11. [Real Engineering](https://www.youtube.com/@RealEngineering)
+- [Engineering Explained](https://www.youtube.com/@EngineeringExplained) — Video channel covering automotive engineering, technology, or industry topics.
+- [Engineering Mindset](https://www.youtube.com/c/TheEngineeringMindset) — Video channel covering automotive engineering, technology, or industry topics.
+- [Engineering Academy](https://www.youtube.com/c/EngineeringAcademy) — Video channel covering automotive engineering, technology, or industry topics.
+- [Real Engineering](https://www.youtube.com/@RealEngineering) — Video channel covering automotive engineering, technology, or industry topics.
 
-### Automotive & Vehicle Technology
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive & Vehicle Technology
 
-16. [Carfection](https://www.youtube.com/c/Carfection)
-17. [Donut](https://www.youtube.com/@Donut)
-18. [Autocar](https://www.youtube.com/@Autocar)
-19. [Car Throttle](https://www.youtube.com/c/CarThrottle)
-20. [Road & Track](https://www.youtube.com/@RoadandTrack)
-23. [Hagerty](https://www.youtube.com/@Hagerty)
-24. [AutoExpert TV](https://www.youtube.com/c/AutoExpertTV)
-25. [MotoManTV](https://www.youtube.com/c/MotoManTV)
-26. [Roadshow](https://www.youtube.com/c/Roadshow)
+- [Carfection](https://www.youtube.com/c/Carfection) — Video channel covering automotive engineering, technology, or industry topics.
+- [Donut](https://www.youtube.com/@Donut) — Video channel covering automotive engineering, technology, or industry topics.
+- [Autocar](https://www.youtube.com/@Autocar) — Video channel covering automotive engineering, technology, or industry topics.
+- [Car Throttle](https://www.youtube.com/c/CarThrottle) — Video channel covering automotive engineering, technology, or industry topics.
+- [Road & Track](https://www.youtube.com/@RoadandTrack) — Video channel covering automotive engineering, technology, or industry topics.
+- [Hagerty](https://www.youtube.com/@Hagerty) — Video channel covering automotive engineering, technology, or industry topics.
+- [AutoExpert TV](https://www.youtube.com/c/AutoExpertTV) — Video channel covering automotive engineering, technology, or industry topics.
+- [MotoManTV](https://www.youtube.com/c/MotoManTV) — Video channel covering automotive engineering, technology, or industry topics.
+- [Roadshow](https://www.youtube.com/c/Roadshow) — Video channel covering automotive engineering, technology, or industry topics.
 
-### Motorsports & Vehicle Dynamics
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Motorsports & Vehicle Dynamics
 
-30. [Motorsport.tv](https://www.youtube.com/c/Motorsporttv)
-31. [Formula 1](https://www.youtube.com/@F1)
-32. [Bad Obsession Motorsport](https://www.youtube.com/c/BadObsessionMotorsport)
-35. [Mighty Car Mods](https://www.youtube.com/@mightycarmods)
-36. [Hoonigan](https://www.youtube.com/c/TheHoonigans)
-37. [B is for Build](https://www.youtube.com/c/BisforBuild)
-38. [BoostedBoiz](https://www.youtube.com/c/Boostedboiz)
-39. [Cleetus McFarland](https://www.youtube.com/c/CleetusMcFarland)
+- [Motorsport.tv](https://www.youtube.com/c/Motorsporttv) — Video channel covering automotive engineering, technology, or industry topics.
+- [Formula 1](https://www.youtube.com/@F1) — Video channel covering automotive engineering, technology, or industry topics.
+- [Bad Obsession Motorsport](https://www.youtube.com/c/BadObsessionMotorsport) — Video channel covering automotive engineering, technology, or industry topics.
+- [Mighty Car Mods](https://www.youtube.com/@mightycarmods) — Video channel covering automotive engineering, technology, or industry topics.
+- [Hoonigan](https://www.youtube.com/c/TheHoonigans) — Video channel covering automotive engineering, technology, or industry topics.
+- [B is for Build](https://www.youtube.com/c/BisforBuild) — Video channel covering automotive engineering, technology, or industry topics.
+- [BoostedBoiz](https://www.youtube.com/c/Boostedboiz) — Video channel covering automotive engineering, technology, or industry topics.
+- [Cleetus McFarland](https://www.youtube.com/c/CleetusMcFarland) — Video channel covering automotive engineering, technology, or industry topics.
 
-### Powertrain, Engines & Mechanical Systems
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Powertrain, Engines & Mechanical Systems
 
-46. [Car Wizard](https://www.youtube.com/c/CarWizard)
-47. [Hoovie's Garage](https://www.youtube.com/c/HooviesGarage)
-48. [Drivin' Ivan](https://www.youtube.com/c/DrivinIvanKatz)
+- [Car Wizard](https://www.youtube.com/c/CarWizard) — Video channel covering automotive engineering, technology, or industry topics.
+- [Hoovie's Garage](https://www.youtube.com/c/HooviesGarage) — Video channel covering automotive engineering, technology, or industry topics.
+- [Drivin' Ivan](https://www.youtube.com/c/DrivinIvanKatz) — Video channel covering automotive engineering, technology, or industry topics.
 
-### EVs, Electronics & Automotive Technology
+### <img src="https://api.iconify.design/lucide/battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> EVs, Electronics & Automotive Technology
 
-49. [Engineering Explained — EV & Powertrain](https://www.youtube.com/@EngineeringExplained)
-50. [Real Engineering — Transportation & Technology](https://www.youtube.com/@RealEngineering)
-51. [NXP Semiconductors](https://www.youtube.com/@NXP)
-53. [Texas Instruments](https://www.youtube.com/@TexasInstruments)
-54. [STMicroelectronics](https://www.youtube.com/@STMicroelectronics)
-55. [Bosch Global](https://www.youtube.com/@BoschGlobal)
-57. [Ansys](https://www.youtube.com/@Ansys)
-58. [Siemens](https://www.youtube.com/@Siemens)
+- [Engineering Explained — EV & Powertrain](https://www.youtube.com/@EngineeringExplained) — Video channel covering automotive engineering, technology, or industry topics.
+- [Real Engineering — Transportation & Technology](https://www.youtube.com/@RealEngineering) — Video channel covering automotive engineering, technology, or industry topics.
+- [NXP Semiconductors](https://www.youtube.com/@NXP) — Video channel covering automotive engineering, technology, or industry topics.
+- [Texas Instruments](https://www.youtube.com/@TexasInstruments) — Video channel covering automotive engineering, technology, or industry topics.
+- [STMicroelectronics](https://www.youtube.com/@STMicroelectronics) — Video channel covering automotive engineering, technology, or industry topics.
+- [Bosch Global](https://www.youtube.com/@BoschGlobal) — Video channel covering automotive engineering, technology, or industry topics.
+- [Ansys](https://www.youtube.com/@Ansys) — Video channel covering automotive engineering, technology, or industry topics.
+- [Siemens](https://www.youtube.com/@Siemens) — Video channel covering automotive engineering, technology, or industry topics.
 
-### CAD, Simulation & Engineering Software
+### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> CAD, Simulation & Engineering Software
 
-59. [Dassault Systèmes](https://www.youtube.com/@DassaultSystemes)
-60. [SOLIDWORKS](https://www.youtube.com/@SOLIDWORKS)
-61. [Autodesk](https://www.youtube.com/@Autodesk)
-63. [COMSOL](https://www.youtube.com/@COMSOL)
-66. [Vector Informatik](https://www.youtube.com/@VectorInformatik)
+- [Dassault Systèmes](https://www.youtube.com/@DassaultSystemes) — Video channel covering automotive engineering, technology, or industry topics.
+- [SOLIDWORKS](https://www.youtube.com/@SOLIDWORKS) — Video channel covering automotive engineering, technology, or industry topics.
+- [Autodesk](https://www.youtube.com/@Autodesk) — Video channel covering automotive engineering, technology, or industry topics.
+- [COMSOL](https://www.youtube.com/@COMSOL) — Video channel covering automotive engineering, technology, or industry topics.
+- [Vector Informatik](https://www.youtube.com/@VectorInformatik) — Video channel covering automotive engineering, technology, or industry topics.
 
-### Autonomous Driving, Robotics & Connected Vehicles
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Autonomous Driving, Robotics & Connected Vehicles
 
-67. [Autoware Foundation](https://www.youtube.com/@AutowareFoundation)
-68. [ROS](https://www.youtube.com/@ros)
-70. [NVIDIA Automotive](https://www.youtube.com/@NVIDIA)
-71. [Waymo](https://www.youtube.com/@Waymo)
-72. [Comma.ai](https://www.youtube.com/@commaai)
-73. [Eclipse Foundation](https://www.youtube.com/@EclipseFoundation)
+- [Autoware Foundation](https://www.youtube.com/@AutowareFoundation) — Video channel covering automotive engineering, technology, or industry topics.
+- [ROS](https://www.youtube.com/@ros) — Video channel covering automotive engineering, technology, or industry topics.
+- [NVIDIA Automotive](https://www.youtube.com/@NVIDIA) — Video channel covering automotive engineering, technology, or industry topics.
+- [Waymo](https://www.youtube.com/@Waymo) — Video channel covering automotive engineering, technology, or industry topics.
+- [Comma.ai](https://www.youtube.com/@commaai) — Video channel covering automotive engineering, technology, or industry topics.
+- [Eclipse Foundation](https://www.youtube.com/@EclipseFoundation) — Video channel covering automotive engineering, technology, or industry topics.
 
-### Automotive Industry & Professional Organizations
+### <img src="https://api.iconify.design/lucide/users.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Industry & Professional Organizations
 
-75. [SAE International](https://www.youtube.com/@SAEInternational)
-76. [Automotive World](https://www.youtube.com/@AutomotiveWorld)
-77. [Automotive News](https://www.youtube.com/@AutomotiveNews)
+- [SAE International](https://www.youtube.com/@SAEInternational) — Video channel covering automotive engineering, technology, or industry topics.
+- [Automotive World](https://www.youtube.com/@AutomotiveWorld) — Video channel covering automotive engineering, technology, or industry topics.
+- [Automotive News](https://www.youtube.com/@AutomotiveNews) — Video channel covering automotive engineering, technology, or industry topics.
 
 Sources for more automotive and engineering YouTube channels:
 
-- [Interesting Engineering — YouTube Channels for Mechanical Engineers](https://interestingengineering.com/)
-- [Interesting Engineering — YouTube Channels Every Engineer Should Subscribe To](https://interestingengineering.com/)
-- [Feedspot — Car YouTube Channels](https://blog.feedspot.com/car_youtube_channels/)
+- [Interesting Engineering — YouTube Channels for Mechanical Engineers](https://interestingengineering.com/) — Video channel covering automotive engineering, technology, or industry topics.
+- [Interesting Engineering — YouTube Channels Every Engineer Should Subscribe To](https://interestingengineering.com/) — Video channel covering automotive engineering, technology, or industry topics.
+- [Feedspot — Car YouTube Channels](https://blog.feedspot.com/car_youtube_channels/) — Video channel covering automotive engineering, technology, or industry topics.
 
-## 🎤 Podcasts
+</details>
+
+## <img src="https://api.iconify.design/lucide/mic.svg?color=%232563eb" width="28" height="28" alt="" /> Podcasts
+
+<details>
+<summary><strong>Browse the podcast directory</strong> — expand</summary>
+
 
 > Podcasts related to automobile engineering, automotive technology, vehicle development, motorsport, EVs, automotive industry, and car culture:
 
-### Automotive Engineering & Industry
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Engineering & Industry
 
 1. [Autoline Daily](https://www.autoline.tv/daily/) — By John McElroy. Daily news and analysis of the global automotive industry.
 
@@ -2091,19 +2199,19 @@ Sources for more automotive and engineering YouTube channels:
 
 7. [The Autopian Podcast](https://www.theautopian.com/category/podcast/) — Automotive technology, engineering, vehicle design, industry news, and unusual automotive stories.
 
-### Automotive Technology & Car Culture
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Technology & Car Culture
 
 8. [CarStuff](https://www.carstuffshow.com/podcasts) — By Scott Benjamin and Ben Bowlin. Discussions on cars, automotive history, technology, and car culture.
 
 9. [The Smoking Tire](https://thesmokingtire.com/podcast/) — By Matt Farah and Zack Klapman. Interviews and discussions with engineers, tuners, automotive professionals, and enthusiasts.
 
-10. [CarCast](https://adamcarolla.com/carcast/) — By Adam Carolla and Matt D'Andria. Automotive discussions, reviews, interviews, and car culture.
+10. [CarCast](https://www.youtube.com/@carcastshow) — hosted by Matt D'Andria, Bill Goldberg, and Alistair Weaver, with automotive discussions, reviews, interviews, and car culture.
 
 11. [Into Cars — Car and Driver](https://www.caranddriver.com/podcasts/) — Car and Driver's podcast covering new vehicles, automotive technology, engineering, driving impressions, and the people behind vehicle development.
 
 12. [Everyday Driver — The Car Debate](https://www.everydaydriver.com/) — By Paul Schmucker and Todd Deeken. Discussions about vehicle selection, driving dynamics, ownership, and enthusiast cars.
 
-13. [The MotorTrend Audio Podcast](https://www.motortrend.com/podcasts) — Automotive news, reviews, motorsports, vehicle technology, and discussions with industry professionals.
+13. [MotorTrend](https://www.youtube.com/@MotorTrendWatch) — official channel featuring automotive reviews, motorsports, vehicle technology, and interviews.
 
 14. [Spike's Car Radio](https://podcasts.apple.com/us/podcast/spikes-car-radio/id1247694648) — By Spike Feresten. Automotive conversations featuring industry professionals, enthusiasts, celebrities, and automotive personalities.
 
@@ -2111,7 +2219,7 @@ Sources for more automotive and engineering YouTube channels:
 
 16. [Shift & Steer](https://www.shiftandsteer.com/) — By Brad Fanshaw, Matt D'Andria, and Aaron Hagar. Motorsport, racing, automotive events, vehicles, and enthusiast culture.
 
-17. [The Collecting Cars Podcast](https://collectingcars.com/podcast) — Interviews and discussions about collector cars, auctions, automotive history, and car culture.
+17. [The Collecting Cars Podcast](https://collectingcars.com/zh-Hant/podcasts) — Interviews and discussions about collector cars, auctions, automotive history, and car culture.
 
 18. [The Kibbe and Finnegan Show](https://themusclecarplace.com/kibbe-and-finnegan/) — By Rob Kibbe and Mike Finnegan. Muscle cars, automotive history, builds, racing, and enthusiast culture.
 
@@ -2127,7 +2235,7 @@ Sources for more automotive and engineering YouTube channels:
 
 25. [Horsepower Heritage](https://www.horsepowerheritage.com/) — Classic muscle cars, automotive history, and interviews with automotive personalities.
 
-### Motorsports & Performance
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Motorsports & Performance
 
 26. [The Smoking Tire Podcast — Video](https://www.youtube.com/user/TheSmokingTire) — Video version of The Smoking Tire podcast featuring automotive professionals, engineers, tuners, and enthusiasts.
 
@@ -2137,7 +2245,7 @@ Sources for more automotive and engineering YouTube channels:
 
 29. [Motorsport.tv](https://www.motorsport.tv/) — Motorsport video and audio content covering racing series, teams, drivers, and technical developments.
 
-### EVs, Software & Future Mobility
+### <img src="https://api.iconify.design/lucide/battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> EVs, Software & Future Mobility
 
 30. [Electrek Podcast](https://electrek.co/podcast/) — Electric vehicles, batteries, charging infrastructure, autonomous driving, energy, and clean transportation.
 
@@ -2149,7 +2257,7 @@ Sources for more automotive and engineering YouTube channels:
 
 34. [The Automotive Podcast](https://www.automotiveworld.com/) — Automotive industry trends, vehicle technology, mobility, software-defined vehicles, electrification, and manufacturing.
 
-### Additional Automotive Podcasts
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Additional Automotive Podcasts
 
 35. [CarStories](https://www.petersen.org/) — Automotive history, vehicles, collectors, designers, and personalities associated with the Petersen Automotive Museum.
 
@@ -2163,163 +2271,171 @@ Sources for more automotive and engineering YouTube channels:
 
 Sources for more automotive podcasts:
 
-- [SAE International — Automotive Podcasts](https://saemobilus.sae.org/topics/vehicles-equipment-and-performance/vehicles-and-equipment)
-- [Automotive World — Podcasts](https://www.automotiveworld.com/)
-- [Automotive News — Podcasts](https://www.autonews.com/podcasts)
-- [Car and Driver — Podcasts](https://www.caranddriver.com/podcasts/)
-- [Formula 1 — Podcasts](https://www.formula1.com/en/latest/all)
+- [SAE International — Automotive Podcasts](https://saemobilus.sae.org/topics/vehicles-equipment-and-performance/vehicles-and-equipment) — Podcast resource covering automotive technology, engineering, or mobility.
+- [Automotive World — Podcasts](https://www.automotiveworld.com/) — Podcast resource covering automotive technology, engineering, or mobility.
+- [Automotive News — Podcasts](https://www.autonews.com/podcasts) — Podcast resource covering automotive technology, engineering, or mobility.
+- [Car and Driver — Podcasts](https://www.caranddriver.com/podcasts/) — Podcast resource covering automotive technology, engineering, or mobility.
+- [Formula 1 — Podcasts](https://www.formula1.com/en/latest/all) — Podcast resource covering automotive technology, engineering, or mobility.
 
-## 📰 Journals
+[⬆️ Back to Top](#awesome-automotive-engineering-resources)
+
+</details>
+
+## <img src="https://api.iconify.design/lucide/book-marked.svg?color=%232563eb" width="28" height="28" alt="" /> Journals
+
+<details>
+<summary><strong>Browse the journal directory</strong> — expand</summary>
+
 
 > International journals and peer-reviewed publications related to automobile engineering, vehicle technology, transportation, electrification, intelligent vehicles, mobility, and automotive systems:
 
-### Automotive Engineering & Vehicle Technology
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Engineering & Vehicle Technology
 
-1. *International Journal of Automotive Technology* — Springer — [Click Here](https://link.springer.com/journal/12239)
+1. [International Journal of Automotive Technology](https://link.springer.com/journal/12239) — Springer.
 
-2. *SAE International Journal of Advances and Current Practices in Mobility* — SAE International — [Click Here](https://saemobilus.sae.org/periodicals/sae-international-journal-advances-current-practices-mobility-sae-jrnl-00016)
+2. [SAE International Journal of Advances and Current Practices in Mobility](https://saemobilus.sae.org/periodicals/sae-international-journal-advances-current-practices-mobility-sae-jrnl-00016) — SAE International.
 
-3. *International Journal of Automotive Engineering and Technologies* — DergiPark — [Click Here](https://dergipark.org.tr/en/pub/ijaet)
+3. [International Journal of Automotive Engineering and Technologies](https://dergipark.org.tr/en/pub/ijaet) — DergiPark.
 
-4. *International Journal of Vehicle Design* — Inderscience Publishers — [Click Here](https://www.inderscience.com/jhome.php?jcode=ijvd)
+4. [International Journal of Vehicle Design](https://www.inderscience.com/jhome.php?jcode=ijvd) — Inderscience Publishers.
 
-5. *Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Automobile Engineering* — SAGE Journals — [Click Here](https://journals.sagepub.com/home/pid)
+5. [Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Automobile Engineering](https://journals.sagepub.com/home/pid) — SAGE Journals.
 
-6. *Vehicle System Dynamics* — Taylor & Francis — [Click Here](https://www.tandfonline.com/journals/nvsd20)
+6. [Vehicle System Dynamics](https://www.tandfonline.com/journals/nvsd20) — Taylor & Francis.
 
-7. *Automotive Innovation* — Springer — [Click Here](https://link.springer.com/journal/42154)
+7. [Automotive Innovation](https://link.springer.com/journal/42154) — Springer.
 
-8. *International Journal of Automotive Composites* — Inderscience Publishers — [Click Here](https://www.inderscience.com/jhome.php?jcode=IJAUTOC)
+8. [International Journal of Automotive Composites](https://www.inderscience.com/jhome.php?jcode=IJAUTOC) — Inderscience Publishers.
 
-9. *SAE International Journal of Vehicle Dynamics, Stability, and NVH* — SAE International — [Click Here](https://saemobilus.sae.org/journals)
+9. [SAE International Journal of Vehicle Dynamics, Stability, and NVH](https://saemobilus.sae.org/journals) — SAE International.
 
-10. *SAE International Journal of Passenger Cars - Mechanical Systems* — SAE International — [Click Here](https://saemobilus.sae.org/journals)
+10. [SAE International Journal of Passenger Cars - Mechanical Systems](https://saemobilus.sae.org/journals) — SAE International.
 
-11. *SAE International Journal of Passenger Cars - Electronic and Electrical Systems* — SAE International — [Click Here](https://saemobilus.sae.org/journals)
+11. [SAE International Journal of Passenger Cars - Electronic and Electrical Systems](https://saemobilus.sae.org/journals) — SAE International.
 
-12. *SAE International Journal of Materials and Manufacturing* — SAE International — [Click Here](https://saemobilus.sae.org/journals)
+12. [SAE International Journal of Materials and Manufacturing](https://saemobilus.sae.org/journals) — SAE International.
 
-13. *SAE International Journal of Engines* — SAE International — [Click Here](https://saemobilus.sae.org/journals)
+13. [SAE International Journal of Engines](https://saemobilus.sae.org/journals) — SAE International.
 
-### Intelligent Transportation & Autonomous Vehicles
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Intelligent Transportation & Autonomous Vehicles
 
-14. *IEEE Transactions on Intelligent Transportation Systems* — IEEE — [Click Here](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6979)
+14. [IEEE Transactions on Intelligent Transportation Systems](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6979) — IEEE.
 
-15. *Transportation Research Part C: Emerging Technologies* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/transportation-research-part-c-emerging-technologies)
+15. [Transportation Research Part C: Emerging Technologies](https://www.sciencedirect.com/journal/transportation-research-part-c-emerging-technologies) — Elsevier.
 
-16. *Transportation Research Part F: Traffic Psychology and Behaviour* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/transportation-research-part-f-traffic-psychology-and-behaviour)
+16. [Transportation Research Part F: Traffic Psychology and Behaviour](https://www.sciencedirect.com/journal/transportation-research-part-f-traffic-psychology-and-behaviour) — Elsevier.
 
-17. *Journal of Intelligent Transportation Systems* — Taylor & Francis — [Click Here](https://www.tandfonline.com/journals/gits20)
+17. [Journal of Intelligent Transportation Systems](https://www.tandfonline.com/journals/gits20) — Taylor & Francis.
 
-18. *IEEE Transactions on Vehicular Technology* — IEEE — [Click Here](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=25)
+18. [IEEE Transactions on Vehicular Technology](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=25) — IEEE.
 
-19. *IEEE Transactions on Intelligent Vehicles* — IEEE — [Click Here](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=9446078)
+19. [IEEE Transactions on Intelligent Vehicles](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=9446078) — IEEE.
 
-20. *International Journal of Intelligent Transportation Systems Research* — Springer — [Click Here](https://link.springer.com/journal/13177)
+20. [International Journal of Intelligent Transportation Systems Research](https://link.springer.com/journal/13177) — Springer.
 
-### Transportation, Sustainability & Mobility
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Transportation, Sustainability & Mobility
 
-21. *International Journal of Sustainable Transportation* — Taylor & Francis — [Click Here](https://www.tandfonline.com/journals/ujst20)
+21. [International Journal of Sustainable Transportation](https://www.tandfonline.com/journals/ujst20) — Taylor & Francis.
 
-22. *Transportation Research Part D: Transport and Environment* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/transportation-research-part-d-transport-and-environment)
+22. [Transportation Research Part D: Transport and Environment](https://www.sciencedirect.com/journal/transportation-research-part-d-transport-and-environment) — Elsevier.
 
-23. *Transportation Research Part A: Policy and Practice* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/transportation-research-part-a-policy-and-practice)
+23. [Transportation Research Part A: Policy and Practice](https://www.sciencedirect.com/journal/transportation-research-part-a-policy-and-practice) — Elsevier.
 
-24. *Transportation Research Part B: Methodological* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/transportation-research-part-b-methodological)
+24. [Transportation Research Part B: Methodological](https://www.sciencedirect.com/journal/transportation-research-part-b-methodological) — Elsevier.
 
-25. *Transportation Research Part E: Logistics and Transportation Review* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/transportation-research-part-e-logistics-and-transportation-review)
+25. [Transportation Research Part E: Logistics and Transportation Review](https://www.sciencedirect.com/journal/transportation-research-part-e-logistics-and-transportation-review) — Elsevier.
 
-26. *Journal of Transport Geography* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/journal-of-transport-geography)
+26. [Journal of Transport Geography](https://www.sciencedirect.com/journal/journal-of-transport-geography) — Elsevier.
 
-27. *Research in Transportation Economics* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/research-in-transportation-economics)
+27. [Research in Transportation Economics](https://www.sciencedirect.com/journal/research-in-transportation-economics) — Elsevier.
 
-### EVs, Batteries & Energy
+### <img src="https://api.iconify.design/lucide/battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> EVs, Batteries & Energy
 
-28. *SAE International Journal of Electrified Vehicles* — SAE International — [Click Here](https://saemobilus.sae.org/journals)
+28. [SAE International Journal of Electrified Vehicles](https://saemobilus.sae.org/journals) — SAE International.
 
-29. *SAE International Journal of Alternative Powertrains* — SAE International — [Click Here](https://saemobilus.sae.org/journals)
+29. [SAE International Journal of Alternative Powertrains](https://saemobilus.sae.org/journals) — SAE International.
 
-30. *International Journal of Electric and Hybrid Vehicles* — Inderscience Publishers — [Click Here](https://www.inderscience.com/jhome.php?jcode=ijehv)
+30. [International Journal of Electric and Hybrid Vehicles](https://www.inderscience.com/jhome.php?jcode=ijehv) — Inderscience Publishers.
 
-31. *Journal of Power Sources* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/journal-of-power-sources)
+31. [Journal of Power Sources](https://www.sciencedirect.com/journal/journal-of-power-sources) — Elsevier.
 
-32. *Applied Energy* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/applied-energy)
+32. [Applied Energy](https://www.sciencedirect.com/journal/applied-energy) — Elsevier.
 
-33. *Energy* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/energy)
+33. [Energy](https://www.sciencedirect.com/journal/energy) — Elsevier.
 
-34. *eTransportation* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/etransportation)
+34. [eTransportation](https://www.sciencedirect.com/journal/etransportation) — Elsevier.
 
-35. *Energy Storage Materials* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/energy-storage-materials)
+35. [Energy Storage Materials](https://www.sciencedirect.com/journal/energy-storage-materials) — Elsevier.
 
-### Mechanical Systems, NVH & Diagnostics
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Mechanical Systems, NVH & Diagnostics
 
-36. *Mechanical Systems and Signal Processing* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/mechanical-systems-and-signal-processing)
+36. [Mechanical Systems and Signal Processing](https://www.sciencedirect.com/journal/mechanical-systems-and-signal-processing) — Elsevier.
 
-37. *Journal of Sound and Vibration* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/journal-of-sound-and-vibration)
+37. [Journal of Sound and Vibration](https://www.sciencedirect.com/journal/journal-of-sound-and-vibration) — Elsevier.
 
-38. *International Journal of Vehicle Noise and Vibration* — Inderscience Publishers — [Click Here](https://www.inderscience.com/jhome.php?jcode=ijvnv)
+38. [International Journal of Vehicle Noise and Vibration](https://www.inderscience.com/jhome.php?jcode=ijvnv) — Inderscience Publishers.
 
-39. *Journal of Vibration Engineering & Technologies* — Springer — [Click Here](https://link.springer.com/journal/42417)
+39. [Journal of Vibration Engineering & Technologies](https://link.springer.com/journal/42417) — Springer.
 
-40. *Mechanical Engineering Research and Developments* — Bangladesh University of Engineering and Technology — [Click Here](https://jmerd.me.buet.ac.bd/)
+40. [Mechanical Engineering Research and Developments](https://jmerd.me.buet.ac.bd/) — Bangladesh University of Engineering and Technology.
 
-### Connected Vehicles, Cybersecurity & Automotive Software
+### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> Connected Vehicles, Cybersecurity & Automotive Software
 
-41. *SAE International Journal of Connected and Automated Vehicles* — SAE International — [Click Here](https://saemobilus.sae.org/journals)
+41. [SAE International Journal of Connected and Automated Vehicles](https://saemobilus.sae.org/journals) — SAE International.
 
-42. *SAE International Journal of Transportation Cybersecurity and Privacy* — SAE International — [Click Here](https://saemobilus.sae.org/journals)
+42. [SAE International Journal of Transportation Cybersecurity and Privacy](https://saemobilus.sae.org/journals) — SAE International.
 
-43. *IEEE Transactions on Network and Service Management* — IEEE — [Click Here](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4275028)
+43. [IEEE Transactions on Network and Service Management](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4275028) — IEEE.
 
-44. *IEEE Internet of Things Journal* — IEEE — [Click Here](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6488907)
+44. [IEEE Internet of Things Journal](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6488907) — IEEE.
 
-45. *ACM Transactions on Cyber-Physical Systems* — ACM — [Click Here](https://dl.acm.org/journal/tcps)
+45. [ACM Transactions on Cyber-Physical Systems](https://dl.acm.org/journal/tcps) — ACM.
 
-46. *International Journal of Information Security* — Springer — [Click Here](https://link.springer.com/journal/10207)
+46. [International Journal of Information Security](https://link.springer.com/journal/10207) — Springer.
 
-### General Mechanical & Automotive Research
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> General Mechanical & Automotive Research
 
-47. *Journal of Mechanical Engineering Research and Developments* — BUET — [Click Here](https://jmerd.me.buet.ac.bd/)
+47. [Journal of Mechanical Engineering Research and Developments](https://jmerd.me.buet.ac.bd/) — BUET.
 
-48. *Journal of Modern Transportation* — Springer — [Click Here](https://link.springer.com/journal/40534)
+48. [Journal of Modern Transportation](https://link.springer.com/journal/40534) — Springer.
 
-49. *International Journal of Mechanical Sciences* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/international-journal-of-mechanical-sciences)
+49. [International Journal of Mechanical Sciences](https://www.sciencedirect.com/journal/international-journal-of-mechanical-sciences) — Elsevier.
 
-50. *Engineering Failure Analysis* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/engineering-failure-analysis)
+50. [Engineering Failure Analysis](https://www.sciencedirect.com/journal/engineering-failure-analysis) — Elsevier.
 
-51. *Materials & Design* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/materials-and-design)
+51. [Materials & Design](https://www.sciencedirect.com/journal/materials-and-design) — Elsevier.
 
-52. *Composite Structures* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/composite-structures)
+52. [Composite Structures](https://www.sciencedirect.com/journal/composite-structures) — Elsevier.
 
-53. *Thin-Walled Structures* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/thin-walled-structures)
+53. [Thin-Walled Structures](https://www.sciencedirect.com/journal/thin-walled-structures) — Elsevier.
 
-54. *International Journal of Fatigue* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/international-journal-of-fatigue)
+54. [International Journal of Fatigue](https://www.sciencedirect.com/journal/international-journal-of-fatigue) — Elsevier.
 
-55. *Reliability Engineering & System Safety* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/reliability-engineering-and-system-safety)
+55. [Reliability Engineering & System Safety](https://www.sciencedirect.com/journal/reliability-engineering-and-system-safety) — Elsevier.
 
-56. *Journal of Manufacturing Systems* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/journal-of-manufacturing-systems)
+56. [Journal of Manufacturing Systems](https://www.sciencedirect.com/journal/journal-of-manufacturing-systems) — Elsevier.
 
-57. *Robotics and Computer-Integrated Manufacturing* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/robotics-and-computer-integrated-manufacturing)
+57. [Robotics and Computer-Integrated Manufacturing](https://www.sciencedirect.com/journal/robotics-and-computer-integrated-manufacturing) — Elsevier.
 
-58. *Journal of Manufacturing Processes* — Elsevier — [Click Here](https://www.sciencedirect.com/journal/journal-of-manufacturing-processes)
+58. [Journal of Manufacturing Processes](https://www.sciencedirect.com/journal/journal-of-manufacturing-processes) — Elsevier.
 
-### Additional Journal Discovery Platforms
+### <img src="https://api.iconify.design/lucide/book-open.svg?color=%232563eb" width="26" height="26" alt="" /> Additional Journal Discovery Platforms
 
-- [SAE Mobilus — SAE Journals](https://saemobilus.sae.org/journals)
-- [IEEE Xplore — Journals & Magazines](https://ieeexplore.ieee.org/browse/periodicals/title)
-- [ScienceDirect — Engineering Journals](https://www.sciencedirect.com/browse/journals-and-books)
-- [Springer Nature — Engineering Journals](https://link.springer.com/)
-- [Taylor & Francis — Engineering Journals](https://www.tandfonline.com/)
-- [SAGE Journals — Engineering](https://journals.sagepub.com/)
-- [Inderscience — Engineering Journals](https://www.inderscience.com/)
+- [SAE Mobilus — SAE Journals](https://saemobilus.sae.org/journals) — Searchable directory for scholarly journals and engineering publications.
+- [IEEE Xplore — Journals & Magazines](https://ieeexplore.ieee.org/browse/periodicals/title) — Searchable directory for scholarly journals and engineering publications.
+- [ScienceDirect — Engineering Journals](https://www.sciencedirect.com/browse/journals-and-books) — Searchable directory for scholarly journals and engineering publications.
+- [Springer Nature — Engineering Journals](https://link.springer.com/) — Searchable directory for scholarly journals and engineering publications.
+- [Taylor & Francis — Engineering Journals](https://www.tandfonline.com/) — Searchable directory for scholarly journals and engineering publications.
+- [SAGE Journals — Engineering](https://journals.sagepub.com/) — Searchable directory for scholarly journals and engineering publications.
+- [Inderscience — Engineering Journals](https://www.inderscience.com/) — Searchable directory for scholarly journals and engineering publications.
 
-### What is a Journal?
+### <img src="https://api.iconify.design/lucide/book-open.svg?color=%232563eb" width="26" height="26" alt="" /> What is a Journal?
 
 A journal is a scholarly publication that contains original research papers, review articles, technical studies, and other academic contributions focused on a specific field or discipline. In automobile engineering, journals may cover topics such as vehicle dynamics, powertrain systems, electric vehicles, automotive electronics, autonomous driving, materials, manufacturing, safety, and transportation.
 
 Journals are typically published on a regular schedule (e.g., monthly, quarterly, or annually). Many academic and technical journals use **peer review**, where submitted manuscripts are evaluated by subject-matter experts before publication to assess their technical quality, originality, methodology, and relevance.
 
-### How to Write a Journal Article Professionally
+### <img src="https://api.iconify.design/lucide/book-open.svg?color=%232563eb" width="26" height="26" alt="" /> How to Write a Journal Article Professionally
 
 The exact structure varies by journal and research discipline, but a typical engineering research article may include:
 
@@ -2339,62 +2455,77 @@ Before submitting a manuscript, carefully follow the **author guidelines of the 
 
 Use a consistent referencing style and, most importantly, follow the citation and formatting requirements specified by the journal rather than assuming that APA or MLA is universally required.
 
-## 🔬 Research Papers
+</details>
+
+## <img src="https://api.iconify.design/lucide/file-search.svg?color=%232563eb" width="28" height="28" alt="" /> Research Papers
+
+<details>
+<summary><strong>Browse research paper sources</strong> — expand</summary>
+
 
 > Research papers and scholarly articles related to automobile engineering, vehicle technology, electric vehicles, autonomous driving, vehicle dynamics, materials, powertrain, and transportation.
 
-### Automotive Engineering & Vehicle Systems
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Engineering & Vehicle Systems
 
-1. "Optimization of Electric Vehicle Charging Infrastructure Using a Genetic Algorithm" — Zhao, J., Zhang, Y., Chen, D., & He, Q. (2020) — [Click Here](https://www.mdpi.com/2071-1050/12/14/5785)
+1. [Optimization of Electric Vehicle Charging Infrastructure Using a Genetic Algorithm](https://www.mdpi.com/2071-1050/12/14/5785) — Zhao, J., Zhang, Y., Chen, D., & He, Q. (2020).
 
-2. "Design and Analysis of Composite Leaf Spring for Light Commercial Vehicles" — Sonawane, H., Shinde, V., & Dhamale, N. (2020) — [Click Here](https://iopscience.iop.org/)
+2. [Design and Analysis of Composite Leaf Spring for Light Commercial Vehicles](https://iopscience.iop.org/) — Sonawane, H., Shinde, V., & Dhamale, N. (2020).
 
-3. "A Comparative Study of Electric Vehicle Battery Charging Techniques and Technologies" — Mutyala, S., & Anantha Lakshmi, P. (2020) — [Click Here](https://www.researchgate.net/publication/342029387_A_Comparative_Study_of_Electric_Vehicle_Battery_Charging_Techniques_and_Technologies)
+3. [A Comparative Study of Electric Vehicle Battery Charging Techniques and Technologies](https://www.researchgate.net/publication/342029387_A_Comparative_Study_of_Electric_Vehicle_Battery_Charging_Techniques_and_Technologies) — Mutyala, S., & Anantha Lakshmi, P. (2020).
 
-4. "Design and Analysis of Solar-Powered Hybrid Electric Vehicle" — Sharma, A., Singh, R., & Gupta, S. (2020) — [Click Here](https://link.springer.com/search?query=978-981-15-9204-4)
+4. [Design and Analysis of Solar-Powered Hybrid Electric Vehicle](https://link.springer.com/search?query=978-981-15-9204-4) — Sharma, A., Singh, R., & Gupta, S. (2020).
 
-5. "Effect of Driving Cycles on the Energy Consumption and Range of Electric Vehicles" — Chauhan, A., & Agarwal, A. K. (2020) — [Click Here](https://www.sciencedirect.com/science/article/pii/S2590198220302598)
+5. [Effect of Driving Cycles on the Energy Consumption and Range of Electric Vehicles](https://www.sciencedirect.com/science/article/pii/S2590198220302598) — Chauhan, A., & Agarwal, A. K. (2020).
 
-6. "A Study on the Aerodynamic Performance of a Passenger Car with Different Underbody Configurations" — Manikandan, M., & Senthilkumar, T. (2020) — [Click Here](https://www.researchgate.net/publication/342833224_A_Study_on_the_Aerodynamic_Performance_of_a_Passenger_Car_with_Different_Underbody_Configurations)
+6. [A Study on the Aerodynamic Performance of a Passenger Car with Different Underbody Configurations](https://www.researchgate.net/publication/342833224_A_Study_on_the_Aerodynamic_Performance_of_a_Passenger_Car_with_Different_Underbody_Configurations) — Manikandan, M., & Senthilkumar, T. (2020).
 
-7. "Development and Analysis of a Solar-Powered Hybrid Electric Vehicle for Urban Transportation" — Akinlabi, E. T., Fadipe-Joseph, Y. O., & Akinlabi, S. A. (2019) — [Click Here](https://link.springer.com/search?query=978-3-319-91137-4)
+7. [Development and Analysis of a Solar-Powered Hybrid Electric Vehicle for Urban Transportation](https://link.springer.com/search?query=978-3-319-91137-4) — Akinlabi, E. T., Fadipe-Joseph, Y. O., & Akinlabi, S. A. (2019).
 
-8. "Performance Evaluation of Gasoline Engine Fuelled with Bioethanol-Gasoline Blends" — Hailemariam, W., & Moges, S. (2019) — [Click Here](https://www.researchgate.net/publication/337082714_Performance_Evaluation_of_Gasoline_Engine_Fuelled_with_Bioethanol-Gasoline_Blends)
+8. [Performance Evaluation of Gasoline Engine Fuelled with Bioethanol-Gasoline Blends](https://www.researchgate.net/publication/337082714_Performance_Evaluation_of_Gasoline_Engine_Fuelled_with_Bioethanol-Gasoline_Blends) — Hailemariam, W., & Moges, S. (2019).
 
-9. "Design and Analysis of Suspension System for an Off-Road Vehicle Using Multi-Body Dynamics Simulation" — Saini, R., Singh, H., & Mohanty, S. (2019) — [Click Here](https://www.sciencedirect.com/science/article/pii/S2405452618357985)
+9. [Design and Analysis of Suspension System for an Off-Road Vehicle Using Multi-Body Dynamics Simulation](https://www.sciencedirect.com/science/article/pii/S2405452618357985) — Saini, R., Singh, H., & Mohanty, S. (2019).
 
-10. "A Review on Recent Advances in Automotive Carbon Fiber Composites" — Xu, Z., Zhang, R., & Chen, Z. (2019) — [Click Here](https://iopscience.iop.org/)
+10. [A Review on Recent Advances in Automotive Carbon Fiber Composites](https://iopscience.iop.org/) — Xu, Z., Zhang, R., & Chen, Z. (2019).
 
-### Recent EV & Vehicle Research
+### <img src="https://api.iconify.design/lucide/battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> Recent EV & Vehicle Research
 
-11. "An effective range estimation and state-of-charge to mitigate range anxiety in electric vehicles" — (2024) — [Click Here](https://pmc.ncbi.nlm.nih.gov/articles/PMC11742854/)
+11. [An effective range estimation and state-of-charge to mitigate range anxiety in electric vehicles](https://pmc.ncbi.nlm.nih.gov/articles/PMC11742854/) — (2024).
 
-12. "Comprehensive performance analysis of an electric vehicle using multi-mode Indian drive cycles" — (2025) — [Click Here](https://www.nature.com/articles/s41598-025-02238-x)
+12. [Comprehensive performance analysis of an electric vehicle using multi-mode Indian drive cycles](https://www.nature.com/articles/s41598-025-02238-x) — (2025).
 
-13. "Glass-Fiber-Reinforced Epoxy Composite Leaf Spring for Light Vehicles: FEA, Prototype Fabrication and Experimental Validation" — Bansode, S. S., & Mirza, M. M. (2026) — [Click Here](https://zenodo.org/records/19129957)
+13. [Glass-Fiber-Reinforced Epoxy Composite Leaf Spring for Light Vehicles: FEA, Prototype Fabrication and Experimental Validation](https://zenodo.org/records/19129957) — Bansode, S. S., & Mirza, M. M. (2026).
 
-14. "Vehicle-dynamic Load and Torque Characteristics of a Front Transverse Composite Leaf Spring for a Light Commercial Vehicle" — Cho, S.-H., Park, G.-S., Jeon, J.-H., & Chu, W.-S. (2026) — [Click Here](https://www.jkspe.or.kr/journal/view.php?number=7275)
+14. [Vehicle-dynamic Load and Torque Characteristics of a Front Transverse Composite Leaf Spring for a Light Commercial Vehicle](https://www.jkspe.or.kr/journal/view.php?number=7275) — Cho, S.-H., Park, G.-S., Jeon, J.-H., & Chu, W.-S. (2026).
 
-15. "Analysis of glass fiber-reinforced composite leaf springs in a light commercial vehicle" — (2024) — [Click Here](https://pmc.ncbi.nlm.nih.gov/articles/PMC11362278/)
+15. [Analysis of glass fiber-reinforced composite leaf springs in a light commercial vehicle](https://pmc.ncbi.nlm.nih.gov/articles/PMC11362278/) — (2024).
 
-### Additional Research Topics & Paper Sources
+### <img src="https://api.iconify.design/lucide/book-open.svg?color=%232563eb" width="26" height="26" alt="" /> Additional Research Topics & Paper Sources
 
-- [SAE Mobilus — Automotive Research](https://saemobilus.sae.org/)
-- [IEEE Xplore — Transportation & Vehicle Research](https://ieeexplore.ieee.org/)
-- [ScienceDirect — Automotive & Transportation Research](https://www.sciencedirect.com/)
-- [SpringerLink — Automotive Engineering](https://link.springer.com/)
-- [MDPI — Automotive & Transportation Research](https://www.mdpi.com/)
-- [Google Scholar](https://scholar.google.com/)
-- [Semantic Scholar](https://www.semanticscholar.org/)
-- [CORE — Open Access Research](https://core.ac.uk/)
-- [DOAJ — Directory of Open Access Journals](https://doaj.org/)
-- [arXiv](https://arxiv.org/)
+- [SAE Mobilus — Automotive Research](https://saemobilus.sae.org/) — Research discovery platform for technical papers and scholarly literature.
+- [NHTSA Crash Test Database API & Reference Guides](https://nrd.api.nhtsa.dot.gov/) — API documentation and test-reference guides for vehicle, biomechanics, component, and crash-avoidance test data.
+- [IEEE Xplore — Transportation & Vehicle Research](https://ieeexplore.ieee.org/) — Research discovery platform for technical papers and scholarly literature.
+- [ScienceDirect — Automotive & Transportation Research](https://www.sciencedirect.com/) — Research discovery platform for technical papers and scholarly literature.
+- [SpringerLink — Automotive Engineering](https://link.springer.com/) — Research discovery platform for technical papers and scholarly literature.
+- [MDPI — Automotive & Transportation Research](https://www.mdpi.com/) — Research discovery platform for technical papers and scholarly literature.
+- [Google Scholar](https://scholar.google.com/) — Research discovery platform for technical papers and scholarly literature.
+- [Semantic Scholar](https://www.semanticscholar.org/) — Research discovery platform for technical papers and scholarly literature.
+- [CORE — Open Access Research](https://core.ac.uk/) — Research discovery platform for technical papers and scholarly literature.
+- [DOAJ — Directory of Open Access Journals](https://doaj.org/) — Research discovery platform for technical papers and scholarly literature.
+- [arXiv](https://arxiv.org/) — Research discovery platform for technical papers and scholarly literature.
 
-## 🏢 Organizations
+[⬆️ Back to Top](#awesome-automotive-engineering-resources)
+
+</details>
+
+## <img src="https://api.iconify.design/lucide/building-2.svg?color=%232563eb" width="28" height="28" alt="" /> Organizations
+
+<details>
+<summary><strong>Browse organizations and standards bodies</strong> — expand</summary>
+
 
 > Professional organizations, research institutes, regulatory bodies, standards organizations, and industry associations relevant to automobile engineering, mobility, transportation, vehicle safety, electrification, autonomous driving, and automotive technology.
 
-### Society of Automotive Engineers (SAE) International
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Society of Automotive Engineers (SAE) International
 
 A global professional organization focused on advancing mobility engineering. SAE develops technical standards and recommended practices, publishes technical literature, and provides education, conferences, and professional development for engineers and mobility professionals.
 
@@ -2408,7 +2539,7 @@ Key activities:
 
 Website: [SAE International](https://www.sae.org/)
 
-### Fédération Internationale de l'Automobile (FIA)
+### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Fédération Internationale de l'Automobile (FIA)
 
 A global federation representing motoring organizations and motor sport participants. FIA works across motor sport and mobility, with a focus on safety, sustainability, accessibility, and international regulations.
 
@@ -2422,7 +2553,7 @@ Key activities:
 
 Website: [FIA](https://www.fia.com/)
 
-### Automotive Research Association of India (ARAI)
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Research Association of India (ARAI)
 
 India's premier automotive research, testing, certification, and engineering organization. ARAI works across vehicle engineering, safety, emissions, powertrain, materials, NVH, intelligent vehicles, green mobility, and homologation.
 
@@ -2439,7 +2570,7 @@ Key activities:
 
 Website: [ARAI](https://www.araiindia.com/)
 
-### Institute of Transportation Engineers (ITE)
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Institute of Transportation Engineers (ITE)
 
 An international professional organization for transportation engineers, planners, researchers, educators, technologists, and other transportation professionals.
 
@@ -2454,7 +2585,7 @@ Key activities:
 
 Website: [ITE](https://www.ite.org/)
 
-### International Organization for Standardization (ISO)
+### <img src="https://api.iconify.design/lucide/users.svg?color=%232563eb" width="26" height="26" alt="" /> International Organization for Standardization (ISO)
 
 An international standards organization that develops standards across many industries, including automotive engineering, vehicle safety, functional safety, cybersecurity, quality management, road vehicles, and intelligent transport systems.
 
@@ -2469,7 +2600,7 @@ Relevant automotive standards include:
 
 Website: [ISO](https://www.iso.org/)
 
-### National Highway Traffic Safety Administration (NHTSA)
+### <img src="https://api.iconify.design/lucide/shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> National Highway Traffic Safety Administration (NHTSA)
 
 A U.S. government agency responsible for vehicle and road-user safety. NHTSA conducts research, develops safety regulations, investigates vehicle safety issues, and provides vehicle and crash-safety information.
 
@@ -2485,7 +2616,7 @@ Key areas:
 
 Website: [NHTSA](https://www.nhtsa.gov/)
 
-### United Nations Economic Commission for Europe (UNECE) WP.29
+### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> United Nations Economic Commission for Europe (UNECE) WP.29
 
 The World Forum for Harmonization of Vehicle Regulations (WP.29) is an international regulatory forum responsible for developing and maintaining harmonized technical regulations for vehicles, their systems, and components.
 
@@ -2502,43 +2633,43 @@ Key areas:
 
 Website: [UNECE WP.29 – Vehicle Regulations](https://unece.org/transport/vehicle-regulations)
 
-### International Organization for Motor Vehicle Manufacturers (OICA)
+### <img src="https://api.iconify.design/lucide/users.svg?color=%232563eb" width="26" height="26" alt="" /> International Organization for Motor Vehicle Manufacturers (OICA)
 
 An international association representing vehicle manufacturers and supporting cooperation on automotive industry issues, technical regulations, statistics, and global vehicle production.
 
 Website: [OICA](https://oica.net/)
 
-### European Automobile Manufacturers' Association (ACEA)
+### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> European Automobile Manufacturers' Association (ACEA)
 
 Represents major automobile, truck, bus, and van manufacturers in Europe and provides industry information, policy analysis, statistics, and technical perspectives on mobility.
 
 Website: [ACEA](https://www.acea.auto/)
 
-### Japan Automobile Manufacturers Association (JAMA)
+### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Japan Automobile Manufacturers Association (JAMA)
 
 An industry association representing Japanese automobile manufacturers and promoting the development of the automotive industry, mobility, safety, environmental technologies, and international cooperation.
 
 Website: [JAMA](https://www.jama.or.jp/)
 
-### China Association of Automobile Manufacturers (CAAM)
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> China Association of Automobile Manufacturers (CAAM)
 
 A major Chinese automotive industry association representing vehicle manufacturers, suppliers, and related organizations.
 
-Website: [CAAM](https://www.caam.org.cn/)
+Website: [CAAM](https://en.caam.org.cn/Index/index.html)
 
-### Society of Indian Automobile Manufacturers (SIAM)
+### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Society of Indian Automobile Manufacturers (SIAM)
 
 The principal association representing automobile manufacturers in India. SIAM works on policy, standards, technology, sustainability, safety, mobility, and automotive industry development.
 
 Website: [SIAM](https://www.siam.in/)
 
-### Automotive Component Manufacturers Association of India (ACMA)
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Component Manufacturers Association of India (ACMA)
 
 Represents India's automotive component manufacturing industry and supports technology development, quality, exports, innovation, and industry collaboration.
 
 Website: [ACMA](https://www.acma.in/)
 
-### International Council on Clean Transportation (ICCT)
+### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> International Council on Clean Transportation (ICCT)
 
 An independent research organization focused on reducing emissions and improving the environmental performance of transportation.
 
@@ -2553,7 +2684,7 @@ Key areas:
 
 Website: [ICCT](https://theicct.org/)
 
-### Insurance Institute for Highway Safety (IIHS)
+### <img src="https://api.iconify.design/lucide/shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> Insurance Institute for Highway Safety (IIHS)
 
 An independent U.S. organization conducting research and testing focused on reducing deaths, injuries, and property damage caused by motor vehicle crashes.
 
@@ -2567,7 +2698,7 @@ Key areas:
 
 Website: [IIHS](https://www.iihs.org/)
 
-### Euro NCAP
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Euro NCAP
 
 A European vehicle safety assessment organization that evaluates the safety performance of new vehicles through independent testing and safety ratings.
 
@@ -2582,25 +2713,25 @@ Key areas:
 
 Website: [Euro NCAP](https://www.euroncap.com/)
 
-### National Renewable Energy Laboratory (NREL)
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> National Renewable Energy Laboratory (NREL)
 
 A U.S. Department of Energy national laboratory conducting research in renewable energy, transportation, energy systems, batteries, electric vehicles, and advanced mobility technologies.
 
 Website: [NREL](https://www.nrel.gov/)
 
-### Argonne National Laboratory
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Argonne National Laboratory
 
 A U.S. Department of Energy national laboratory with significant research in batteries, electric vehicles, transportation technologies, energy systems, materials, and vehicle modeling.
 
 Website: [Argonne National Laboratory](https://www.anl.gov/)
 
-### U.S. Department of Energy – Vehicle Technologies Office (VTO)
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> U.S. Department of Energy – Vehicle Technologies Office (VTO)
 
 A U.S. Department of Energy program supporting research and development in advanced vehicle technologies, including batteries, electric motors, power electronics, lightweight materials, and advanced engines.
 
 Website: [DOE Vehicle Technologies Office](https://www.energy.gov/eere/vehicles/vehicle-technologies-office)
 
-### Automotive Open System Architecture (AUTOSAR)
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Automotive Open System Architecture (AUTOSAR)
 
 A worldwide development partnership that establishes standardized software architectures and interfaces for automotive electronic control systems.
 
@@ -2616,7 +2747,7 @@ Key areas:
 
 Website: [AUTOSAR](https://www.autosar.org/)
 
-### CAN in Automation (CiA)
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> CAN in Automation (CiA)
 
 An international users' and manufacturers' group supporting Controller Area Network (CAN) technology and CAN-based communication systems.
 
@@ -2631,7 +2762,7 @@ Key areas:
 
 Website: [CAN in Automation](https://www.can-cia.org/)
 
-### Association for Standardization of Automation and Measuring Systems (ASAM)
+### <img src="https://api.iconify.design/lucide/shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> Association for Standardization of Automation and Measuring Systems (ASAM)
 
 An international organization developing standards for automotive development, testing, simulation, measurement, calibration, and data exchange.
 
@@ -2650,7 +2781,7 @@ Key areas:
 
 Website: [ASAM](https://www.asam.net/)
 
-### COVESA
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> COVESA
 
 An open technology alliance focused on connected vehicles, vehicle data, software-defined vehicles, and mobility ecosystems.
 
@@ -2665,7 +2796,7 @@ Key areas:
 
 Website: [COVESA](https://covesa.global/)
 
-### 5G Automotive Association (5GAA)
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> 5G Automotive Association (5GAA)
 
 A global cross-industry organization working on connected mobility and cellular vehicle-to-everything (C-V2X) technologies.
 
@@ -2679,7 +2810,7 @@ Key areas:
 
 Website: [5GAA](https://5gaa.org/)
 
-### Open Alliance
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Open Alliance
 
 An industry alliance focused on automotive Ethernet interoperability and the development of automotive Ethernet technologies.
 
@@ -2692,7 +2823,7 @@ Key areas:
 
 Website: [OPEN Alliance](https://opensig.org/)
 
-### Eclipse Foundation – Automotive & Mobility
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Eclipse Foundation – Automotive & Mobility
 
 An open-source ecosystem supporting automotive and mobility software, including software-defined vehicles, embedded systems, vehicle connectivity, and cloud-native automotive technologies.
 
@@ -2706,9 +2837,9 @@ Key projects include:
 - Eclipse OpenSOVD
 - Eclipse Kanto
 
-Website: [Eclipse Foundation – Automotive & Mobility](https://www.eclipse.org/collaborations/working-groups/automotive/)
+Website: [Eclipse Foundation – Automotive & Mobility](https://www.eclipse.org/topics/automotive-and-mobility/)
 
-### Linux Foundation Automotive
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Linux Foundation Automotive
 
 An open-source ecosystem supporting Linux-based automotive software and collaborative development of automotive technologies.
 
@@ -2723,7 +2854,7 @@ Key areas:
 
 Website: [Linux Foundation Automotive](https://www.automotivelinux.org/)
 
-### Open Charge Alliance (OCA)
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Open Charge Alliance (OCA)
 
 An international alliance supporting open standards for electric vehicle charging infrastructure.
 
@@ -2737,7 +2868,7 @@ Key areas:
 
 Website: [Open Charge Alliance](https://www.openchargealliance.org/)
 
-### CharIN
+### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> CharIN
 
 An international association promoting interoperability and standardization of electric vehicle charging systems.
 
@@ -2751,25 +2882,27 @@ Key areas:
 
 Website: [CharIN](https://www.charin.global/)
 
-### International Electrotechnical Commission (IEC)
+### <img src="https://api.iconify.design/lucide/battery-charging.svg?color=%232563eb" width="26" height="26" alt="" /> International Electrotechnical Commission (IEC)
 
 An international standards organization responsible for standards covering electrical, electronic, and related technologies, including many areas relevant to electric vehicles, charging systems, batteries, and automotive electronics.
 
 Website: [IEC](https://www.iec.ch/)
 
-### Other Standards & Industry Bodies
+### <img src="https://api.iconify.design/lucide/shield-check.svg?color=%232563eb" width="26" height="26" alt="" /> Other Standards & Industry Bodies
 
-- [AUTOSAR](https://www.autosar.org/) — see [Automotive Electronics & Embedded Systems](#-automotive-electronics--embedded-systems)
-- [CAN in Automation (CiA)](https://www.can-cia.org/) — see [Automotive Electronics & Embedded Systems](#-automotive-electronics--embedded-systems)
-- [ASAM](https://www.asam.net/) — see [Testing, Simulation & Validation](#-functional-safety--cybersecurity-and-testing-simulation--validation)
-- [5GAA](https://5gaa.org/) — see [Connected Vehicles, V2X & Software-Defined Vehicles](#-connected-vehicles-v2x--software-defined-vehicles)
-- [COVESA](https://covesa.global/) — see [Connected Vehicles, V2X & Software-Defined Vehicles](#-connected-vehicles-v2x--software-defined-vehicles)
-- [UNECE WP.29](https://unece.org/transport/vehicle-regulations) — see [Functional Safety & Cybersecurity](#-functional-safety--cybersecurity)
-- [OPEN Alliance](https://opensig.org/) — see [Connected Vehicles, V2X & Software-Defined Vehicles](#-connected-vehicles-v2x--software-defined-vehicles)
-- [Open Charge Alliance](https://www.openchargealliance.org/) — see [Electrification (EV, Batteries & BMS)](#-electrification-ev-batteries--bms)
-- [CharIN](https://www.charin.global/) — see [Electrification (EV, Batteries & BMS)](#-electrification-ev-batteries--bms)
+- [AUTOSAR](https://www.autosar.org/) — see [Automotive Electronics & Embedded Systems](#automotive-electronics--embedded-systems)
+- [CAN in Automation (CiA)](https://www.can-cia.org/) — see [Automotive Electronics & Embedded Systems](#automotive-electronics--embedded-systems)
+- [ASAM](https://www.asam.net/) — see [Testing, Simulation & Validation](#functional-safety--cybersecurity-and-testing-simulation--validation)
+- [5GAA](https://5gaa.org/) — see [Connected Vehicles, V2X & Software-Defined Vehicles](#connected-vehicles-v2x--software-defined-vehicles)
+- [COVESA](https://covesa.global/) — see [Connected Vehicles, V2X & Software-Defined Vehicles](#connected-vehicles-v2x--software-defined-vehicles)
+- [UNECE WP.29](https://unece.org/transport/vehicle-regulations) — see [Functional Safety & Cybersecurity](#functional-safety--cybersecurity)
+- [OPEN Alliance](https://opensig.org/) — see [Connected Vehicles, V2X & Software-Defined Vehicles](#connected-vehicles-v2x--software-defined-vehicles)
+- [Open Charge Alliance](https://www.openchargealliance.org/) — see [Electrification (EV, Batteries & BMS)](#electrification-ev-batteries--bms)
+- [CharIN](https://www.charin.global/) — see [Electrification (EV, Batteries & BMS)](#electrification-ev-batteries--bms)
 
-## 🏁 Motorsport & Competitions
+</details>
+
+## <img src="https://api.iconify.design/lucide/flag.svg?color=%232563eb" width="28" height="28" alt="" /> Motorsport & Competitions
 
 > Student competitions, professional motorsport series, engineering challenges, and communities where automotive and motorsport engineering skills can be applied in practice.
 
@@ -2794,11 +2927,11 @@ Website: [IEC](https://www.iec.ch/)
 - [/r/FSAE](https://www.reddit.com/r/FSAE/) — Community for Formula SAE students, engineers, and teams.
 - [/r/RaceEngineering](https://www.reddit.com/r/RaceEngineering/) — Community focused on race engineering and motorsport technology.
 
-## 👷 Jobs & Careers
+## <img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%232563eb" width="28" height="28" alt="" /> Jobs & Careers
 
 > Common career paths in automotive engineering and related mobility industries. Salary ranges vary significantly by country, location, experience, specialization, employer, and industry segment; use current job listings and salary data when evaluating compensation.
 
-### Engineering & Technical Roles
+### <img src="https://api.iconify.design/lucide/users.svg?color=%232563eb" width="26" height="26" alt="" /> Engineering & Technical Roles
 
 01. **Automotive Design Engineer** — Designs automotive components, systems, and subsystems using CAD, engineering analysis, and design-for-manufacturing principles.
 
@@ -2856,7 +2989,7 @@ Website: [IEC](https://www.iec.ch/)
 
 28. **Automotive Homologation Engineer** — Ensures vehicles and components comply with applicable regulatory and type-approval requirements.
 
-### Management, Commercial & Operations Roles
+### <img src="https://api.iconify.design/lucide/users.svg?color=%232563eb" width="26" height="26" alt="" /> Management, Commercial & Operations Roles
 
 29. **Automotive Project Manager** — Plans and manages automotive development projects, budgets, timelines, resources, risks, and deliverables.
 
@@ -2872,7 +3005,7 @@ Website: [IEC](https://www.iec.ch/)
 
 35. **Automotive Sales Manager** — Manages vehicle sales operations, dealerships, sales teams, customer relationships, and commercial targets.
 
-### Motorsport & Specialized Roles
+### <img src="https://api.iconify.design/lucide/users.svg?color=%232563eb" width="26" height="26" alt="" /> Motorsport & Specialized Roles
 
 36. **Race Engineer** — Works with drivers and engineering teams to optimize vehicle setup, performance, strategy, and race data.
 
@@ -2884,7 +3017,7 @@ Website: [IEC](https://www.iec.ch/)
 
 40. **Motorsport Powertrain Engineer** — Develops and optimizes racing engines, electric powertrains, energy systems, and control strategies.
 
-### Resources to Find Jobs in Automotive Engineering
+### <img src="https://api.iconify.design/lucide/users.svg?color=%232563eb" width="26" height="26" alt="" /> Resources to Find Jobs in Automotive Engineering
 
 #### India
 
@@ -2910,7 +3043,7 @@ Website: [IEC](https://www.iec.ch/)
 - [Motorsport Jobs](https://www.motorsportjobs.com/) — Jobs and careers across motorsport and racing.
 - [FIA Careers](https://www.fia.com/) — Career opportunities with the Fédération Internationale de l'Automobile.
 
-## 🔭 Future Scope
+## <img src="https://api.iconify.design/lucide/telescope.svg?color=%232563eb" width="28" height="28" alt="" /> Future Scope
 
 > Automotive engineering is rapidly evolving as vehicles become increasingly electrified, connected, software-defined, automated, and data-driven. Some of the major areas shaping the future of automotive engineering include:
 
@@ -2942,7 +3075,7 @@ Website: [IEC](https://www.iec.ch/)
 
 14. **Digital Engineering & Virtual Validation** — Simulation, digital twins, model-based systems engineering, hardware-in-the-loop, software-in-the-loop, scenario simulation, and virtual testing are reducing development time and enabling increasingly complex vehicle systems to be validated before physical testing.
 
-### Sources to Learn More About the Future of Automotive Engineering
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Sources to Learn More About the Future of Automotive Engineering
 
 - [SAE International](https://www.sae.org/) — Mobility engineering standards, research, publications, events, and technology resources.
 - [IEEE Spectrum – Transportation](https://spectrum.ieee.org/transportation) — Coverage of emerging technologies in transportation and mobility.
@@ -2955,88 +3088,44 @@ Website: [IEC](https://www.iec.ch/)
 - [COVESA](https://covesa.global/) — Open technologies for connected vehicles and software-defined vehicles.
 - [Eclipse SDV](https://sdv.eclipse.org/) — Open-source software-defined vehicle ecosystem and projects.
 
-## 🤝 Contributing
+[⬆️ Back to Top](#awesome-automotive-engineering-resources)
 
-Contributions are welcome! Awesome Automotive is a community-driven collection of resources, tools, technologies, and projects related to the automotive industry. Your contributions help keep this repository useful, accurate, and up to date.
+## <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="28" height="28" alt="" /> Contributing
 
-If you know a valuable resource that belongs here, feel free to contribute.
+Contributions are welcome. Help improve this collection by adding useful resources, correcting information, reporting broken links, or suggesting better ways to organize the directory.
 
-### How to Contribute
+**New contributors:** start with the [Contribution Guide](CONTRIBUTING.md) for resource criteria, formatting standards, link checks, and the pull request process.
 
-1. **Fork** this repository.
-2. **Create a new branch** for your contribution.
-3. **Add your resource** under the most relevant category.
-4. **Follow the existing Markdown format** and maintain consistent formatting.
-5. **Verify your links** to ensure they are accessible and point to the correct resources.
-6. **Submit a Pull Request** with a clear description of what you are adding and why it is useful.
+[Open an issue](https://github.com/ajay-bhojani/Awesome-Automotive/issues) · [Read the contribution guide](CONTRIBUTING.md) · [Browse pull requests](https://github.com/ajay-bhojani/Awesome-Automotive/pulls)
 
-### Contribution Guidelines
+## <img src="https://api.iconify.design/lucide/settings-2.svg?color=%232563eb" width="28" height="28" alt="" /> Maintenance
 
-Before submitting a contribution, please make sure:
+The collection is maintained through periodic link verification, duplicate checks, resource review, and community feedback. If you find an outdated entry, please [report it](https://github.com/ajay-bhojani/Awesome-Automotive/issues).
 
-- The resource is relevant to the automotive industry.
-- The link is active, publicly accessible, and points to the intended destination.
-- The resource is not already listed in the repository.
-- The description is concise, informative, and easy to understand.
-- The resource is placed in the appropriate category.
-- The submission follows the existing repository structure and formatting.
+## <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="28" height="28" alt="" /> Reporting Issues & Suggesting Resources
 
-Please contribute high-quality resources that provide genuine value to developers, engineers, researchers, students, and automotive enthusiasts.
+When reporting a problem, include the resource name, URL, relevant category, and a short explanation. Suggestions for tools, datasets, research, standards, and learning material are especially welcome.
 
 ---
 
-## 🧹 Maintenance
+<div align="center">
 
-Maintaining the quality and reliability of this repository is a continuous process.
 
-To keep Awesome Automotive useful for everyone, the repository follows these maintenance practices:
 
-- **Link Verification:** Resources are periodically reviewed to identify broken, outdated, or inaccessible links.
-- **Content Quality:** Entries are checked for relevance, accuracy, and usefulness.
-- **Duplicate Prevention:** Duplicate resources are removed to keep the collection organized.
-- **Category Management:** Resources are grouped into relevant categories for easier navigation.
-- **Community Contributions:** Suggestions, corrections, and improvements from contributors are encouraged.
-- **Continuous Updates:** New technologies, tools, research, and industry developments are added as they become relevant.
+### <img src="https://api.iconify.design/lucide/car-front.svg?color=%232563eb" width="26" height="26" alt="" /> Built for the people engineering the future of mobility.
 
-If you discover a broken link, outdated information, or an incorrectly categorized resource, please open an issue or submit a pull request.
+A community-maintained directory for learning, building, testing, and researching automotive technology.
 
----
+[![GitHub Stars](https://img.shields.io/github/stars/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=181717)](https://github.com/ajay-bhojani/Awesome-Automotive)
+[![Contribute](https://img.shields.io/badge/Contribute-Guide-238636?style=for-the-badge&logo=github)](CONTRIBUTING.md)
+[![Issues](https://img.shields.io/github/issues/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github)](https://github.com/ajay-bhojani/Awesome-Automotive/issues)
 
-## Reporting Issues & Suggesting Resources
+**Connect with the maintainer**
 
-Found something missing? Have a suggestion to improve the repository?
+[GitHub](https://github.com/ajay-bhojani) · [Twitter / X](https://twitter.com/AjayBhojaniAB) · [LinkedIn](https://www.linkedin.com/in/AjayBhojaniAB/) · [Telegram](https://t.me/Ajay_Bhojani) · [Website](https://ajaybhojaniab.cv) · [Email](mailto:bhojaniajay2001@gmail.com)
 
-You can help by:
+<sub>Maintained with care by <a href="https://ajaybhojaniab.cv">Ajay Bhojani AB</a>. Contributions from the community are always appreciated.</sub>
 
-- Reporting broken or outdated links.
-- Suggesting useful automotive tools, platforms, and technologies.
-- Recommending research papers, technical documentation, and learning resources.
-- Identifying duplicate entries or incorrect categorization.
-- Sharing feedback on how the repository can be improved.
+[<img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/arrow-up.svg" width="14" height="14" alt="" /> Back to top](#awesome-automotive-engineering-resources)
 
-When opening an issue, provide the resource name, its URL, the relevant category, and a short explanation.
-
----
-
-## Conclusion 
-
-**Awesome Automotive** aims to become a useful, community-maintained directory of resources covering the evolving automotive ecosystem.
-
-From automotive engineering and vehicle technologies to electric mobility, autonomous driving, software-defined vehicles, connected cars, and industry research, this repository brings valuable resources together in one place.
-
-Whether you are a developer, engineer, researcher, student, or automotive enthusiast, your contributions can help make this collection better.
-
-If you find this repository useful, consider giving it a **star**, sharing it with others, and contributing resources that can benefit the community.
-
-### Connect with the Maintainer
-
-Have questions, suggestions, or ideas? Feel free to connect.
-
-- **GitHub:** [@ajay-bhojani](https://github.com/ajay-bhojani)
-- **Twitter / X:** [@AjayBhojaniAB](https://twitter.com/AjayBhojaniAB)
-- **Telegram:** [@Ajay_Bhojani](https://t.me/Ajay_Bhojani)
-- **Email:** [bhojaniajay2001@gmail.com](mailto:bhojaniajay2001@gmail.com)
-
----
-
-*Maintained with care by [Ajay Bhojani AB](https://ajaybhojaniab.cv). Contributions from the community are always appreciated.*
+</div>
