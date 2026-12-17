@@ -9,6 +9,13 @@ on:
   schedule:
     - cron: "0 6 * * 1"
 
+permissions:
+  contents: read
+
+concurrency:
+  group: link-check-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   link-checker:
     name: Check Markdown Links
@@ -24,6 +31,10 @@ jobs:
           args: >
             --verbose
             --no-progress
+            --max-retries 3
+            --retry-wait-time 2
+            --timeout 30
+            --max-concurrency 8
             './**/*.md'
           fail: true
           jobSummary: true
