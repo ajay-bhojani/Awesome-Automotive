@@ -499,7 +499,7 @@ Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers
 
 - [Elektrobit](https://www.elektrobit.com/) — automotive embedded software technologies covering AUTOSAR, ECU software, operating systems, cybersecurity, and software-defined vehicle development.
 
-- [NXP Automotive](https://www.nxp.com/applications/automotive:SECURE-CONNECTED-VEHICLE) — semiconductor and embedded-system resources covering automotive microcontrollers, processors, networking, radar, electrification, and vehicle architectures.
+- [NXP Automotive](https://www.nxp.com/applications/automotive%3ASECURE-CONNECTED-VEHICLE) — semiconductor and embedded-system resources covering automotive microcontrollers, processors, networking, radar, electrification, and vehicle architectures.
 
 - [STMicroelectronics Automotive](https://www.st.com/content/st_com/en/solutions/automotive.html) — automotive microcontrollers, sensors, connectivity, power management, embedded processing, and vehicle electronics resources.
 
@@ -1090,7 +1090,7 @@ Covers CAD/CAE/CFD/FEA, vehicle dynamics simulation, ECU and software testing, m
 
 - [dSPACE](https://www.dspace.com/) — automotive development and validation platform covering rapid control prototyping, HIL testing, simulation, ECU testing, and autonomous-driving validation.
 - [Speedgoat](https://www.speedgoat.com/) — real-time simulation and HIL testing platforms integrated with MATLAB and Simulink.
-- [NI Automotive Test](https://www.ni.com/en/solutions/automotive-test.html) — hardware and software platforms for HIL, ECU validation, battery testing, power electronics, and automotive test automation.
+- [NI Automotive Test](https://www.ni.com/en/solutions/transportation.html) — hardware and software platforms for HIL, ECU validation, battery testing, power electronics, and automotive test automation.
 - [Vector](https://www.vector.com/) — automotive development and testing ecosystem covering CAN, LIN, Ethernet, diagnostics, ECU calibration, simulation, and test automation.
 - [ETAS](https://www.etas.com/) — automotive software engineering, testing, measurement, calibration, and cybersecurity solutions.
 - [AVL](https://www.avl.com/) — simulation, testing, powertrain development, vehicle dynamics, ADAS, and electrification engineering solutions.
@@ -1303,7 +1303,7 @@ A collection of engineering, simulation, CAD/CAE, automotive networking, embedde
 
 - [dSPACE](https://www.dspace.com/) — development and validation platform covering rapid control prototyping, HIL testing, ECU validation, and autonomous-driving simulation.
 - [Speedgoat](https://www.speedgoat.com/) — real-time simulation and HIL platforms integrated with MATLAB and Simulink.
-- [NI Automotive](https://www.ni.com/en/solutions/automotive-test.html) — hardware and software solutions for ECU, HIL, battery, power-electronics, and automotive test systems.
+- [NI Automotive](https://www.ni.com/en/solutions/transportation.html) — hardware and software solutions for ECU, HIL, battery, power-electronics, and automotive test systems.
 - [IPG Automotive](https://ipg-automotive.com/) — virtual vehicle development and real-time simulation tools for automotive testing.
 - [ASAM](https://www.asam.net/) — open automotive standards for testing, simulation, measurement, data exchange, and tool interoperability.
 - [ASAM XIL](https://www.asam.net/standards/detail/xil/) — standardized API for connecting test automation systems with simulation and test benches.
