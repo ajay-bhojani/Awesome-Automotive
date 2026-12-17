@@ -22,7 +22,6 @@ A carefully curated collection of resources covering automotive fundamentals, ve
 [![GitHub Stars](https://img.shields.io/github/stars/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=181717)](https://github.com/ajay-bhojani/Awesome-Automotive/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=181717)](https://github.com/ajay-bhojani/Awesome-Automotive/forks)
 [![GitHub Issues](https://img.shields.io/github/issues/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=blue)](https://github.com/ajay-bhojani/Awesome-Automotive/issues)
-[![GitHub License](https://img.shields.io/github/license/ajay-bhojani/Awesome-Automotive?style=for-the-badge)](LICENSE)
 
 [![Twitter](https://img.shields.io/badge/Twitter-Connect-1DA1F2?style=flat&logo=x&logoColor=white)](https://twitter.com/AjayBhojaniAB)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/AjayBhojaniAB/)
