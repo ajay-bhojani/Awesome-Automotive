@@ -38,44 +38,45 @@ A carefully curated collection of resources covering automotive fundamentals, ve
 
 ---
 
-## 📑 Table of Contents
+## 🧭 Explore the Collection
 
-- [Why This List Exists](#-why-this-list-exists) 
-- [📝 Introduction](#-introduction)
-- [🗺️ Automotive Engineering Roadmap](#️-automotive-engineering-roadmap)
-- [🎓 Fundamentals](#-fundamentals)
-  - [Study & Curriculum](#study--curriculum)
-  - [Core Subjects](#core-subjects)
-- [🔧 Mechanical & Vehicle Engineering](#-mechanical--vehicle-engineering)
-- [⚡ Electrification (EV, Batteries & BMS)](#-electrification-ev-batteries--bms)
-- [🔌 Automotive Electronics & Embedded Systems](#-automotive-electronics--embedded-systems)
-- [💻 Automotive Software](#-automotive-software)
-- [🚘 ADAS & Autonomous Driving](#-adas--autonomous-driving)
-- [🌐 Connected Vehicles, V2X & Software-Defined Vehicles](#-connected-vehicles-v2x--software-defined-vehicles)
-- [🛡️ Functional Safety & Cybersecurity](#️-functional-safety--cybersecurity)
-- [🧪 Testing, Simulation & Validation](#-testing-simulation--validation)
-- [🛠️ Tools & Software](#️-tools--software)
-- [📊 Datasets & Open-Source Projects](#-datasets--open-source-projects)
-- [🚧 Practical Project Ideas](#-practical-project-ideas)
-- [📚 Books](#-books)
-- [🎒 Online Courses](#-online-courses)
-- [🌐 Websites](#-websites)
-- [📢 Blogs](#-blogs)
-- [💬 Reddit](#reddit)
-- [❓ Quora](#quora)
-- [📘 Facebook](#facebook)
-- [📸 Instagram](#instagram)
-- [▶️ YouTube Channels](#youtube-channels)
-- [🎤 Podcasts](#-podcasts)
-- [📰 Journals](#-journals)
-- [🔬 Research Papers](#-research-papers)
-- [🏢 Organizations](#-organizations)
-- [🏁 Motorsport & Competitions](#-motorsport--competitions)
-- [👷 Jobs & Careers](#-jobs--careers)
-- [🔭 Future Scope](#-future-scope)
-- [🤝 Contributing](#-contributing)
-- [🧹 Maintenance](#-maintenance)
-- [Conclusion](#conclusion)
+A quick route into the automotive engineering ecosystem. Start with the fundamentals, dive into a specialization, or jump straight to practical tools and research.
+
+| **Learn the discipline** | **Engineer modern vehicles** | **Build, test & research** | **Explore the industry** |
+|:--|:--|:--|:--|
+| [Fundamentals](#-fundamentals)<br>[Mechanical & Vehicle Engineering](#-mechanical--vehicle-engineering)<br>[Electrification & Batteries](#-electrification-ev-batteries--bms)<br>[Automotive Electronics](#-automotive-electronics--embedded-systems) | [Automotive Software](#-automotive-software)<br>[ADAS & Autonomous Driving](#-adas--autonomous-driving)<br>[Connected Vehicles & SDV](#-connected-vehicles-v2x--software-defined-vehicles)<br>[Safety & Cybersecurity](#️-functional-safety--cybersecurity) | [Testing & Simulation](#-testing-simulation--validation)<br>[Tools & Software](#️-tools--software)<br>[Datasets & Open Source](#-datasets--open-source-projects)<br>[Practical Project Ideas](#-practical-project-ideas) | [Books & Courses](#-books)<br>[Websites & Blogs](#-websites)<br>[Journals & Research](#-journals)<br>[Organizations & Careers](#-organizations) |
+
+<details>
+<summary><strong>Full table of contents</strong> — browse every section</summary>
+
+- [Why This List Exists](#-why-this-list-exists)
+- [Introduction](#-introduction)
+- [Automotive Engineering Roadmap](#️-automotive-engineering-roadmap)
+- [Fundamentals](#-fundamentals)
+- [Mechanical & Vehicle Engineering](#-mechanical--vehicle-engineering)
+- [Electrification (EV, Batteries & BMS)](#-electrification-ev-batteries--bms)
+- [Automotive Electronics & Embedded Systems](#-automotive-electronics--embedded-systems)
+- [Automotive Software](#-automotive-software)
+- [ADAS & Autonomous Driving](#-adas--autonomous-driving)
+- [Connected Vehicles, V2X & Software-Defined Vehicles](#-connected-vehicles-v2x--software-defined-vehicles)
+- [Functional Safety & Cybersecurity](#️-functional-safety--cybersecurity)
+- [Testing, Simulation & Validation](#-testing-simulation--validation)
+- [Tools & Software](#️-tools--software)
+- [Datasets & Open-Source Projects](#-datasets--open-source-projects)
+- [Practical Project Ideas](#-practical-project-ideas)
+- [Books](#-books) · [Online Courses](#-online-courses)
+- [Websites](#-websites) · [Blogs](#-blogs)
+- [Reddit](#reddit) · [Quora](#quora) · [Facebook](#facebook) · [Instagram](#instagram) · [YouTube](#youtube-channels)
+- [Podcasts](#-podcasts) · [Journals](#-journals) · [Research Papers](#-research-papers)
+- [Organizations](#-organizations) · [Motorsport & Competitions](#-motorsport--competitions)
+- [Jobs & Careers](#-jobs--careers) · [Future Scope](#-future-scope)
+- [Contributing](#-contributing) · [Maintenance](#-maintenance) · [Conclusion](#conclusion)
+
+</details>
+
+> **Navigation tip:** Use the section links above to jump directly to a topic. Resource lists are grouped by engineering domain so you can browse without scanning one uninterrupted wall of links.
+
+---
 
 ## 🎯 Why This List Exists
 
