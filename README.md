@@ -1756,13 +1756,10 @@ Sources to find more online courses in automobile engineering:
 62. [EVLease.net](https://evlease.net/) — Electric car lease, UK salary sacrifice and EV loan comparison across 14 countries by effective monthly cost, with each country's EV company-car tax rule and an open CC BY 4.0 dataset
 63. [TireHow](https://www.tirehow.com/) — Free tire-size and wheel-offset calculators for comparing nominal dimensions and estimating wheel-position and backspacing changes.
 
-<details>
-<summary><strong><img src="https://api.iconify.design/lucide/newspaper.svg?color=%232563eb" width="18" height="18" alt="" /> Blogs</strong> — open directory</summary>
-
-<details>
-<summary><strong><img src="https://api.iconify.design/lucide/newspaper.svg?color=%232563eb" width="18" height="18" alt="" /> Blogs</strong> — Browse directory</summary>
-
 ## <img src="https://api.iconify.design/lucide/newspaper.svg?color=%232563eb" width="28" height="28" alt="" /> Blogs
+
+<details>
+<summary><strong>Browse the blogs directory</strong> — expand</summary>
 
 
 
@@ -1801,15 +1798,10 @@ Sources for more automotive blogs:
 - [Blogarama — Automobile Engineering Blogs](https://www.blogarama.com/tag/automobile-engineering) — Automotive news, reviews, technology coverage, and industry commentary.
 
 </details>
-<details>
-<summary><strong><img src="https://cdn.simpleicons.org/reddit/FF4500" width="18" height="18" alt="Reddit" /> Reddit</strong> — open directory</summary>
-
-</details>
-
-<details>
-<summary><strong><img src="https://api.iconify.design/lucide/reddit.svg?color=%232563eb" width="18" height="18" alt="" /> Reddit</strong> — Browse directory</summary>
-
 ## <img src="https://cdn.simpleicons.org/reddit/FF4500" width="22" height="22" alt="" /> Reddit
+
+<details>
+<summary><strong>Browse the reddit directory</strong> — expand</summary>
 
 
 > 30 subreddits related to automobile engineering, automotive technology, vehicle development, motorsports, and car engineering:
@@ -1854,15 +1846,10 @@ Sources for more automotive and engineering subreddits:
 
 </details>
 
-<details>
-<summary><strong><img src="https://cdn.simpleicons.org/quora/B92B27" width="18" height="18" alt="Quora" /> Quora</strong> — open directory</summary>
-
-</details>
-
-<details>
-<summary><strong><img src="https://api.iconify.design/lucide/messages-square.svg?color=%232563eb" width="18" height="18" alt="" /> Quora</strong> — Browse directory</summary>
-
 ## <img src="https://cdn.simpleicons.org/quora/B92B27" width="22" height="22" alt="" /> Quora
+
+<details>
+<summary><strong>Browse the quora directory</strong> — expand</summary>
 
 
 > 20 Quora topics related to automobile engineering:
@@ -1899,15 +1886,10 @@ Sources for more Quora topics:
 
 </details>
 
-<details>
-<summary><strong><img src="https://cdn.simpleicons.org/facebook/0866FF" width="18" height="18" alt="Facebook" /> Facebook</strong> — open directory</summary>
-
-</details>
-
-<details>
-<summary><strong><img src="https://api.iconify.design/lucide/facebook.svg?color=%232563eb" width="18" height="18" alt="" /> Facebook</strong> — Browse directory</summary>
-
 ## <img src="https://cdn.simpleicons.org/facebook/0866FF" width="22" height="22" alt="" /> Facebook
+
+<details>
+<summary><strong>Browse the facebook directory</strong> — expand</summary>
 
 
 > 30 Facebook pages and groups related to automobile engineering:
@@ -1955,15 +1937,10 @@ Sources for more Facebook pages and groups:
 
 </details>
 
-<details>
-<summary><strong><img src="https://cdn.simpleicons.org/instagram/E4405F" width="18" height="18" alt="Instagram" /> Instagram</strong> — open directory</summary>
-
-</details>
-
-<details>
-<summary><strong><img src="https://api.iconify.design/lucide/instagram.svg?color=%232563eb" width="18" height="18" alt="" /> Instagram</strong> — Browse directory</summary>
-
 ## <img src="https://cdn.simpleicons.org/instagram/E4405F" width="22" height="22" alt="" /> Instagram
+
+<details>
+<summary><strong>Browse the instagram directory</strong> — expand</summary>
 
 
 > 85 Instagram accounts related to automobile engineering:
@@ -2063,8 +2040,6 @@ Sources for more automotive and engineering Instagram accounts:
 - [SAE International](https://www.sae.org/) — Account sharing automotive, engineering, or mobility content.
 - [Automotive World](https://www.automotiveworld.com/) — Account sharing automotive, engineering, or mobility content.
 
-
-</details>
 
 </details>
 
