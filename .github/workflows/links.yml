@@ -28,6 +28,8 @@ jobs:
       - name: Check links with Lychee
         uses: lycheeverse/lychee-action@v2
         with:
+          # Accept 403/429 because some legitimate sites block automated clients or rate-limit requests.
+          # Keep 404, 5xx, TLS, and network failures blocking so broken resources are not hidden.
           args: >
             --verbose
             --no-progress
@@ -36,8 +38,6 @@ jobs:
             --timeout 30
             --max-redirects 10
             --max-concurrency 8
-            # Some legitimate sites block automated clients or rate-limit requests.
-            # Accept only those access-control responses; 404/5xx/TLS/network errors still fail.
             --accept '200..=299, 403, 429'
             './**/*.md'
           fail: true
