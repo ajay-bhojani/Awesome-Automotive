@@ -17,8 +17,6 @@ Explore vehicle systems, electrification, embedded software, intelligent mobilit
 [![GitHub Forks](https://img.shields.io/github/forks/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=181717)](https://github.com/ajay-bhojani/Awesome-Automotive/forks)
 [![GitHub Issues](https://img.shields.io/github/issues/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=blue)](https://github.com/ajay-bhojani/Awesome-Automotive/issues)
 ![License](https://img.shields.io/badge/license-not%20specified-lightgrey?style=for-the-badge)
-[![Awesome List](https://img.shields.io/badge/Awesome-List-ff69b4?style=for-the-badge)](https://awesome.re/)
-
 [![Twitter](https://img.shields.io/badge/Twitter-Connect-1DA1F2?style=flat&logo=x&logoColor=white)](https://twitter.com/AjayBhojaniAB)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/AjayBhojaniAB/)
 [![Telegram](https://img.shields.io/badge/Telegram-Connect-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/Ajay_Bhojani)
@@ -88,21 +86,12 @@ A rough learning path through the field — not strictly linear, but a useful me
 <a id="roadmap"></a>
 ```mermaid
 flowchart TD
-    A[Foundations<br/>Math · Physics · Materials] --> B[Mechanical & Vehicle Systems]
-    B --> C[Vehicle Dynamics & Thermodynamics]
-    C --> D[Electrical & Electronic Systems]
-    D --> E[Embedded Systems & Vehicle Networks]
-    E --> F[Control Systems & Automotive Software]
-    F --> G[CAD · CAE · Simulation · Testing]
-    G --> H{Choose a specialization}
-    H --> I[EV & Battery Engineering]
-    H --> J[ADAS & Autonomous Driving]
-    H --> K[Functional Safety & Cybersecurity]
-    H --> L[Connected Vehicles & SDV]
-    I --> M[Specialization · Research · Industry Projects]
-    J --> M
-    K --> M
-    L --> M
+    A[Engineering Foundations] --> B[Vehicle Systems]
+    B --> C[Electronics · Software · Controls]
+    C --> D[Simulation · Testing · Validation]
+    D --> E{Specialize}
+    E --> F[EV · ADAS · Safety · SDV]
+    F --> G[Research · Projects · Industry]
 ```
 
 This roadmap complements — not replaces — the resource lists below.
@@ -125,69 +114,6 @@ Automobile engineering requires a strong foundation in engineering, physics, and
 - Vehicle Dynamics and Control
 
 In addition to classroom instruction, students may gain practical experience through internships, co-op programs, or research projects. Pursuing a master's degree or PhD can provide advanced knowledge in specific sub-fields.
-
-### <img src="https://api.iconify.design/lucide/code.svg?color=%232563eb" width="26" height="26" alt="" /> Resources to find schools and programs in automotive engineering:
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Global & International
-
-- [EUR-ACE / ENAEE – Accredited Engineering Programmes](https://eurace.enaee.eu/node/163) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [Studyportals – Bachelor's Degrees](https://www.bachelorsportal.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [Studyportals – Master's Degrees](https://www.mastersportal.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [FindAMasters – Engineering Master's Programs](https://www.findamasters.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [FindAPhD – Engineering PhD Programs](https://www.findaphd.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> United States
-
-- [ABET – Accredited Program Search](https://www.abet.org/accreditation/find-programs/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [College Navigator – National Center for Education Statistics](https://nces.ed.gov/collegenavigator/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> United Kingdom
-
-- [UCAS – Undergraduate Course Search](https://www.ucas.com/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [Engineering Council – Accredited Course Search](https://www.engc.org.uk/education-and-skills/find-your-course) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Germany
-
-- [DAAD – International Degree Programmes](https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [DAAD – International Automotive Engineering Programs](https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Europe
-
-- [EUR-ACE – Accredited Engineering Programmes](https://eurace.enaee.eu/node/163) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [European Engineering Education Database](https://www.enaee.eu/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> India
-
-- [AICTE – Approved Institutions & Programs](https://www.aicte-india.org/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [JoSAA – Engineering Admissions](https://josaa.nic.in/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [NIRF – India Rankings](https://www.nirfindia.org/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Australia & New Zealand
-
-- [Study Australia – Course Search](https://www.studyaustralia.gov.au/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [Engineers Australia – Accredited Programs](https://www.engineersaustralia.org.au/publications/engineers-australia-accredited-programs) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Canada
-
-- [Engineers Canada – Accredited Engineering Programs](https://engineerscanada.ca/accreditation/accredited-programs) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [EduCanada – Study Program Search](https://www.educanada.ca/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> Japan
-
-- [JASSO – Study in Japan](https://www.studyinjapan.go.jp/en/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [Japan Accreditation Board for Engineering Education (JABEE)](https://www.jabee.org/en/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/globe.svg?color=%232563eb" width="26" height="26" alt="" /> South Korea
-
-- [Study in Korea – University & Program Search](https://www.studyinkorea.go.kr/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [ABEEK – Accredited Engineering Programs](https://www.abeek.or.kr/) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-### <img src="https://api.iconify.design/lucide/list.svg?color=%232563eb" width="26" height="26" alt="" /> Worldwide University Discovery
-
-- [Wikiversity – Automotive Engineering](https://en.wikiversity.org/wiki/Automotive_engineering) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-- [Wikipedia – Automotive Engineering](https://en.wikipedia.org/wiki/Automotive_engineering) — Official or searchable portal for engineering education, programme discovery, or accreditation.
-
-Internships, co-ops, and student organizations such as [SAE International](https://www.sae.org/) (including [Formula SAE](#motorsport--competitions)) are valuable for networking and hands-on experience.
 
 <details>
 <summary><strong>50 Core Subjects</strong> — expand the complete curriculum reference</summary>
@@ -1812,7 +1738,11 @@ Sources to find more online courses in automobile engineering:
 62. [EVLease.net](https://evlease.net/) — Electric car lease, UK salary sacrifice and EV loan comparison across 14 countries by effective monthly cost, with each country's EV company-car tax rule and an open CC BY 4.0 dataset
 63. [TireHow](https://www.tirehow.com/) — Free tire-size and wheel-offset calculators for comparing nominal dimensions and estimating wheel-position and backspacing changes.
 
+<details>
+<summary><strong><img src="https://api.iconify.design/lucide/newspaper.svg?color=%232563eb" width="18" height="18" alt="" /> Blogs</strong> — open directory</summary>
+
 ## <img src="https://api.iconify.design/lucide/newspaper.svg?color=%232563eb" width="28" height="28" alt="" /> Blogs
+
 
 > 25 automotive engineering, technology, industry, and enthusiast blogs worth following:
 
@@ -1848,10 +1778,11 @@ Sources for more automotive blogs:
 - [Feedspot — Green Car Blogs](https://blog.feedspot.com/green_car_blogs/) — Automotive news, reviews, technology coverage, and industry commentary.
 - [Blogarama — Automobile Engineering Blogs](https://www.blogarama.com/tag/automobile-engineering) — Automotive news, reviews, technology coverage, and industry commentary.
 
+</details>
 <details>
-<summary><strong>Reddit</strong> — open directory</summary>
+<summary><strong><img src="https://cdn.simpleicons.org/reddit/FF4500" width="18" height="18" alt="Reddit" /> Reddit</strong> — open directory</summary>
 
-## Reddit
+## <img src="https://cdn.simpleicons.org/reddit/FF4500" width="22" height="22" alt="" /> Reddit
 
 > 30 subreddits related to automobile engineering, automotive technology, vehicle development, motorsports, and car engineering:
 
@@ -1896,9 +1827,9 @@ Sources for more automotive and engineering subreddits:
 </details>
 
 <details>
-<summary><strong>Quora</strong> — open directory</summary>
+<summary><strong><img src="https://cdn.simpleicons.org/quora/B92B27" width="18" height="18" alt="Quora" /> Quora</strong> — open directory</summary>
 
-## Quora
+## <img src="https://cdn.simpleicons.org/quora/B92B27" width="22" height="22" alt="" /> Quora
 
 > 20 Quora topics related to automobile engineering:
 
@@ -1935,9 +1866,9 @@ Sources for more Quora topics:
 </details>
 
 <details>
-<summary><strong>Facebook</strong> — open directory</summary>
+<summary><strong><img src="https://cdn.simpleicons.org/facebook/0866FF" width="18" height="18" alt="Facebook" /> Facebook</strong> — open directory</summary>
 
-## Facebook
+## <img src="https://cdn.simpleicons.org/facebook/0866FF" width="22" height="22" alt="" /> Facebook
 
 > 30 Facebook pages and groups related to automobile engineering:
 
@@ -1985,9 +1916,9 @@ Sources for more Facebook pages and groups:
 </details>
 
 <details>
-<summary><strong>Instagram</strong> — open directory</summary>
+<summary><strong><img src="https://cdn.simpleicons.org/instagram/E4405F" width="18" height="18" alt="Instagram" /> Instagram</strong> — open directory</summary>
 
-## Instagram
+## <img src="https://cdn.simpleicons.org/instagram/E4405F" width="22" height="22" alt="" /> Instagram
 
 > 85 Instagram accounts related to automobile engineering:
 
@@ -2902,7 +2833,11 @@ Website: [IEC](https://www.iec.ch/)
 
 </details>
 
+<details>
+<summary><strong><img src="https://api.iconify.design/lucide/flag.svg?color=%232563eb" width="18" height="18" alt="" /> Motorsport & Competitions</strong> — open directory</summary>
+
 ## <img src="https://api.iconify.design/lucide/flag.svg?color=%232563eb" width="28" height="28" alt="" /> Motorsport & Competitions
+
 
 > Student competitions, professional motorsport series, engineering challenges, and communities where automotive and motorsport engineering skills can be applied in practice.
 
@@ -2927,7 +2862,12 @@ Website: [IEC](https://www.iec.ch/)
 - [/r/FSAE](https://www.reddit.com/r/FSAE/) — Community for Formula SAE students, engineers, and teams.
 - [/r/RaceEngineering](https://www.reddit.com/r/RaceEngineering/) — Community focused on race engineering and motorsport technology.
 
+</details>
+<details>
+<summary><strong><img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%232563eb" width="18" height="18" alt="" /> Jobs & Careers</strong> — open directory</summary>
+
 ## <img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%232563eb" width="28" height="28" alt="" /> Jobs & Careers
+
 
 > Common career paths in automotive engineering and related mobility industries. Salary ranges vary significantly by country, location, experience, specialization, employer, and industry segment; use current job listings and salary data when evaluating compensation.
 
@@ -3043,6 +2983,7 @@ Website: [IEC](https://www.iec.ch/)
 - [Motorsport Jobs](https://www.motorsportjobs.com/) — Jobs and careers across motorsport and racing.
 - [FIA Careers](https://www.fia.com/) — Career opportunities with the Fédération Internationale de l'Automobile.
 
+</details>
 ## <img src="https://api.iconify.design/lucide/telescope.svg?color=%232563eb" width="28" height="28" alt="" /> Future Scope
 
 > Automotive engineering is rapidly evolving as vehicles become increasingly electrified, connected, software-defined, automated, and data-driven. Some of the major areas shaping the future of automotive engineering include:
