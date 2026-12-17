@@ -16,7 +16,7 @@ Explore vehicle systems, electrification, embedded software, intelligent mobilit
 [![GitHub Stars](https://img.shields.io/github/stars/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=181717)](https://github.com/ajay-bhojani/Awesome-Automotive)
 [![GitHub Forks](https://img.shields.io/github/forks/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=181717)](https://github.com/ajay-bhojani/Awesome-Automotive/forks)
 [![GitHub Issues](https://img.shields.io/github/issues/ajay-bhojani/Awesome-Automotive?style=for-the-badge&logo=github&color=blue)](https://github.com/ajay-bhojani/Awesome-Automotive/issues)
-[![License](https://img.shields.io/badge/license-not%20specified-lightgrey?style=for-the-badge)](https://github.com/ajay-bhojani/Awesome-Automotive)
+![License](https://img.shields.io/badge/license-not%20specified-lightgrey?style=for-the-badge)
 [![Awesome List](https://img.shields.io/badge/Awesome-List-ff69b4?style=for-the-badge)](https://awesome.re/)
 
 [![Twitter](https://img.shields.io/badge/Twitter-Connect-1DA1F2?style=flat&logo=x&logoColor=white)](https://twitter.com/AjayBhojaniAB)
