@@ -30,7 +30,7 @@ Explore vehicle systems, electrification, embedded software, intelligent mobilit
 
 <div align="center">
 
-[🗺️ Roadmap](#roadmap) · [⚡ Core Domains](#core-domains) · [🛠️ Tools & Data](#tools-data) · [🚧 Projects](#projects) · [📚 Learning](#learning) · [🤝 Contribute](#contributing)
+<a href="#roadmap"><img src="https://api.iconify.design/lucide:route.svg?color=%232563eb" width="18" height="18" alt="" /> Roadmap</a> · <a href="#core-domains"><img src="https://api.iconify.design/lucide:cpu.svg?color=%232563eb" width="18" height="18" alt="" /> Core Domains</a> · <a href="#tools-data"><img src="https://api.iconify.design/lucide:wrench.svg?color=%232563eb" width="18" height="18" alt="" /> Tools & Data</a> · <a href="#projects"><img src="https://api.iconify.design/lucide:lightbulb.svg?color=%232563eb" width="18" height="18" alt="" /> Projects</a> · <a href="#learning"><img src="https://api.iconify.design/lucide:book-open.svg?color=%232563eb" width="18" height="18" alt="" /> Learning</a> · <a href="#contributing"><img src="https://api.iconify.design/lucide:git-pull-request.svg?color=%232563eb" width="18" height="18" alt="" /> Contribute</a>
 
 </div>
 
