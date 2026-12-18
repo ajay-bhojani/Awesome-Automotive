@@ -1,0 +1,33 @@
+name: Pull Request Author Policy
+
+on:
+  pull_request_target:
+    types: [opened, reopened, synchronize, ready_for_review]
+
+permissions:
+  pull-requests: read
+
+jobs:
+  author-policy:
+    name: PR author policy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Reject bot-authored pull requests
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const login = context.payload.pull_request.user.login;
+            const response = await github.rest.users.getByUsername({ username: login });
+            const isBot = response.data.type === 'Bot';
+            const trustedAutomation = new Set(['github-actions[bot]']);
+
+            if (isBot && !trustedAutomation.has(login)) {
+              core.setFailed(
+                'Pull requests from bot accounts are not accepted. A human contributor must review, own, and submit the changes.'
+              );
+              return;
+            }
+
+            core.info(isBot
+              ? 'Trusted repository automation account; allowed.'
+              : 'Human GitHub account; allowed.');
