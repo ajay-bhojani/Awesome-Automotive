@@ -1,0 +1,94 @@
+name: Sync Contributors
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 6 * * 1"
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - "CONTRIBUTING.md"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: contributor-sync
+  cancel-in-progress: true
+
+jobs:
+  update-contributors:
+    name: Refresh contributor directory
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Generate contributor directory
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs = require('fs');
+            const { owner, repo } = context.repo;
+            const contributors = await github.paginate(
+              github.rest.repos.listContributors,
+              { owner, repo, per_page: 100 }
+            );
+
+            // Only display real GitHub user accounts; omit bot accounts and anonymous authors.
+            const people = contributors
+              .filter(user => user.type === 'User' && user.login && user.html_url && user.avatar_url)
+              .sort((a, b) => a.login.localeCompare(b.login));
+
+            const cells = people.map(user =>
+              '<td align="center" width="16.66%">' +
+              '<a href="' + user.html_url + '">' +
+              '<img src="' + user.avatar_url + '" width="64" height="64" alt="' + user.login + ' avatar" /><br />' +
+              '<strong>' + user.login + '</strong>' +
+              '</a></td>'
+            );
+
+            const rows = [];
+            for (let i = 0; i < cells.length; i += 6) {
+              rows.push('<tr>\n' + cells.slice(i, i + 6).join('\n') + '\n</tr>');
+            }
+
+            const section = rows.length
+              ? '<table>\n' + rows.join('\n') + '\n</table>'
+              : '_No GitHub-linked contributors are listed yet._';
+
+            const file = 'CONTRIBUTING.md';
+            let content = fs.readFileSync(file, 'utf8');
+            const start = '<!-- CONTRIBUTORS:START -->';
+            const end = '<!-- CONTRIBUTORS:END -->';
+            const startAt = content.indexOf(start);
+            const endAt = content.indexOf(end);
+
+            if (startAt === -1 || endAt === -1 || endAt <= startAt) {
+              core.setFailed('Contributor section markers are missing or out of order.');
+              return;
+            }
+
+            const before = content.slice(0, startAt + start.length);
+            const after = content.slice(endAt);
+            content = before + '\n\n' + section + '\n\n' + after;
+            fs.writeFileSync(file, content);
+            core.info('Prepared contributor directory for ' + people.length + ' GitHub user accounts.');
+
+      - name: Open update pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: automation/update-contributors
+          delete-branch: true
+          commit-message: "docs: refresh contributor directory"
+          title: "docs: automatically refresh contributor directory"
+          body: |
+            Automated weekly refresh of the contributor directory in CONTRIBUTING.md.
+
+            The list is generated from GitHub's repository contributor data and excludes bot accounts.
+          add-paths: |
+            CONTRIBUTING.md
