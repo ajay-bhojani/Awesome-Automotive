@@ -454,6 +454,8 @@ Covers **embedded systems**, **ECUs**, **AUTOSAR**, **RTOS**, **microcontrollers
 
 - [cantools](https://cantools.readthedocs.io/) — Python toolkit for working with CAN databases, DBC files, CAN messages, diagnostics, and signal decoding.
 
+- [UDS and OBD2 Message Decoder (Ocsaly)](https://ocsaly.com/tools/uds-obd2-decoder/) — free browser tool that explains raw CAN, ISO-TP, UDS and OBD-II frames byte by byte, including negative response codes and DTC status bits; no account required.
+
 - [Wireshark](https://www.wireshark.org/) — open-source network protocol analyzer with support useful for analyzing automotive Ethernet and related network traffic.
 
 - [Introduction to Automotive Embedded Systems (Udemy)](https://www.udemy.com/course/introduction-to-automotive-embedded-systems/) — practical introduction to automotive embedded concepts (see [Online Courses](#online-courses)).
