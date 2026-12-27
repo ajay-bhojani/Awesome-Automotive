@@ -1318,6 +1318,7 @@ A collection of automotive datasets, benchmarks, open-source vehicle platforms, 
 - [CANopenNode](https://github.com/CANopenNode/CANopenNode) — open-source CANopen protocol stack.
 - [SocketCAN ISO-TP](https://github.com/hartkopp/can-isotp) — Linux CAN ISO-TP implementation useful for automotive diagnostic communication.
 - [CAN Bus Reverse Engineering Skills](https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills) — open-source Claude Code skills for reverse engineering CAN signals into DBC files with python-can.
+- [obd-scanner-android](https://github.com/office212/obd-scanner-android) — open-source (MIT) offline Android OBD-II scanner for ELM327 adapters: live data, trouble codes, freeze frame and trip logs, with no account or cloud.
 - [Caruspex](https://github.com/SenseiIssei/Caruspex) — open-source (MIT) car diagnostics desktop app in Rust for reading and clearing fault codes and live data from every control unit over OBD-II, UDS and K-Line, with ELM327, J2534, SocketCAN, KKL, BMW ENET and DoIP adapters.
 
 ### <img src="https://api.iconify.design/lucide/database.svg?color=%232563eb" width="26" height="26" alt="" /> Wheel & Fitment Data
