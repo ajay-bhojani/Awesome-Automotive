@@ -1771,7 +1771,7 @@ Sources to find more online courses in automobile engineering:
 64. [CarRepute](https://carrepute.com/) — Free used-car reliability rankings and NHTSA recall lookup normalizing 374,000+ federal owner complaints per 10,000 U.S. vehicles built across 395 models from 2015 onward
 65. [Vinsolve Recalls by Model](https://vinsolve.com/en/recalls/) - Recall campaign and owner complaint counts for 52 popular US used-car model years (2013 to 2017), pulled from the NHTSA public APIs, with one page per model listing each campaign.
 66. [Car Service Intervals Reference](https://z-ax.com/carmaintenance/service-intervals/) - Typical replacement and inspection intervals for 30 common maintenance jobs (oil, brake pads and fluid, timing belt, coolant, spark plugs, tires, DPF and more) in miles and months, each linked to a page on signs of wear.
-67. [Vehicle Imagery API](https://vehicleimagery.com/documentation) — Documentation of a REST API that returns images of a specific car by brand, model, year, trim, factory paint color and camera view, for developers of dealer websites, marketplaces and leasing software. Commercial service, API key on request
+67. [Vehicle Imagery API](https://vehicleimagery.com/documentation) — Car images by API: ask for a brand, model and year and get the car in its factory paint colors, from every exterior angle. Backgrounds can be white, transparent or any color, with or without a shadow. You pick the aspect ratio, the size (up to 2,560 px wide) and the format (PNG, WebP, AVIF or JPEG). Commercial service, priced by quote, with a free 7 to 14-day trial on request and no credit card needed
 
 ## <img src="https://api.iconify.design/lucide/newspaper.svg?color=%232563eb" width="28" height="28" alt="" /> Blogs
 
