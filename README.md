@@ -1771,6 +1771,7 @@ Sources to find more online courses in automobile engineering:
 64. [CarRepute](https://carrepute.com/) — Free used-car reliability rankings and NHTSA recall lookup normalizing 374,000+ federal owner complaints per 10,000 U.S. vehicles built across 395 models from 2015 onward
 65. [Vinsolve Recalls by Model](https://vinsolve.com/en/recalls/) - Recall campaign and owner complaint counts for 52 popular US used-car model years (2013 to 2017), pulled from the NHTSA public APIs, with one page per model listing each campaign.
 66. [Car Service Intervals Reference](https://z-ax.com/carmaintenance/service-intervals/) - Typical replacement and inspection intervals for 30 common maintenance jobs (oil, brake pads and fluid, timing belt, coolant, spark plugs, tires, DPF and more) in miles and months, each linked to a page on signs of wear.
+67. [stats.vin](https://stats.vin/) - Free salvage auction history by VIN: past Copart and IAA lots from the US and Canada with photos, damage type, title type and the last pre-auction bid.
 
 ## <img src="https://api.iconify.design/lucide/newspaper.svg?color=%232563eb" width="28" height="28" alt="" /> Blogs
 
