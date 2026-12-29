@@ -120,7 +120,10 @@ A sincere thank-you to everyone who has contributed through code, documentation,
 <td align="center" width="16.66%"><a href="https://github.com/jave-lee"><img src="https://avatars.githubusercontent.com/u/282182694?v=4" width="64" height="64" alt="jave-lee avatar" /><br /><strong>jave-lee</strong></a></td>
 <td align="center" width="16.66%"><a href="https://github.com/MatinF"><img src="https://avatars.githubusercontent.com/u/26184427?v=4" width="64" height="64" alt="MatinF avatar" /><br /><strong>MatinF</strong></a></td>
 <td align="center" width="16.66%"><a href="https://github.com/michael-zelos"><img src="https://avatars.githubusercontent.com/u/9059603?v=4" width="64" height="64" alt="michael-zelos avatar" /><br /><strong>michael-zelos</strong></a></td>
+<td align="center" width="16.66%"><a href="https://github.com/ricco020"><img src="https://avatars.githubusercontent.com/u/27282568?v=4" width="64" height="64" alt="ricco020 avatar" /><br /><strong>ricco020</strong></a></td>
 <td align="center" width="16.66%"><a href="https://github.com/SenseiIssei"><img src="https://avatars.githubusercontent.com/u/54678128?v=4" width="64" height="64" alt="SenseiIssei avatar" /><br /><strong>SenseiIssei</strong></a></td>
+</tr>
+<tr>
 <td align="center" width="16.66%"><a href="https://github.com/tanveerhussainisd-ship-it"><img src="https://avatars.githubusercontent.com/u/351538450?v=4" width="64" height="64" alt="tanveerhussainisd-ship-it avatar" /><br /><strong>tanveerhussainisd-ship-it</strong></a></td>
 </tr>
 </table>
