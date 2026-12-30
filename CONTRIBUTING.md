@@ -125,6 +125,7 @@ A sincere thank-you to everyone who has contributed through code, documentation,
 </tr>
 <tr>
 <td align="center" width="16.66%"><a href="https://github.com/tanveerhussainisd-ship-it"><img src="https://avatars.githubusercontent.com/u/351538450?v=4" width="64" height="64" alt="tanveerhussainisd-ship-it avatar" /><br /><strong>tanveerhussainisd-ship-it</strong></a></td>
+<td align="center" width="16.66%"><a href="https://github.com/vehicleimagery"><img src="https://avatars.githubusercontent.com/u/295113981?v=4" width="64" height="64" alt="vehicleimagery avatar" /><br /><strong>vehicleimagery</strong></a></td>
 </tr>
 </table>
 
